@@ -1,6 +1,6 @@
 # PrismKV — Current Verified Experimental Results
 
-> Auto-exported from verified production checkpoints on `2026-11-30 12:52 `.
+> Auto-exported from verified production checkpoints on `{'ts': '2026-11-30 19:42:13', 'elapsed_s': 1.19, 'done_items': 254828, 'total_items': 964839, 'done_cells': 270, 'total_cells': 760}`.
 > All PrismKV results use the **single frozen, zero-branch, pure-BF16 configuration (`SP_G10_C64`)**:
 > `k_scale=2.0`, `peak_beta=0.10`, `evict_c=0.45`, `evict_c2=20.0`, `evict_peak_c=64.0`, `evict_additive=3` (Harmonic Soft-Min), `v_centroid=True` (0.25x Huygens-Steiner), unrestricted independent per-head K/V anchors.
 
@@ -221,19 +221,23 @@
 | `gsm8k` | Averaged (75%) (`averaged`) | 30/1319 (in progress) | **0.00** | -87.95 | 0.2500 | — |
 | `gsm8k` | PrismKV (75%) (`head_a2kv_v4_75`) | 1319/1319 ✓ | **88.86** | +0.91 | 0.2500 | 93.0% |
 | `gsm8k` | FlashLoop (4-bit) (`flashloop`) | 1319/1319 ✓ | **88.70** | +0.75 | 0.3440 | 100.0% |
-| `gsm8k` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 876/1319 (in progress) | **86.30** | -1.65 | 0.3346 | 96.9% |
+| `gsm8k` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 1319/1319 ✓ | **88.63** | +0.68 | 0.3440 | 97.2% |
 | `gsm8k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 1319/1319 ✓ | **87.49** | -0.46 | 0.7725 | 100.0% |
-| `gsm8k` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 868/1319 (in progress) | **85.14** | -2.81 | 0.7414 | 99.6% |
+| `gsm8k` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 1319/1319 ✓ | **87.34** | -0.61 | 0.7725 | 99.6% |
 | `longbench` | Full KV (`full`) | 64/64 ✓ | **36.46** | +0.00 | 1.0000 | 100.0% |
 | `longbench` | PrismKV (50%) (`head_a2kv_v4_50`) | 64/64 ✓ | **35.27** | -1.19 | 0.5000 | 54.3% |
 | `longbench` | PrismKV (75%) (`head_a2kv_v4_75`) | 64/64 ✓ | **34.87** | -1.59 | 0.2500 | 33.0% |
 | `longbench` | FlashLoop (4-bit) (`flashloop`) | 64/64 ✓ | **37.31** | +0.85 | 0.1601 | 100.0% |
+| `longbench` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 64/64 ✓ | **34.69** | -1.77 | 0.1600 | 25.0% |
 | `longbench` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 64/64 ✓ | **36.33** | -0.13 | 0.2362 | 100.0% |
+| `longbench` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 64/64 ✓ | **34.56** | -1.90 | 0.2362 | 31.4% |
 | `math500` | Full KV (`full`) | 500/500 ✓ | **72.20** | +0.00 | 1.0000 | 100.0% |
 | `math500` | PrismKV (50%) (`head_a2kv_v4_50`) | 500/500 ✓ | **71.80** | -0.40 | 0.5000 | 98.7% |
 | `math500` | PrismKV (75%) (`head_a2kv_v4_75`) | 500/500 ✓ | **70.20** | -2.00 | 0.2500 | 92.6% |
 | `math500` | FlashLoop (4-bit) (`flashloop`) | 500/500 ✓ | **67.20** | -5.00 | 0.3438 | 100.0% |
+| `math500` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 500/500 ✓ | **71.00** | -1.20 | 0.3438 | 96.4% |
 | `math500` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 500/500 ✓ | **71.80** | -0.40 | 0.5718 | 100.0% |
+| `math500` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 500/500 ✓ | **72.00** | -0.20 | 0.5718 | 98.3% |
 | `math_level5` | Full KV (`full`) | 62/1324 (in progress) | **29.03** | +0.00 | 1.0000 | 100.0% |
 | `mbpp_plus` | Full KV (`full`) | 378/378 ✓ | **61.90** | +0.00 | 1.0000 | 100.0% |
 | `mbpp_plus` | FTS (50%) (`fts`) | 378/378 ✓ | **60.32** | -1.58 | 0.5000 | — |
@@ -243,17 +247,23 @@
 | `mbpp_plus` | Averaged (75%) (`averaged`) | 378/378 ✓ | **25.40** | -36.50 | 0.2500 | — |
 | `mbpp_plus` | PrismKV (75%) (`head_a2kv_v4_75`) | 378/378 ✓ | **62.17** | +0.27 | 0.2500 | 94.9% |
 | `mbpp_plus` | FlashLoop (4-bit) (`flashloop`) | 378/378 ✓ | **62.70** | +0.80 | 0.6066 | 100.0% |
+| `mbpp_plus` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 378/378 ✓ | **62.96** | +1.06 | 0.6066 | 99.3% |
 | `mbpp_plus` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 378/378 ✓ | **62.17** | +0.27 | 0.9005 | 100.0% |
+| `mbpp_plus` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 378/378 ✓ | **63.23** | +1.33 | 0.9005 | 99.8% |
 | `ruler16k` | Full KV (`full`) | 130/130 ✓ | **64.42** | +0.00 | 1.0000 | 100.0% |
 | `ruler16k` | PrismKV (50%) (`head_a2kv_v4_50`) | 130/130 ✓ | **64.19** | -0.23 | 0.5000 | 52.3% |
 | `ruler16k` | PrismKV (75%) (`head_a2kv_v4_75`) | 130/130 ✓ | **65.21** | +0.79 | 0.2500 | 29.6% |
 | `ruler16k` | FlashLoop (4-bit) (`flashloop`) | 130/130 ✓ | **59.40** | -5.02 | 0.1521 | 100.0% |
+| `ruler16k` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 130/130 ✓ | **66.87** | +2.45 | 0.1521 | 20.6% |
 | `ruler16k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 130/130 ✓ | **62.24** | -2.18 | 0.2179 | 100.0% |
+| `ruler16k` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 130/130 ✓ | **67.33** | +2.91 | 0.2179 | 26.7% |
 | `ruler32k` | Full KV (`full`) | 130/130 ✓ | **65.19** | +0.00 | 1.0000 | 100.0% |
 | `ruler32k` | PrismKV (50%) (`head_a2kv_v4_50`) | 130/130 ✓ | **64.67** | -0.52 | 0.5000 | 50.9% |
 | `ruler32k` | PrismKV (75%) (`head_a2kv_v4_75`) | 130/130 ✓ | **64.59** | -0.60 | 0.2500 | 27.7% |
 | `ruler32k` | FlashLoop (4-bit) (`flashloop`) | 130/130 ✓ | **59.13** | -6.06 | 0.1495 | 100.0% |
-| `ruler32k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 33/130 (in progress) | **94.93** | +29.74 | 0.2101 | 100.0% |
+| `ruler32k` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 130/130 ✓ | **64.76** | -0.43 | 0.1495 | 18.6% |
+| `ruler32k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 130/130 ✓ | **64.74** | -0.45 | 0.2103 | 100.0% |
+| `ruler32k` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 130/130 ✓ | **63.78** | -1.41 | 0.2103 | 24.1% |
 
 ## Ouro-1.4B-Thinking
 
@@ -262,11 +272,13 @@
 | `arc_c` | Full KV (`full`) | 1172/1172 ✓ | **91.72** | +0.00 | 1.0000 | 100.0% |
 | `arc_c` | PrismKV (50%) (`head_a2kv_v4_50`) | 1172/1172 ✓ | **91.98** | +0.26 | 0.5000 | 99.5% |
 | `arc_c` | PrismKV (75%) (`head_a2kv_v4_75`) | 1172/1172 ✓ | **90.87** | -0.85 | 0.2500 | 95.0% |
-| `arc_c` | FlashLoop (4-bit) (`flashloop`) | 641/1172 (in progress) | **91.42** | -0.30 | 0.3528 | 100.0% |
-| `arc_c` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 648/1172 (in progress) | **91.36** | -0.36 | 0.6305 | 100.0% |
+| `arc_c` | FlashLoop (4-bit) (`flashloop`) | 1172/1172 ✓ | **91.89** | +0.17 | 0.3652 | 100.0% |
+| `arc_c` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 1172/1172 ✓ | **91.55** | -0.17 | 0.6669 | 100.0% |
 | `gsm8k` | Full KV (`full`) | 1319/1319 ✓ | **92.42** | +0.00 | 1.0000 | 100.0% |
 | `gsm8k` | PrismKV (50%) (`head_a2kv_v4_50`) | 1319/1319 ✓ | **93.25** | +0.83 | 0.5000 | 99.6% |
 | `gsm8k` | PrismKV (75%) (`head_a2kv_v4_75`) | 1319/1319 ✓ | **90.83** | -1.59 | 0.2500 | 94.7% |
+| `gsm8k` | FlashLoop (4-bit) (`flashloop`) | 1040/1319 (in progress) | **90.87** | -1.55 | 0.3529 | 100.0% |
+| `gsm8k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 1184/1319 (in progress) | **92.15** | -0.27 | 0.6482 | 100.0% |
 | `math500` | Full KV (`full`) | 500/500 ✓ | **70.40** | +0.00 | 1.0000 | 100.0% |
 | `math500` | PrismKV (50%) (`head_a2kv_v4_50`) | 500/500 ✓ | **73.60** | +3.20 | 0.5000 | 99.4% |
 | `math500` | PrismKV (75%) (`head_a2kv_v4_75`) | 500/500 ✓ | **68.80** | -1.60 | 0.2500 | 94.2% |
@@ -281,6 +293,7 @@
 | `arc_c` | Full KV (`full`) | 1172/1172 ✓ | **94.88** | +0.00 | 1.0000 | 100.0% |
 | `arc_c` | PrismKV (50%) (`head_a2kv_v4_50`) | 1172/1172 ✓ | **94.03** | -0.85 | 0.5000 | 98.8% |
 | `arc_c` | PrismKV (75%) (`head_a2kv_v4_75`) | 1172/1172 ✓ | **94.37** | -0.51 | 0.2500 | 92.7% |
+| `arc_c` | FlashLoop (4-bit) (`flashloop`) | 344/1172 (in progress) | **93.60** | -1.28 | 0.3452 | 100.0% |
 | `gsm8k` | Full KV (`full`) | 1319/1319 ✓ | **95.38** | +0.00 | 1.0000 | 100.0% |
 | `gsm8k` | PrismKV (50%) (`head_a2kv_v4_50`) | 1319/1319 ✓ | **95.45** | +0.07 | 0.5000 | 99.0% |
 | `gsm8k` | PrismKV (75%) (`head_a2kv_v4_75`) | 1319/1319 ✓ | **95.38** | +0.00 | 0.2500 | 92.9% |
@@ -306,13 +319,20 @@
 | `arc_c` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 1172/1172 ✓ | **46.42** | +0.09 | 0.3375 | 99.1% |
 | `arc_c` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 1172/1172 ✓ | **46.50** | +0.17 | 0.5775 | 100.0% |
 | `arc_c` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 1172/1172 ✓ | **46.25** | -0.08 | 0.5775 | 99.8% |
-| `gsm8k` | Full KV (`full`) | 1291/1319 (in progress) | **33.38** | +0.00 | 1.0000 | 100.0% |
-| `gsm8k` | PrismKV (50%) (`head_a2kv_v4_50`) | 1291/1319 (in progress) | **33.23** | — | 0.5000 | 100.0% |
-| `gsm8k` | PrismKV (75%) (`head_a2kv_v4_75`) | 1291/1319 (in progress) | **33.38** | — | 0.2500 | 100.0% |
-| `gsm8k` | FlashLoop (4-bit) (`flashloop`) | 1291/1319 (in progress) | **32.84** | — | 0.4712 | 100.0% |
-| `gsm8k` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 1291/1319 (in progress) | **32.53** | — | 0.4712 | 100.0% |
-| `gsm8k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 1290/1319 (in progress) | **33.57** | — | 0.8309 | 100.0% |
-| `gsm8k` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 1290/1319 (in progress) | **33.95** | — | 0.8309 | 100.0% |
+| `gsm8k` | Full KV (`full`) | 1319/1319 ✓ | **33.51** | +0.00 | 1.0000 | 100.0% |
+| `gsm8k` | PrismKV (50%) (`head_a2kv_v4_50`) | 1319/1319 ✓ | **33.36** | -0.15 | 0.5000 | 100.0% |
+| `gsm8k` | PrismKV (75%) (`head_a2kv_v4_75`) | 1319/1319 ✓ | **33.51** | +0.00 | 0.2500 | 100.0% |
+| `gsm8k` | FlashLoop (4-bit) (`flashloop`) | 1319/1319 ✓ | **32.98** | -0.53 | 0.4725 | 100.0% |
+| `gsm8k` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 1319/1319 ✓ | **32.68** | -0.83 | 0.4725 | 100.0% |
+| `gsm8k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 1319/1319 ✓ | **33.74** | +0.23 | 0.8331 | 100.0% |
+| `gsm8k` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 1319/1319 ✓ | **34.12** | +0.61 | 0.8331 | 100.0% |
+| `mbpp_plus` | Full KV (`full`) | 326/378 (in progress) | — | — | 1.0000 | 100.0% |
+| `mbpp_plus` | PrismKV (50%) (`head_a2kv_v4_50`) | 326/378 (in progress) | — | — | 0.5000 | 100.0% |
+| `mbpp_plus` | PrismKV (75%) (`head_a2kv_v4_75`) | 325/378 (in progress) | — | — | 0.2500 | 100.0% |
+| `mbpp_plus` | FlashLoop (4-bit) (`flashloop`) | 324/378 (in progress) | — | — | 0.8236 | 100.0% |
+| `mbpp_plus` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 323/378 (in progress) | — | — | 0.8231 | 100.0% |
+| `mbpp_plus` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 322/378 (in progress) | — | — | 0.9239 | 100.0% |
+| `mbpp_plus` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 322/378 (in progress) | — | — | 0.9239 | 100.0% |
 
 ## Single-A100-40GB Serving Throughput & Concurrency (Ouro-1.4B, Verified Lossless Envelope)
 

@@ -32,6 +32,7 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | [`eval/loopkv_codec.py`](eval/loopkv_codec.py) | Bit-exact vectorized LoopKV-M reproduction (C1 + C2 exact DP knapsack + C3 dynamic V-precision) |
 | [`eval/prove_kv_asymmetry_multi.py`](eval/prove_kv_asymmetry_multi.py) | Cross-loop K vs. V perturbation sensitivity & per-head K:V asymmetry diagnostic (Motivation #1) |
 | [`results/V4_ORIG6_PRODUCTION_SUMMARY.json`](results/V4_ORIG6_PRODUCTION_SUMMARY.json) | Complete verified 19-method `Ouro-1.4B` Orig-6 + ARC-C production table |
+| [`results/OURO_2.6B_7BENCH_SUMMARY.json`](results/OURO_2.6B_7BENCH_SUMMARY.json) | Complete verified 7-dataset `Ouro-2.6B` (48L × 4) Full / PrismKV / FlashLoop / LoopKV-M aligned summary |
 | [`results/V4_SERVING_BENCHMARK.json`](results/V4_SERVING_BENCHMARK.json) | Verified lossless-envelope `4K → 64K` single-A100-40GB serving metrics (`50% / 75% / 80% / 82.5% / 85%`) |
 
 ---
@@ -49,13 +50,25 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | **LoopKV-M (INT4/2 + Profiling)** | ~52% | 0.4758 | 78.62 | 72.40 | 55.82 | 25.81 | 49.56 | 47.65 | **54.98** | 87.12 |
 | **PrismKV [LK-match]** (Pure BF16, 0-prof) | ~52% | 0.4758 | 79.23 | 72.40 | 55.29 | 27.25 | 50.21 | 47.23 | **55.27 (+0.29)** | 87.12 |
 
-### B. Multi-Model & Deep-Recurrence Generalization (Same Frozen `SP_G10_C64`)
-- **`Ouro-2.6B` (48L × 4 Loops, Orig-6 + ARC-C)**: Full `64.69` | **PrismKV 50% `64.61 (-0.08)`** | **PrismKV 75% `64.32 (-0.37)`**; ARC-C `FlashLoop` `91.89` vs **PrismKV[FL-match] `93.94 (+2.05)`**.
+### B. `Ouro-2.6B` (48L × 4 Loops) — Complete 7-Benchmark Table (Same Frozen `SP_G10_C64`)
+| Method | Comp% | End Payload | GSM8K | MATH-500 | MBPP+ | LongBench | RULER-16K | RULER-32K | **Orig-6 Avg** | ARC-C | **7-Bench Avg** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Full KV** | 0% | 1.0000 | 87.95 | 72.20 | 61.90 | 36.46 | 64.42 | 65.19 | **64.69** | 93.94 | **68.87** |
+| **PrismKV (50% / 2×)** | 50% | 0.5000 | 88.48 | 71.80 | 63.23 | 35.27 | 64.19 | 64.67 | **64.61 (-0.08)** | 94.37 | **68.86 (-0.01)** |
+| **PrismKV (75% / 4×)** | 75% | 0.2500 | 88.86 | 70.20 | 62.17 | 34.87 | 65.21 | 64.59 | **64.32 (-0.37)** | 93.77 | **68.52 (-0.35)** |
+| **FlashLoop (4-bit)** | ~71% | 0.2927 | 88.70 | 67.20 | 62.70 | 37.31 | 59.40 | 59.13 | **62.41** | 91.89 | **66.62** |
+| **PrismKV [FL-match]** (Pure BF16) | ~71% | 0.2927 | 88.63 | **71.00** | **62.96** | 34.69 | **66.87** | **64.76** | **64.82 (+2.41)** | **93.94** | **68.98 (+2.36)** |
+| **LoopKV-M (INT4/2 + Profiling)** | ~52% | 0.4849 | 87.49 | 71.80 | 62.17 | 36.33 | 62.24 | 64.74 | **64.13** | 93.86 | **68.38** |
+| **PrismKV [LK-match]** (Pure BF16, 0-prof) | ~52% | 0.4849 | 87.34 | **72.00** | **63.23** | 34.56 | **67.33** | 63.78 | **64.71 (+0.58)** | 93.86 | **68.87 (+0.49)** |
+
+### C. Thinking Models & Deep-Recurrence Generalization (Same Frozen `SP_G10_C64`)
 - **`Ouro-1.4B-Thinking` (4-Bench Avg)**: Full `80.44` | **PrismKV 50% `82.37 (+1.93, 4/4 beat Full!)`** | PrismKV 75% `79.03`.
 - **`Ouro-2.6B-Thinking` (48L Thinking, 4-Bench Avg)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.56 (+0.47, beats Full at 4× Pure BF16!)`**.
-- **`Huginn-3.5B` (32 Recurrent Loops, ARC-C 1172)**: Full `46.33` | PrismKV 50% `45.99` | **PrismKV 75% `47.35 (+1.02, #1 highest across all 7 arms)`**.
+- **`Huginn-3.5B` (32 Recurrent Loops, Zero Profiling)**:
+  - `ARC-C (1172)`: Full `46.33` | PrismKV 50% `45.99` | **PrismKV 75% `47.35 (+1.02, #1 highest across all 7 arms)`**.
+  - `GSM8K (1319)`: Full `33.51` | PrismKV 50% `33.36` | **PrismKV 75% `33.51 (0.00 exact tie at 4×)`** | LoopKV-M `33.74` vs **PrismKV [LK-match] `34.12 (+0.38, #1 highest across all 7 arms)`**.
 
-### C. Long-Context Lossless Frontier & Single-A100-40GB Serving (`Ouro-1.4B`)
+### D. Long-Context Lossless Frontier & Single-A100-40GB Serving (`Ouro-1.4B`)
 - **Verified Max Strictly-Lossless Operating Point = `82.5%` (`5.71×` pure BF16)**: LongBench `26.82 (+0.82)` | RULER-16K `49.09 (-0.42)` | RULER-32K `48.35 (-0.27)` | **Long-3 Avg = `41.42` vs Full `41.38` (`+0.04`)**.
 - **Single-A100-40GB Serving at `82.5%` (Strictly Lossless)**:
   - `16K`: `B_max` `2 → 14` (**`7.0×`**), throughput `67.4 → 311.9 tok/s` (**`4.63×`**)
