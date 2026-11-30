@@ -1,0 +1,198 @@
+{
+  "config": {
+    "k_weight_mode": "mass",
+    "k_scale_mode": "head_norm",
+    "k_scale": 3.5,
+    "k_centroid": false,
+    "v_centroid": true,
+    "restrict_23": false,
+    "allow_evict": true,
+    "evict_additive": 3,
+    "evict_c": 0.0,
+    "evict_c2": 2.0,
+    "evict_pk_support_gamma": 1.0,
+    "evict_pk_c": 64.0,
+    "evict_peak_beta": 0.0,
+    "evict_raw_pk": 0.0,
+    "peak_beta": 0.15,
+    "loop_depth_gamma": 0.0,
+    "peak_pool_k": 15,
+    "sink_tokens": 4,
+    "recent_frac": 0.05,
+    "recent_min": 16
+  },
+  "arms": {
+    "head_a2kv_v4_50": {
+      "orig6_avg": 55.45,
+      "avg_pld": 0.5,
+      "avg_k_pct": 51.8,
+      "datasets": {
+        "gsm8k": {
+          "score": 78.85,
+          "end_pld": 0.5,
+          "k_pct": 52.7,
+          "live_pct": 99.8
+        },
+        "math500": {
+          "score": 72.4,
+          "end_pld": 0.5,
+          "k_pct": 53.5,
+          "live_pct": 99.4
+        },
+        "mbpp_plus": {
+          "score": 57.41,
+          "end_pld": 0.5,
+          "k_pct": 53.6,
+          "live_pct": 99.4
+        },
+        "ruler16k": {
+          "score": 50.27,
+          "end_pld": 0.5,
+          "k_pct": 50.3,
+          "live_pct": 52.1
+        },
+        "ruler32k": {
+          "score": 48.15,
+          "end_pld": 0.5,
+          "k_pct": 50.1,
+          "live_pct": 50.7
+        },
+        "longbench": {
+          "score": 25.64,
+          "end_pld": 0.5,
+          "k_pct": 50.6,
+          "live_pct": 54.5
+        }
+      }
+    },
+    "head_a2kv_v4_75": {
+      "orig6_avg": 54.74,
+      "avg_pld": 0.25,
+      "avg_k_pct": 51.4,
+      "datasets": {
+        "gsm8k": {
+          "score": 75.28,
+          "end_pld": 0.25,
+          "k_pct": 51.5,
+          "live_pct": 95.8
+        },
+        "math500": {
+          "score": 71.4,
+          "end_pld": 0.25,
+          "k_pct": 51.8,
+          "live_pct": 94.7
+        },
+        "mbpp_plus": {
+          "score": 55.03,
+          "end_pld": 0.25,
+          "k_pct": 51.6,
+          "live_pct": 94.7
+        },
+        "ruler16k": {
+          "score": 51.5,
+          "end_pld": 0.25,
+          "k_pct": 51.0,
+          "live_pct": 30.2
+        },
+        "ruler32k": {
+          "score": 49.35,
+          "end_pld": 0.25,
+          "k_pct": 50.7,
+          "live_pct": 27.9
+        },
+        "longbench": {
+          "score": 25.89,
+          "end_pld": 0.25,
+          "k_pct": 51.5,
+          "live_pct": 34.0
+        }
+      }
+    },
+    "fl_v4_champ": {
+      "orig6_avg": 54.86,
+      "avg_pld": 0.2822,
+      "avg_k_pct": 52.3,
+      "datasets": {
+        "gsm8k": {
+          "score": 77.41,
+          "end_pld": 0.3461,
+          "k_pct": 53.0,
+          "live_pct": 99.2
+        },
+        "math500": {
+          "score": 73.6,
+          "end_pld": 0.3515,
+          "k_pct": 53.4,
+          "live_pct": 98.2
+        },
+        "mbpp_plus": {
+          "score": 55.29,
+          "end_pld": 0.5345,
+          "k_pct": 52.7,
+          "live_pct": 99.2
+        },
+        "ruler16k": {
+          "score": 48.59,
+          "end_pld": 0.152,
+          "k_pct": 51.5,
+          "live_pct": 21.3
+        },
+        "ruler32k": {
+          "score": 46.65,
+          "end_pld": 0.1494,
+          "k_pct": 51.1,
+          "live_pct": 19.0
+        },
+        "longbench": {
+          "score": 27.63,
+          "end_pld": 0.1597,
+          "k_pct": 51.9,
+          "live_pct": 26.1
+        }
+      }
+    },
+    "loopkv_v4_champ": {
+      "orig6_avg": 55.27,
+      "avg_pld": 0.4758,
+      "avg_k_pct": 51.6,
+      "datasets": {
+        "gsm8k": {
+          "score": 79.23,
+          "end_pld": 0.7723,
+          "k_pct": 51.7,
+          "live_pct": 100.0
+        },
+        "math500": {
+          "score": 72.4,
+          "end_pld": 0.5919,
+          "k_pct": 53.0,
+          "live_pct": 99.3
+        },
+        "mbpp_plus": {
+          "score": 55.29,
+          "end_pld": 0.8251,
+          "k_pct": 51.3,
+          "live_pct": 99.3
+        },
+        "ruler16k": {
+          "score": 50.21,
+          "end_pld": 0.2183,
+          "k_pct": 51.2,
+          "live_pct": 27.4
+        },
+        "ruler32k": {
+          "score": 47.23,
+          "end_pld": 0.2106,
+          "k_pct": 50.9,
+          "live_pct": 24.4
+        },
+        "longbench": {
+          "score": 27.25,
+          "end_pld": 0.2366,
+          "k_pct": 51.6,
+          "live_pct": 32.5
+        }
+      }
+    }
+  }
+}

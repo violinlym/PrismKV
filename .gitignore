@@ -1,0 +1,15 @@
+# Compiled shared libraries (auto-compiled on first run)
+*.so
+*.o
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Raw per-sample logs, caches, and model weights
+data_cache/
+checkpoints/
+results_*/
+*.db
+*.log
+*.tmp
+.DS_Store

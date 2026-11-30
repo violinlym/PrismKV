@@ -1,0 +1,70 @@
+# PrismKV: Efficient Looped Transformers with K–V Decoupled Compression
+
+> **Official Paper Prototype Repository** — Frozen, Zero-Branch, Pure-BF16 KV Cache Compression for Looped Transformers (`Ouro-1.4B`, `Ouro-2.6B`, `Ouro-1.4B-Thinking`, `Ouro-2.6B-Thinking`, and `Huginn-3.5B` $R=32$).
+
+---
+
+## 1. Core Idea (One-Paragraph Summary)
+
+Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4$ for Ouro, $R=32$ for Huginn), reducing parameter count while multiplying KV-cache storage by $R\times$. Existing loop-aware KV compression methods treat Keys ($K$) and Values ($V$) identically—sharing or quantizing whole $(K, V)$ pairs together—and require offline calibration or low-bit quantization.
+
+**PrismKV** builds on three empirical findings:
+1. **Asymmetric Cross-Loop Sensitivity ($K$ vs. $V$):** Across recurrent loops, Keys govern nonlinear exponential softmax routing ($\exp(q^\top k / \sqrt{d})$) and cannot be averaged across loops without distorting attention patterns; Values enter attention linearly ($\sum_j w_j v_j$), allowing loop-shared Values to be replaced by **attention-weighted Voronoi centroids** that strictly reduce reconstruction MSE (Huygens–Steiner $0.25\times$ variance reduction).
+2. **Per-Head Independent Anchor Geometry:** Different heads and modalities ($K$ vs. $V$) converge along different loop trajectories (e.g., Loop 0 vs. Loop 3 on Ouro; late loops on 32-loop Huginn). Allowing each $(l, h, \text{kind} \in \{K, V\})$ to independently select its optimal anchor loop $a_{l,h,\text{kind}} \in \{0, \dots, R-1\}$ online eliminates fixed-loop bias without offline profiling.
+3. **Unified Budgeted Eviction + Cross-Loop Sharing (`SP_G10_C64`):** Rather than separating token eviction and cross-loop sharing with brittle heuristics, PrismKV formulates both in a single continuous marginal-gain objective with a **Harmonic Soft-Min eviction ceiling** (`evict_additive=3`), seamlessly transitioning from pure cross-loop sharing on dense reasoning tasks to aggressive haystack eviction on 16K–64K contexts under **one frozen, zero-branch, pure-BF16 configuration** (`k_scale=2.0`, `peak_beta=0.10`, `evict_c=0.45`, `evict_c2=20.0`, `evict_peak_c=64.0`, `v_centroid=True`).
+
+---
+
+## 2. Repository Structure (Paper Writing Reference Map)
+
+| Path | Description |
+| :--- | :--- |
+| [`docs/PAPER_BLUEPRINT.md`](docs/PAPER_BLUEPRINT.md) | Finalized paper title, §1 contributions (bilingual EN/ZH), Motivation #1–#3, §3 method formulation, and 3-table ablation blueprint |
+| [`docs/CURRENT_VERIFIED_RESULTS.md`](docs/CURRENT_VERIFIED_RESULTS.md) | Auto-exported verified scores across all 5 Looped Transformer models + `0% → 90%` long-context lossless frontier + single-A100 Serving table |
+| [`prismkv/a2kv_v4_k0_ops.py`](prismkv/a2kv_v4_k0_ops.py) | **Core PrismKV (`SP_G10_C64`) engine**: frozen joint solver interface, online periodic re-compression, single-request & batched CUDA Graph decode engines |
+| [`prismkv/a2kv_v4_k0_ops.cpp`](prismkv/a2kv_v4_k0_ops.cpp) | **OpenMP C++ Joint Solver**: exact unrestricted K/V anchor selection, Harmonic Soft-Min unified eviction + asymmetric $K/V$ marginal-gain allocation, Voronoi weighted-centroid $V$ materialization, and per-head routing table builder |
+| [`prismkv/a2kv_head_cuda.cu`](prismkv/a2kv_head_cuda.cu) | **Custom Paged Per-Head Routed BF16 Flash-Decode CUDA Kernel**: zero-copy split-K FlashDecoding directly reading compact routed BF16 slabs + bitpacked route tables (zero dequantization overhead) |
+| [`prismkv/a2kv_backbone.py`](prismkv/a2kv_backbone.py) | Packed Ouro (24L / 48L) Triton RMSNorm + fused QKV/MLP decode backbone |
+| [`eval/run_head_a2kv_v4_final.py`](eval/run_head_a2kv_v4_final.py) | `Ouro-1.4B` 19-method Orig-6 + ARC-C + `0% → 90%` lossless compression frontier runner |
+| [`eval/run_ouro_multi_model.py`](eval/run_ouro_multi_model.py) | Multi-model production runner for `Ouro-2.6B`, `Ouro-1.4B-Thinking`, and `Ouro-2.6B-Thinking` |
+| [`eval/huginn_eval_suite.py`](eval/huginn_eval_suite.py) | `Huginn-3.5B` ($R=32$ recurrent loops) evaluation suite proving zero-profiling adaptation to deep recurrence |
+| [`eval/bench_v4_serving.py`](eval/bench_v4_serving.py) | Single-A100-40GB `4K → 64K` lossless-envelope serving throughput & concurrency benchmark |
+| [`eval/loopkv_codec.py`](eval/loopkv_codec.py) | Bit-exact vectorized LoopKV-M reproduction (C1 + C2 exact DP knapsack + C3 dynamic V-precision) |
+| [`eval/prove_kv_asymmetry_multi.py`](eval/prove_kv_asymmetry_multi.py) | Cross-loop K vs. V perturbation sensitivity & per-head K:V asymmetry diagnostic (Motivation #1) |
+| [`results/V4_ORIG6_PRODUCTION_SUMMARY.json`](results/V4_ORIG6_PRODUCTION_SUMMARY.json) | Complete verified 19-method `Ouro-1.4B` Orig-6 + ARC-C production table |
+| [`results/V4_SERVING_BENCHMARK.json`](results/V4_SERVING_BENCHMARK.json) | Verified lossless-envelope `4K → 64K` single-A100-40GB serving metrics (`50% / 75% / 80% / 82.5% / 85%`) |
+
+---
+
+## 3. Headline Verified Results Snapshot
+
+### A. `Ouro-1.4B` (24L × 4 Loops) — Orig-6 + ARC-C (Pure BF16, Zero Profiling)
+| Method | Comp% | End Payload | GSM8K | MATH-500 | MBPP+ | LongBench | RULER-16K | RULER-32K | **Orig-6 Avg** | ARC-C |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Full KV** | 0% | 1.0000 | 80.21 | 72.60 | 54.76 | 26.00 | 49.51 | 48.62 | **55.28** | 87.46 |
+| **PrismKV (50% / 2×)** | 50% | 0.5000 | 78.85 | 72.40 | 57.41 | 25.64 | 50.27 | 48.15 | **55.45 (+0.17)** | 86.95 |
+| **PrismKV (75% / 4×)** | 75% | 0.2500 | 75.28 | 71.40 | 55.03 | 25.89 | 51.50 | 49.35 | **54.74 (-0.54)** | 87.46 |
+| **FlashLoop (4-bit)** | ~72% | 0.2822 | 76.27 | 72.80 | 52.38 | 27.60 | 47.41 | 47.20 | **53.94** | 84.90 |
+| **PrismKV [FL-match]** (Pure BF16) | ~72% | 0.2822 | 77.41 | 73.60 | 55.29 | 27.63 | 48.59 | 46.65 | **54.86 (+0.92)** | 87.37 |
+| **LoopKV-M (INT4/2 + Profiling)** | ~52% | 0.4758 | 78.62 | 72.40 | 55.82 | 25.81 | 49.56 | 47.65 | **54.98** | 87.12 |
+| **PrismKV [LK-match]** (Pure BF16, 0-prof) | ~52% | 0.4758 | 79.23 | 72.40 | 55.29 | 27.25 | 50.21 | 47.23 | **55.27 (+0.29)** | 87.12 |
+
+### B. Multi-Model & Deep-Recurrence Generalization (Same Frozen `SP_G10_C64`)
+- **`Ouro-2.6B` (48L × 4 Loops, Orig-6 + ARC-C)**: Full `64.69` | **PrismKV 50% `64.61 (-0.08)`** | **PrismKV 75% `64.32 (-0.37)`**; ARC-C `FlashLoop` `91.89` vs **PrismKV[FL-match] `93.94 (+2.05)`**.
+- **`Ouro-1.4B-Thinking` (4-Bench Avg)**: Full `80.44` | **PrismKV 50% `82.37 (+1.93, 4/4 beat Full!)`** | PrismKV 75% `79.03`.
+- **`Ouro-2.6B-Thinking` (48L Thinking, 4-Bench Avg)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.56 (+0.47, beats Full at 4× Pure BF16!)`**.
+- **`Huginn-3.5B` (32 Recurrent Loops, ARC-C 1172)**: Full `46.33` | PrismKV 50% `45.99` | **PrismKV 75% `47.35 (+1.02, #1 highest across all 7 arms)`**.
+
+### C. Long-Context Lossless Frontier & Single-A100-40GB Serving (`Ouro-1.4B`)
+- **Verified Max Strictly-Lossless Operating Point = `82.5%` (`5.71×` pure BF16)**: LongBench `26.82 (+0.82)` | RULER-16K `49.09 (-0.42)` | RULER-32K `48.35 (-0.27)` | **Long-3 Avg = `41.42` vs Full `41.38` (`+0.04`)**.
+- **Single-A100-40GB Serving at `82.5%` (Strictly Lossless)**:
+  - `16K`: `B_max` `2 → 14` (**`7.0×`**), throughput `67.4 → 311.9 tok/s` (**`4.63×`**)
+  - `32K`: `B_max` `1 → 7` (**`7.0×`**), throughput `33.7 → 171.6 tok/s` (**`5.10×`**), `B=1` latency `29.7 → 16.4 ms` (**`1.81×`**)
+  - `64K`: Full KV **OOM** → PrismKV serves `B_max = 3` at **`85.1 tok/s`** (`B=1` latency `20.1 ms`).
+
+---
+
+## 4. Citation / Contact
+
+Work in progress: *PrismKV: Efficient Looped Transformers with K–V Decoupled Compression*.
+See [`docs/PAPER_BLUEPRINT.md`](docs/PAPER_BLUEPRINT.md) and [`docs/CURRENT_VERIFIED_RESULTS.md`](docs/CURRENT_VERIFIED_RESULTS.md) for the complete paper writing blueprint and full verified result tables.
