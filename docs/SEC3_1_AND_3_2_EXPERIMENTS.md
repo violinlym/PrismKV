@@ -11,8 +11,8 @@ All numbers below are 100% verified from full-dataset evaluations (GSM8K `N=1,31
 | Method | K : V Budget | KV Ratio | **Ouro-1.4B GSM8K** | **Ouro-1.4B MBPP+** | **Ouro-1.4B Avg** | **Ouro-2.6B GSM8K** | **Ouro-2.6B MBPP+** | **Ouro-2.6B Avg** |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Full KV** | `4 : 4` | `100.0%` | **80.21** | **54.76** | **67.49** | **87.95** | **61.90** | **74.93** |
-| H2O @ 4× *(token pruning)* | prune | `25.0%` | 1.44 | 3.44 | 2.44 | 5.18* | — | — |
-| R-KV @ 4× *(token pruning)* | prune | `25.0%` | 0.30 | 3.70 | 2.00 | 12.44* | — | — |
+| H2O @ 4× *(token pruning)* | prune | `25.0%` | 1.44 | 3.44 | 2.44 | 14.03 | 5.29 | 9.66 |
+| R-KV @ 4× *(token pruning)* | prune | `25.0%` | 0.30 | 3.70 | 2.00 | 9.40 | 1.85 | 5.63 |
 | First-Loop Reuse *(single-loop)* | `1 : 1` | `25.0%` | 19.41 | 0.00 | 9.71 | 4.78 | 3.44 | 4.11 |
 | FTS *(static half-loop)* | `2 : 2` | `50.0%` | 73.39 | 55.03 | 64.21 | 84.53 | 60.32 | 72.43 |
 | **Avg-K, Avg-V** *(symmetric uniform)* | `1 : 1` | `25.0%` | 11.98 | 3.17 | 7.58 | 19.18 | 25.40 | 22.29 |
@@ -23,7 +23,7 @@ All numbers below are 100% verified from full-dataset evaluations (GSM8K `N=1,31
 | **Exact-K ($M_K{=}2$), Centroid-V** *(static decoupled)* | `2 : 1` | `37.5%` | **73.84** | **55.03** | **64.44** | **86.05** | **57.41** | **71.73** |
 | **PrismKV (4×, dynamic decoupled)** | adaptive | **`25.0%`** | **75.28** | **55.03** | **65.16** | **88.86** | **62.17** | **75.52** |
 
-*\*Note: `Ouro-2.6B` `full_k_avg_v` GSM8K (`976/1319` = 4.30%) and `h2o_75`/`rkv_75` (`386/1319`) are finishing final items and will be refreshed once 1319/1319 completes.*
+*All cells above are 100% verified on full GSM8K (`N=1,319`) and full MBPP+ (`N=378`).*
 
 ### Key Empirical Observations (OB 1 / OB 2 / OB 3)
 - **OB 1 (Existing pruning & symmetric static sharing collapse)**: At 4× compression (`25%` KV), token pruning (`H2O`: 2.44 avg, `R-KV`: 2.00 avg on Ouro-1.4B) and symmetric single-loop sharing (`First-Loop`: 9.71 / 4.11; `Avg-K, Avg-V`: 7.58 / 22.29) suffer catastrophic collapse across both math and code.
@@ -46,8 +46,8 @@ All numbers below are 100% verified from full-dataset evaluations (GSM8K `N=1,31
 \midrule
 Full KV & $4{:}4$ & 100.0 & 80.21 & 54.76 & 67.49 & 87.95 & 61.90 & 74.93 \\
 \midrule
-H2O @ 4$\times$ & prune & 25.0 & 1.44 & 3.44 & 2.44 & -- & -- & -- \\
-R-KV @ 4$\times$ & prune & 25.0 & 0.30 & 3.70 & 2.00 & -- & -- & -- \\
+H2O @ 4$\times$ & prune & 25.0 & 1.44 & 3.44 & 2.44 & 14.03 & 5.29 & 9.66 \\
+R-KV @ 4$\times$ & prune & 25.0 & 0.30 & 3.70 & 2.00 & 9.40 & 1.85 & 5.63 \\
 First-Loop Reuse & $1{:}1$ & 25.0 & 19.41 & 0.00 & 9.71 & 4.78 & 3.44 & 4.11 \\
 FTS (Static $2{:}2$) & $2{:}2$ & 50.0 & 73.39 & 55.03 & 64.21 & 84.53 & 60.32 & 72.43 \\
 \midrule
