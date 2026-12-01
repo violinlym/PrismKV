@@ -36,6 +36,7 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | [`results/V4_ORIG6_PRODUCTION_SUMMARY.json`](results/V4_ORIG6_PRODUCTION_SUMMARY.json) | Complete verified 19-method `Ouro-1.4B` Orig-6 + ARC-C production table |
 | [`results/OURO_2.6B_7BENCH_SUMMARY.json`](results/OURO_2.6B_7BENCH_SUMMARY.json) | Complete verified 7-dataset `Ouro-2.6B` (48L × 4) Full / PrismKV / FlashLoop / LoopKV-M aligned summary |
 | [`results/HUGINN_3.5B_4BENCH_SUMMARY.json`](results/HUGINN_3.5B_4BENCH_SUMMARY.json) | Complete verified 4-dataset `Huginn-3.5B` ($R=32$ recurrent loops) all 7 arms summary |
+| [`results/OURO_1.4B_THINKING_4BENCH_SUMMARY.json`](results/OURO_1.4B_THINKING_4BENCH_SUMMARY.json) | Complete verified 4-dataset `Ouro-1.4B-Thinking` (`<think>` CoT) all 7 arms summary (`28/28` cells) |
 | [`results/V4_GPU_TTFT_BENCHMARK.json`](results/V4_GPU_TTFT_BENCHMARK.json) | Verified `4K → 32K` Pure-GPU CUDA solver parity (`99.9998–100.0000%`) & TTFT latency breakdown (`57×–82.7×` compression speedup) |
 | [`results/V4_SERVING_BENCHMARK.json`](results/V4_SERVING_BENCHMARK.json) | Verified lossless-envelope `4K → 64K` single-A100-40GB serving metrics (`50% / 75% / 80% / 82.5% / 85%`) |
 
@@ -76,9 +77,18 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | **LoopKV-M (INT4/2 + Profiling)** | 0.7076 | 46.50 | 33.74 | 26.46 | 15.20 | **30.48** | +0.35 |
 | **PrismKV [LK-match]** (Pure BF16) | 0.7076 | 46.25 | **34.12** | **26.72** | 13.60 | **30.17** | +0.04 |
 
-### D. Thinking Models Generalization (Same Frozen `SP_G10_C64`)
-- **`Ouro-1.4B-Thinking` (4-Bench Avg)**: Full `80.44` | **PrismKV 50% `82.37 (+1.93, 4/4 beat Full & LoopKV-M!)`** | PrismKV 75% `79.03` | FlashLoop `79.96` | LoopKV-M `81.36`.
-- **`Ouro-2.6B-Thinking` (48L Thinking, 4-Bench Avg)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.56 (+0.47, beats Full at 4× Pure BF16!)`**.
+### D. `Ouro-1.4B-Thinking` (`<think>` CoT) — Complete 4-Benchmark Table (100% Verified, Zero Profiling)
+| Method | Mean End Payload | ARC-C (1172) | GSM8K (1319) | MBPP+ (378) | MATH-500 (500) | **4-Bench Avg** | Δ vs Full |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Full KV (0%)** | 1.0000 | 91.72 | 92.42 | 67.20 | 70.40 | **80.44** | +0.00 |
+| **PrismKV (50% / 2× Pure BF16)** | 0.5000 | **91.98** | **93.25** | **70.63** | **73.60** | **82.37 (#1)** | **+1.93** |
+| **PrismKV (75% / 4× Pure BF16)** | **0.2500** | 90.87 | 90.83 | 65.61 | 68.80 | **79.03** | -1.41 |
+| **FlashLoop (4-bit)** | 0.3308 | 91.89 | 91.51 | 69.05 | 67.40 | **79.96** | -0.48 |
+| **PrismKV [FL-match]** (Pure BF16) | 0.3308 | **91.89** | **92.19** | **70.11** | **74.40** | **82.15 (+2.19)** | **+1.71** |
+| **LoopKV-M (INT4/2 + Profiling)** | 0.5305 | 91.55 | 92.57 | **69.31** | 72.00 | **81.36** | +0.92 |
+| **PrismKV [LK-match]** (Pure BF16, 0-prof) | 0.5305 | **91.98** | **93.03** | 68.52 | **73.00** | **81.63 (+0.27)** | **+1.19** |
+
+- **`Ouro-2.6B-Thinking` (48L Thinking, 4-Bench Avg — aligned baselines in progress)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.56 (+0.47, beats Full at 4× Pure BF16!)`** *(ARC-C: FlashLoop `93.52`, LoopKV-M `94.20`; GSM8K: FlashLoop `95.07` vs PrismKV 75% `95.38` & 50% `95.45`!)*.
 
 ### E. Long-Context Lossless Frontier, Pure-GPU TTFT & Single-A100-40GB Serving (`Ouro-1.4B`)
 - **Verified Max Strictly-Lossless Operating Point = `82.5%` (`5.71×` pure BF16)**: LongBench `26.82 (+0.82)` | RULER-16K `49.09 (-0.42)` | RULER-32K `48.35 (-0.27)` | **Long-3 Avg = `41.42` vs Full `41.38` (`+0.04`)**.
