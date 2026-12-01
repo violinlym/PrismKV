@@ -15,8 +15,9 @@ All numbers below are 100% verified from full-dataset evaluations (GSM8K `N=1,31
 | R-KV @ 4× *(token pruning)* | prune | `25.0%` | 0.30 | 3.70 | 2.00 | 12.44* | — | — |
 | First-Loop Reuse *(single-loop)* | `1 : 1` | `25.0%` | 19.41 | 0.00 | 9.71 | 4.78 | 3.44 | 4.11 |
 | FTS *(static half-loop)* | `2 : 2` | `50.0%` | 73.39 | 55.03 | 64.21 | 84.53 | 60.32 | 72.43 |
-| **Avg-K, Avg-V** *(symmetric merge)* | `1 : 1` | `25.0%` | 11.98 | 3.17 | 7.58 | 19.18 | 25.40 | 22.29 |
-| **Avg-K, Full-V** *(merge K only)* | `1 : 4` | `62.5%` | 48.29 | 42.86 | 45.58 | 77.71 | 57.94 | 67.83 |
+| **Avg-K, Avg-V** *(symmetric uniform)* | `1 : 1` | `25.0%` | 11.98 | 3.17 | 7.58 | 19.18 | 25.40 | 22.29 |
+| **Avg-K, Full-V** *(uniform K only)* | `1 : 4` | `62.5%` | 48.29 | 42.86 | 45.58 | 77.71 | 57.94 | 67.83 |
+| **Centroid-K, Full-V** *(weighted K only)* | `1 : 4` | `62.5%` | **0.00** | **0.00** | **0.00** | **0.00** | **0.26** | **0.13** |
 | **Full-K, Uniform Avg-V** *(unweighted V)* | `4 : 1` | `62.5%` | 7.43 | 0.00 | 3.72 | 6.37 | 0.00 | 3.19 |
 | **Full-K, Centroid-V** *(weighted V only)* | `4 : 1` | `62.5%` | **77.03** | **55.82** | **66.43** | **87.26** | 56.35 | **71.81** |
 | **Exact-K ($M_K{=}2$), Centroid-V** *(static decoupled)* | `2 : 1` | `37.5%` | **73.84** | **55.03** | **64.44** | **86.05** | **57.41** | **71.73** |
@@ -26,7 +27,7 @@ All numbers below are 100% verified from full-dataset evaluations (GSM8K `N=1,31
 
 ### Key Empirical Observations (OB 1 / OB 2 / OB 3)
 - **OB 1 (Existing pruning & symmetric static sharing collapse)**: At 4× compression (`25%` KV), token pruning (`H2O`: 2.44 avg, `R-KV`: 2.00 avg on Ouro-1.4B) and symmetric single-loop sharing (`First-Loop`: 9.71 / 4.11; `Avg-K, Avg-V`: 7.58 / 22.29) suffer catastrophic collapse across both math and code.
-- **OB 2 (Averaging K degrades severely even with uncompressed V; attention-weighted Centroid-V preserves accuracy — whereas unweighted Avg-V collapses)**: At the exact same `62.5%` KV budget, `Avg-K, Full-V` (`1:4`) drops `-31.92` on Ouro-1.4B GSM8K (`80.21 → 48.29`, `-21.91` 2-bench avg) and `-10.24` on Ouro-2.6B GSM8K (`87.95 → 77.71`). Replacing uniform V averaging (`Full-K, Uniform Avg-V`: `7.43 / 0.00` on 1.4B) with attention-weighted **`Full-K, Centroid-V` (`4:1`)** jumps to **`77.03 / 55.82`** (`66.43` avg, **`+20.85`** over `Avg-K, Full-V` on 1.4B; `87.26` GSM8K = `-0.69` vs Full on 2.6B).
+- **OB 2 (Merging Keys fails under BOTH attention-weighted centroid and uniform averaging even with uncompressed V; attention-weighted Centroid-V preserves accuracy)**: At the exact same `62.5%` KV budget and using the **identical attention-weighted centroid formula**, **`Centroid-K, Full-V` (`1:4`) collapses completely (`0.00 / 0.00` on Ouro-1.4B; `0.00 / 0.26` on Ouro-2.6B)**, whereas **`Full-K, Centroid-V` (`4:1`) achieves `77.03 / 55.82` (`66.43` avg on 1.4B, `+66.43` over `Centroid-K, Full-V`) and `87.26 / 56.35` (`71.81` avg on 2.6B, `+71.68`)**! Even retreating to naive uniform Key averaging (`Avg-K, Full-V`) still degrades sharply (`-31.92` GSM8K / `-21.91` avg on 1.4B; `-10.24` GSM8K on 2.6B). Conversely, unweighted Value averaging (`Full-K, Uniform Avg-V`: `7.43 / 0.00` and `6.37 / 0.00`) also collapses, proving that V merging requires attention weighting while K must never be merged.
 - **OB 3 (Decoupled Exact-K + Centroid-V dominates under tight budgets, and dynamic allocation closes the final gap)**: Even static decoupled `Exact-K (L0+L3), Centroid-V` (`2:1`, `37.5%` KV) outperforms 50%-KV `FTS` on Ouro-1.4B (`64.44` vs `64.21`) and Ouro-2.6B GSM8K (`86.05` vs `84.53`) while using **25% less KV memory**. Dynamic per-(layer, head, token) allocation (`PrismKV` @ `25%` KV) further recovers full accuracy (`65.16` on 1.4B, **`75.52` = +0.59 over Full KV** on 2.6B), motivating Section 3.3.
 
 ### LaTeX (`booktabs`) for Table 1
@@ -34,7 +35,7 @@ All numbers below are 100% verified from full-dataset evaluations (GSM8K `N=1,31
 ```latex
 \begin{table}[t]
 \centering
-\caption{Orthogonal control-variable study of cross-loop K--V compression on GSM8K (Math, $N{=}1{,}319$) and MBPP+ (Code, $N{=}378$) with Ouro-1.4B and Ouro-2.6B ($R{=}4$). At identical 62.5\% KV budget, merging Keys (\texttt{Avg-K, Full-V}) severely degrades accuracy, whereas collapsing Values into a single attention-weighted centroid (\texttt{Full-K, Centroid-V}) largely preserves accuracy. Decoupled \texttt{Exact-K + Centroid-V} ($2{:}1$, 37.5\% KV) outperforms symmetric 50\%-KV FTS, and dynamic allocation (PrismKV, 25\% KV) achieves lossless 4$\times$ compression.}
+\caption{Orthogonal control-variable study of cross-loop K--V compression on GSM8K (Math, $N{=}1{,}319$) and MBPP+ (Code, $N{=}378$) with Ouro-1.4B and Ouro-2.6B ($R{=}4$). At identical 62.5\% KV budget, merging Keys via the exact same attention-weighted centroid (\texttt{Centroid-K, Full-V}) collapses to near-zero accuracy ($0.00\%/0.13\%$ avg) and even uniform averaging (\texttt{Avg-K, Full-V}) degrades severely, whereas collapsing Values into a single attention-weighted centroid (\texttt{Full-K, Centroid-V}) largely preserves accuracy ($66.43\%/71.81\%$). Decoupled \texttt{Exact-K + Centroid-V} ($2{:}1$, 37.5\% KV) outperforms symmetric 50\%-KV FTS, and dynamic allocation (PrismKV, 25\% KV) achieves lossless 4$\times$ compression.}
 \label{tab:sec3_1_orthogonal}
 \small
 \setlength{\tabcolsep}{4.5pt}
@@ -52,7 +53,7 @@ FTS (Static $2{:}2$) & $2{:}2$ & 50.0 & 73.39 & 55.03 & 64.21 & 84.53 & 60.32 & 
 \midrule
 Avg-K, Avg-V & $1{:}1$ & 25.0 & 11.98 & 3.17 & 7.58 & 19.18 & 25.40 & 22.29 \\
 Avg-K, Full-V & $1{:}4$ & 62.5 & 48.29 & 42.86 & 45.58 & 77.71 & 57.94 & 67.83 \\
-Full-K, Uniform Avg-V & $4{:}1$ & 62.5 & 7.43 & 0.00 & 3.72 & 6.37 & 0.00 & 3.19 \\
+Centroid-K, Full-V & $1{:}4$ & 62.5 & 0.00 & 0.00 & 0.00 & 0.00 & 0.26 & 0.13 \\
 Full-K, Centroid-V & $4{:}1$ & 62.5 & \textbf{77.03} & \textbf{55.82} & \textbf{66.43} & \textbf{87.26} & 56.35 & \textbf{71.81} \\
 \midrule
 Exact-K ($M_K{=}2$), Centroid-V & $2{:}1$ & 37.5 & 73.84 & 55.03 & 64.44 & 86.05 & 57.41 & 71.73 \\

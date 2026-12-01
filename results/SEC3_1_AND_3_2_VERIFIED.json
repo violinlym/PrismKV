@@ -60,6 +60,21 @@
           "correct": 208,
           "scored": 378
         }
+      },
+      "centroid_k_full_v": {
+        "gsm8k": {
+          "done": 1319,
+          "total": 1319,
+          "score": 0.0,
+          "correct": 0
+        },
+        "mbpp_plus": {
+          "done": 378,
+          "total": 378,
+          "score": 0.0,
+          "correct": 0,
+          "scored": 378
+        }
       }
     },
     "ouro_2.6b": {
@@ -120,6 +135,21 @@
           "total": 378,
           "score": 57.41,
           "correct": 217,
+          "scored": 378
+        }
+      },
+      "centroid_k_full_v": {
+        "gsm8k": {
+          "done": 1319,
+          "total": 1319,
+          "score": 0.0,
+          "correct": 0
+        },
+        "mbpp_plus": {
+          "done": 378,
+          "total": 378,
+          "score": 0.26,
+          "correct": 1,
           "scored": 378
         }
       }
