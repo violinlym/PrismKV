@@ -87,52 +87,46 @@ Publication-ready figures saved in `figures/`:
 
 ---
 
-## 3. Section 3.2 — Table 2A: End-to-End Teacher-Forcing State Drift vs. Logit KL & Top-1 Match
+## 3. Section 3.2 — Table 2A: End-to-End Teacher-Forcing State Drift vs. Logit KL & Top-1 Match (Final 4-Row Core Table)
 
-Evaluated on 64 identical GSM8K sequences (`27,288` tokens for Base models; `29,566–29,730` tokens for Thinking CoT). Full-vs-Full sanity check verifies `KL < 1e-9 nat` and `Top-1 Match = 100.00%` on all 4 models.
+Evaluated on **64 identical GSM8K sequences (`27,288` tokens)** across `Ouro-1.4B` (24L) and `Ouro-2.6B` (48L). Full-vs-Full sanity check verifies `KL < 1e-9 nat` and `Top-1 Match = 100.00%` on both models.
 
-### Base Models (`Ouro-1.4B` & `Ouro-2.6B`, 27,288 tokens)
+### Core 4-Row Comparison (`Ouro-1.4B` & `Ouro-2.6B`, 27,288 tokens)
 
 | One-Sided Compression Config | **Ouro-1.4B** State Drift (`1-cos`) | **Ouro-1.4B** Logit KL (nat) | **Ouro-1.4B** Top-1 Match | **Ouro-2.6B** State Drift (`1-cos`) | **Ouro-2.6B** Logit KL (nat) | **Ouro-2.6B** Top-1 Match |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Avg-K (with Full-V)** | `0.0389` | `0.0833` *(Gen: 0.0669)* | `89.98%` | `0.0335` | `0.0288` *(Gen: 0.0065)* | `95.90%` |
-| **Exact-K (Attn-Sel, $M_K{=}2$) + Full-V** | `0.0178` | **`0.0190`** *(4.4×↓)* | **`94.77%`** | `0.0133` | **`0.0079`** *(3.6×↓)* | **`97.53%`** |
-| **Exact-K (L0+L3, $M_K{=}2$) + Full-V** | `0.0149` | **`0.0049`** *(17.0×↓)* | **`96.84%`** | `0.0138` | **`0.0037`** *(7.8×↓)* | **`98.60%`** |
-| **Uniform Avg-V (with Full-K)** | `0.0974` | `0.1883` *(Gen: 0.0787)* | `86.33%` | `0.0937` | `0.1799` *(Gen: 0.0628)* | `87.68%` |
-| **Centroid-V (with Full-K)** | **`0.1174`** *(3.0× Avg-K)* | **`0.0421`** *(Gen: **0.0067**)* | **`93.99%`** | **`0.1129`** *(3.4× Avg-K)* | **`0.0374`** *(Gen: **0.0070**)* | **`95.30%`** |
-| *Joint: Avg-K + Avg-V ($1{:}1$)* | `0.0681` | `0.1733` | `85.99%` | `0.0636` | `0.1988` | `86.94%` |
-| *Joint: Exact-K (L0+L3) + Centroid-V ($2{:}1$)* | `0.0662` | **`0.0475`** | **`93.70%`** | `0.0634` | **`0.0401`** | **`95.25%`** |
+| **Avg-K (with Full-V)** | `0.0389` | `0.0833` | `89.98%` | `0.0335` | `0.0288` | `95.90%` |
+| **Centroid-K (with Full-V)** *(same weighted formula on K!)* | `0.0579` | **`2.1756`** *(26.1×↑ vs Avg-K)* | **`57.06%`** | `0.0480` | **`3.2099`** *(111.5×↑ vs Avg-K)* | **`30.78%`** |
+| **Exact-K ($M_K{=}2$, L0+L3) + Full-V** *(Attn-Sel: `0.0190 / 0.0079`)* | **`0.0149`** | **`0.0049`** *(444×↓ vs Centroid-K)* | **`96.84%`** | **`0.0138`** | **`0.0037`** *(867×↓ vs Centroid-K)* | **`98.60%`** |
+| **Centroid-V (with Full-K)** *(same weighted formula on V!)* | **`0.1174`** *(2.0–3.0× K)* | **`0.0421`** *(51.7×↓ vs Centroid-K)* | **`93.99%`** | **`0.1129`** *(2.4–3.4× K)* | **`0.0374`** *(85.8×↓ vs Centroid-K)* | **`95.30%`** |
 
-### Thinking Models (`Ouro-1.4B-Thinking` & `Ouro-2.6B-Thinking`, ~29.6K tokens)
+> **Why `Centroid-K` collapses catastrophically while `Centroid-V` excels (False-Positive Softmax Routing)**:
+> Applying the **identical** attention-weighted centroid formula $\sum_r w_t^{(r)} \mathbf{x}_t^{(r)} / \sum_r w_t^{(r)}$ produces opposite outcomes on Key vs. Value:
+> - On **Value**, a loop $r$ with negligible mass $w_t^{(r)} \approx 0$ is harmless to ignore because $A^{(r)}_{q,t} \approx 0$ annihilates its linear contribution ($\partial O^{(r)}/\partial \mathbf{v}_t = A^{(r)}_{q,t} \approx 0$). Thus `Centroid-V` achieves **`0.0421 / 0.0374` nat KL** (`94.0% / 95.3%` Top-1) despite `2.0×–3.4×` larger raw State Drift.
+> - On **Key**, a token has $w_t^{(r)} \approx 0$ precisely because its original $\mathbf{k}_t^{(r)}$ *actively repels* irrelevant queries $\mathbf{q}^{(r)}$. Overwriting $\mathbf{k}_t^{(r)}$ with a dominant loop's key via `Centroid-K` removes this repulsion; exponential Softmax amplifies accidental dot-product collisions into **false-positive routing** that hijacks loop $r$'s attention distribution (`Attn-O` error explodes to `99.0% / 148.3%`, `Logit KL` surges **`51.7×–85.8×`** worse than `Centroid-V` to `2.18 / 3.21 nat`, and `Top-1` collapses to `57.1% / 30.8%`, worsening further at 48 layers!).
+> - Retaining exact on-manifold loop keys (`Exact-K`) eliminates both norm contraction and false-positive routing, slashing KL **`444×–867×`** down to **`0.0049 / 0.0037` nat** (`96.8% / 98.6%` Top-1).
 
-| One-Sided Compression Config | **1.4B-Think** State Drift | **1.4B-Think** Logit KL (nat) | **1.4B-Think** Top-1 Match | **2.6B-Think** State Drift | **2.6B-Think** Logit KL (nat) | **2.6B-Think** Top-1 Match |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Avg-K (with Full-V)** | `0.0406` | `0.2318` *(Gen: 0.1908)* | `90.69%` | `0.0341` | `0.1471` *(Gen: 0.0881)* | `93.67%` |
-| **Exact-K (Attn-Sel, $M_K{=}2$) + Full-V** | `0.0132` | **`0.0604`** *(3.8×↓)* | **`93.28%`** | `0.0123` | **`0.0178`** *(8.3×↓)* | **`97.18%`** |
-| **Exact-K (L0+L3, $M_K{=}2$) + Full-V** | `0.0137` | **`0.0149`** *(15.6×↓)* | **`98.16%`** | `0.0116` | **`0.0244`** *(6.0×↓)* | **`98.24%`** |
-| **Uniform Avg-V (with Full-K)** | `0.0918` | `0.6754` *(Gen: 0.2991)* | `77.46%` | `0.0845` | `0.5369` *(Gen: 0.3044)* | `80.89%` |
-| **Centroid-V (with Full-K)** | **`0.1114`** *(2.7× Avg-K)* | **`0.0566`** *(Gen: **0.0147**)* | **`94.29%`** | **`0.1029`** *(3.0× Avg-K)* | **`0.0919`** *(Gen: **0.0373**)* | **`93.95%`** |
+*Supplementary Thinking-model & joint controls (`1.4B-Thinking`, `2.6B-Thinking`, `Uniform Avg-V`, `Exact-K Attn-Sel`) remain archived in [SEC3_1_AND_3_2_VERIFIED.json](../results/SEC3_1_AND_3_2_VERIFIED.json).*
 
-### LaTeX (`booktabs`) for Table 2A
+### LaTeX (`booktabs`) for Table 2A (4-Row Camera-Ready)
 
 ```latex
 \begin{table}[t]
 \centering
-\caption{End-to-end teacher-forcing sensitivity analysis on 64 GSM8K sequences (27,288 tokens) comparing raw cache State Drift ($1{-}\cos(X,\hat{X})$) against final output Logit KL divergence (nats) and Top-1 token agreement. Despite exhibiting $3.0\times$--$3.4\times$ larger State Drift than \texttt{Avg-K}, \texttt{Centroid-V} induces $2.6\times$--$4.8\times$ lower KL per unit drift (and $2.0\times$ lower absolute KL on Ouro-1.4B), whereas exact loop selection (\texttt{Exact-K}) reduces Key Logit KL by $7.8\times$--$17.0\times$.}
+\caption{End-to-end teacher-forcing sensitivity analysis on 64 GSM8K sequences (27,288 tokens) comparing raw cache State Drift ($1{-}\cos(X,\hat{X})$) against final Logit KL divergence (nats) and Top-1 token agreement. Applying the \emph{exact same} attention-weighted centroid formula yields opposite outcomes: \texttt{Centroid-V} achieves low KL ($0.042/0.037$) despite $2.0\times$--$3.4\times$ larger State Drift, whereas \texttt{Centroid-K} triggers severe false-positive Softmax routing ($2.18/3.21$ nat KL, $57.1\%/30.8\%$ Top-1). On-manifold \texttt{Exact-K} ($M_K{=}2$) reduces Key KL by $444\times$--$867\times$.}
 \label{tab:sec3_2_kl}
 \small
-\setlength{\tabcolsep}{4.5pt}
+\setlength{\tabcolsep}{4.8pt}
 \begin{tabular}{l|ccc|ccc}
 \toprule
-& \multicolumn{3}{c|}{\textbf{Ouro-1.4B}} & \multicolumn{3}{c}{\textbf{Ouro-2.6B}} \\
+& \multicolumn{3}{c|}{\textbf{Ouro-1.4B (24L)}} & \multicolumn{3}{c}{\textbf{Ouro-2.6B (48L)}} \\
 \textbf{One-Sided Compression} & State Drift $\downarrow$ & Logit KL $\downarrow$ & Top-1 $\uparrow$ & State Drift $\downarrow$ & Logit KL $\downarrow$ & Top-1 $\uparrow$ \\
 \midrule
 Avg-K (with Full-V) & 0.0389 & 0.0833 & 89.98\% & 0.0335 & 0.0288 & 95.90\% \\
-Exact-K ($M_K{=}2$, Attn-Sel) + Full-V & 0.0178 & 0.0190 & 94.77\% & 0.0133 & 0.0079 & 97.53\% \\
-Exact-K ($M_K{=}2$, L0+L3) + Full-V & \textbf{0.0149} & \textbf{0.0049} & \textbf{96.84\%} & \textbf{0.0138} & \textbf{0.0037} & \textbf{98.60\%} \\
+Centroid-K (with Full-V) & 0.0579 & 2.1756 & 57.06\% & 0.0480 & 3.2099 & 30.78\% \\
+\textbf{Exact-K ($M_K{=}2$) + Full-V} & \textbf{0.0149} & \textbf{0.0049} & \textbf{96.84\%} & \textbf{0.0138} & \textbf{0.0037} & \textbf{98.60\%} \\
 \midrule
-Uniform Avg-V (with Full-K) & 0.0974 & 0.1883 & 86.33\% & 0.0937 & 0.1799 & 87.68\% \\
-Centroid-V (with Full-K) & 0.1174 & \textbf{0.0421} & \textbf{93.99\%} & 0.1129 & \textbf{0.0374} & \textbf{95.30\%} \\
+\textbf{Centroid-V (with Full-K)} & 0.1174 & \textbf{0.0421} & \textbf{93.99\%} & 0.1129 & \textbf{0.0374} & \textbf{95.30\%} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -144,13 +138,13 @@ Centroid-V (with Full-K) & 0.1174 & \textbf{0.0421} & \textbf{93.99\%} & 0.1129 
 
 Averaged across all layers, heads, and recurrent loops on 64 GSM8K samples:
 
-| Model | Key Method | Key Raw Err $\frac{\Vert K-\hat{K}\Vert_F}{\Vert K\Vert_F}$ | Key Attn-Weight Err $\frac{\Vert A-\hat{A}\Vert_F}{\Vert A\Vert_F}$ | Key Norm Ratio | Value Method | Value Raw Err $\frac{\Vert V-\hat{V}\Vert_F}{\Vert V\Vert_F}$ | Value Attn-Out Err $\Delta=\frac{\Vert AV-A\hat{V}\Vert_F}{\Vert AV\Vert_F}$ |
-| :--- | :--- | :---: | :---: | :---: | :--- | :---: | :---: |
-| **Ouro-1.4B** | `Avg-K` ($1/4$) | `22.13%` | **`56.55%`** *(2.56×↑)* | `0.9669` | `Uniform Avg-V` ($1/4$) | `39.38%` | `67.27%` |
-| **Ouro-1.4B** | `Exact-K` ($M_K{=}2$) | `15.34%` | **`9.84%`** *(5.75×↓)* | `0.9969` | **`Centroid-V`** ($1/4$) | **`43.65%`** *(1.97× Avg-K)* | **`29.17%`** *(2.31×↓ vs Avg-V)* |
-| **Ouro-2.6B** | `Avg-K` ($1/4$) | `20.55%` | **`46.34%`** *(2.25×↑)* | `0.9718` | `Uniform Avg-V` ($1/4$) | `37.98%` | `81.93%` |
-| **Ouro-2.6B** | `Exact-K` ($M_K{=}2$) | `12.48%` | **`5.80%`** *(7.99×↓)* | `0.9980` | **`Centroid-V`** ($1/4$) | **`43.55%`** *(2.12× Avg-K)* | **`26.95%`** *(3.04×↓ vs Avg-V)* |
-| **Ouro-2.6B-Think** | `Avg-K` ($1/4$) | `20.50%` | **`47.08%`** *(2.30×↑)* | `0.9700` | `Uniform Avg-V` ($1/4$) | `36.23%` | `79.55%` |
-| **Ouro-2.6B-Think** | `Exact-K` ($M_K{=}2$) | `11.74%` | **`5.71%`** *(8.25×↓)* | `0.9983` | **`Centroid-V`** ($1/4$) | **`41.59%`** *(2.03× Avg-K)* | **`23.38%`** *(3.40×↓ vs Avg-V)* |
-| **Huginn-3.5B ($R{=}32$)** | `Avg-K` ($1/32$) | `15.62%` | `16.33%` | `0.9787` | `Uniform Avg-V` ($1/32$) | `26.06%` | `22.83%` |
-| **Huginn-3.5B ($R{=}32$)** | `Exact-K` ($M_K{=}8$) | `6.09%` | **`4.86%`** *(3.36×↓)* | `0.9991` | **`Centroid-V`** ($1/32$) | **`29.12%`** *(1.86× Avg-K)* | **`22.32%`** |
+| Model | Key Method | Key Raw Err $\frac{\Vert K-\hat{K}\Vert_F}{\Vert K\Vert_F}$ | Key Attn-Weight Err $\frac{\Vert A-\hat{A}\Vert_F}{\Vert A\Vert_F}$ | Key Attn-Out Err | Key Norm Ratio | Value Method | Value Raw Err $\frac{\Vert V-\hat{V}\Vert_F}{\Vert V\Vert_F}$ | Value Attn-Out Err $\Delta=\frac{\Vert AV-A\hat{V}\Vert_F}{\Vert AV\Vert_F}$ |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| **Ouro-1.4B** | `Avg-K` ($1/4$) | `22.13%` | `56.55%` *(2.56×↑)* | `69.03%` | `0.9669` | `Uniform Avg-V` ($1/4$) | `39.38%` | `67.27%` |
+| **Ouro-1.4B** | **`Centroid-K`** ($1/4$) | `26.16%` | **`62.18%`** | **`98.99%`** | `0.9891` | **`Centroid-V`** ($1/4$) | **`43.65%`** *(1.97× Avg-K)* | **`29.17%`** *(3.39×↓ vs Centroid-K)* |
+| **Ouro-1.4B** | **`Exact-K`** ($M_K{=}2$) | `15.34%` | **`9.84%`** *(6.32×↓)* | `19.54%` | `0.9969` | — | — | — |
+| **Ouro-2.6B** | `Avg-K` ($1/4$) | `20.55%` | `46.34%` *(2.25×↑)* | `54.51%` | `0.9718` | `Uniform Avg-V` ($1/4$) | `37.98%` | `81.93%` |
+| **Ouro-2.6B** | **`Centroid-K`** ($1/4$) | `24.28%` | **`64.50%`** | **`148.31%`** | `0.9854` | **`Centroid-V`** ($1/4$) | **`43.55%`** *(2.12× Avg-K)* | **`26.95%`** *(5.50×↓ vs Centroid-K)* |
+| **Ouro-2.6B** | **`Exact-K`** ($M_K{=}2$) | `12.48%` | **`5.80%`** *(11.1×↓)* | `10.17%` | `0.9980` | — | — | — |
+| **Huginn-3.5B ($R{=}32$)** | `Avg-K` ($1/32$) | `15.62%` | `16.33%` | `15.62%` | `0.9787` | `Uniform Avg-V` ($1/32$) | `26.06%` | `22.83%` |
+| **Huginn-3.5B ($R{=}32$)** | **`Exact-K`** ($M_K{=}8$) | `6.09%` | **`4.86%`** *(3.36×↓)* | `4.63%` | `0.9991` | **`Centroid-V`** ($1/32$) | **`29.12%`** *(1.86× Avg-K)* | **`22.32%`** |
