@@ -326,13 +326,43 @@
 | `gsm8k` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 1319/1319 ✓ | **32.68** | -0.83 | 0.4725 | 100.0% |
 | `gsm8k` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 1319/1319 ✓ | **33.74** | +0.23 | 0.8331 | 100.0% |
 | `gsm8k` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 1319/1319 ✓ | **34.12** | +0.61 | 0.8331 | 100.0% |
-| `mbpp_plus` | Full KV (`full`) | 326/378 (in progress) | — | — | 1.0000 | 100.0% |
-| `mbpp_plus` | PrismKV (50%) (`head_a2kv_v4_50`) | 326/378 (in progress) | — | — | 0.5000 | 100.0% |
-| `mbpp_plus` | PrismKV (75%) (`head_a2kv_v4_75`) | 325/378 (in progress) | — | — | 0.2500 | 100.0% |
-| `mbpp_plus` | FlashLoop (4-bit) (`flashloop`) | 324/378 (in progress) | — | — | 0.8236 | 100.0% |
-| `mbpp_plus` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 323/378 (in progress) | — | — | 0.8231 | 100.0% |
-| `mbpp_plus` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 322/378 (in progress) | — | — | 0.9239 | 100.0% |
-| `mbpp_plus` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 322/378 (in progress) | — | — | 0.9239 | 100.0% |
+| `mbpp_plus` | Full KV (`full`) | 378/378 ✓ | **26.46** | +0.00 | 1.0000 | 100.0% |
+| `mbpp_plus` | PrismKV (50%) (`head_a2kv_v4_50`) | 378/378 ✓ | **26.19** | -0.27 | 0.5000 | 100.0% |
+| `mbpp_plus` | PrismKV (75%) (`head_a2kv_v4_75`) | 378/378 ✓ | **26.98** | +0.52 | 0.2500 | 100.0% |
+| `mbpp_plus` | FlashLoop (4-bit) (`flashloop`) | 378/378 ✓ | **26.46** | +0.00 | 0.8260 | 100.0% |
+| `mbpp_plus` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 378/378 ✓ | **26.98** | +0.52 | 0.8260 | 100.0% |
+| `mbpp_plus` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 378/378 ✓ | **26.46** | +0.00 | 0.9218 | 100.0% |
+| `mbpp_plus` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 378/378 ✓ | **26.72** | +0.26 | 0.9218 | 100.0% |
+| `math500` | Full KV (`full`) | 500/500 ✓ | **14.20** | +0.00 | 1.0000 | 100.0% |
+| `math500` | PrismKV (50%) (`head_a2kv_v4_50`) | 500/500 ✓ | **14.00** | -0.20 | 0.5000 | 100.0% |
+| `math500` | PrismKV (75%) (`head_a2kv_v4_75`) | 500/500 ✓ | **15.00** | +0.80 | 0.2500 | 100.0% |
+| `math500` | FlashLoop (4-bit) (`flashloop`) | 500/500 ✓ | **13.20** | -1.00 | 0.2951 | 100.0% |
+| `math500` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 500/500 ✓ | **14.80** | +0.60 | 0.2951 | 100.0% |
+| `math500` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 500/500 ✓ | **15.20** | +1.00 | 0.4978 | 100.0% |
+| `math500` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 500/500 ✓ | **13.60** | -0.60 | 0.4978 | 100.0% |
+
+### Huginn-3.5B ($R=32$) 4-Benchmark Complete Summary (100% Verified)
+
+| Method | Mean End Payload | ARC-C (1172) | GSM8K (1319) | MBPP+ (378) | MATH-500 (500) | **4-Bench Avg** | Δ vs Full |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Full KV (0%)** | 1.0000 | 46.33 | 33.51 | 26.46 | 14.20 | **30.13** | +0.00 |
+| **PrismKV (50% / 2×)** | 0.5000 | 45.99 | 33.36 | 26.19 | 14.00 | **29.89** | -0.24 |
+| **PrismKV (75% / 4× Pure BF16)** | **0.2500** | **47.35** | **33.51** | **26.98** | **15.00** | **30.71 (#1)** | **+0.58** |
+| **FlashLoop (4-bit)** | 0.4828 | 47.01 | 32.98 | 26.46 | 13.20 | **29.91** | -0.22 |
+| **PrismKV [FL-match]** (Pure BF16) | 0.4828 | 46.42 | 32.68 | **26.98** | **14.80** | **30.22 (+0.31)** | **+0.09** |
+| **LoopKV-M (INT4/2 + Profiling)** | 0.7076 | 46.50 | 33.74 | 26.46 | 15.20 | **30.48** | +0.35 |
+| **PrismKV [LK-match]** (Pure BF16) | 0.7076 | 46.25 | **34.12** | **26.72** | 13.60 | **30.17** | +0.04 |
+
+## Pure-GPU CUDA Compression Solver TTFT Scaling (Ouro-1.4B, Single A100-40GB, `br=0.25`)
+
+Verified `100.00%` per-head anchor match, `99.9998%–100.0000%` global dual mask match (`3.15M` masks), and `0.00000` On-Manifold Key max diff vs CPU OpenMP reference (`prismkv/prismkv_gpu_solver.cu`):
+
+| Context $N$ | Full KV Prefill | Legacy CPU OpenMP Comp. Overhead | **Pure-GPU CUDA Comp. Overhead** | **% of Prefill** | Post-Prefill (`d6 + anc + 4-pass Radix + mat`) | Speedup vs CPU |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 4K (`4096`) | 365.4 ms | +1,085.3 ms | **~20–25 ms** *(warm `329.0 ms` total)* | **~6%** | **7.7 ms** (`2.7 + 1.5 + 1.3 + 2.2`) | **~50×** |
+| 8K (`8192`) | 622.0 ms | +4,542.3 ms | **+60.9 ms** | **+9.8%** | **14.5 ms** (`5.0 + 2.9 + 2.6 + 4.0`) | **74.5×** |
+| 16K (`16384`) | 1,520.0 ms | +8,212.1 ms | **+99.3 ms** | **+6.5%** | **27.8 ms** (`9.7 + 5.9 + 5.0 + 7.2`) | **82.7×** |
+| 32K (`31996`) | 3,899.9 ms | +18,030.7 ms | **+316.3 ms** | **+8.1%** | **52.2 ms** (`18.9 + 11.0 + 9.0 + 13.3`) | **57.0×** |
 
 ## Single-A100-40GB Serving Throughput & Concurrency (Ouro-1.4B, Verified Lossless Envelope)
 

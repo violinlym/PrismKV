@@ -24,6 +24,8 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | [`prismkv/a2kv_v4_k0_ops.py`](prismkv/a2kv_v4_k0_ops.py) | **Core PrismKV (`SP_G10_C64`) engine**: frozen joint solver interface, online periodic re-compression, single-request & batched CUDA Graph decode engines |
 | [`prismkv/a2kv_v4_k0_ops.cpp`](prismkv/a2kv_v4_k0_ops.cpp) | **OpenMP C++ Joint Solver**: exact unrestricted K/V anchor selection, Harmonic Soft-Min unified eviction + asymmetric $K/V$ marginal-gain allocation, Voronoi weighted-centroid $V$ materialization, and per-head routing table builder |
 | [`prismkv/a2kv_head_cuda.cu`](prismkv/a2kv_head_cuda.cu) | **Custom Paged Per-Head Routed BF16 Flash-Decode CUDA Kernel**: zero-copy split-K FlashDecoding directly reading compact routed BF16 slabs + bitpacked route tables (zero dequantization overhead) |
+| [`prismkv/prismkv_gpu_solver.cu`](prismkv/prismkv_gpu_solver.cu) | **Pure-GPU Zero-Copy Compression Solver (`sm_80`)**: fused BF16 obs stats, 1-pass `128-bit` 6-pair L2², 4-pass IEEE-754 ULP-exact Radix global dual solver (`9.0 ms` @ 32K), and fused On-Manifold K / Voronoi Centroid V materialization (`57×–82.7×` faster than CPU OpenMP, zero accuracy loss) |
+| [`prismkv/prismkv_gpu_solver.py`](prismkv/prismkv_gpu_solver.py) | Python wrapper & end-to-end pure-GPU prefill+compression pipeline (`prefill_and_compress_v4_gpu`) |
 | [`prismkv/a2kv_backbone.py`](prismkv/a2kv_backbone.py) | Packed Ouro (24L / 48L) Triton RMSNorm + fused QKV/MLP decode backbone |
 | [`eval/run_head_a2kv_v4_final.py`](eval/run_head_a2kv_v4_final.py) | `Ouro-1.4B` 19-method Orig-6 + ARC-C + `0% → 90%` lossless compression frontier runner |
 | [`eval/run_ouro_multi_model.py`](eval/run_ouro_multi_model.py) | Multi-model production runner for `Ouro-2.6B`, `Ouro-1.4B-Thinking`, and `Ouro-2.6B-Thinking` |
@@ -33,6 +35,8 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | [`eval/prove_kv_asymmetry_multi.py`](eval/prove_kv_asymmetry_multi.py) | Cross-loop K vs. V perturbation sensitivity & per-head K:V asymmetry diagnostic (Motivation #1) |
 | [`results/V4_ORIG6_PRODUCTION_SUMMARY.json`](results/V4_ORIG6_PRODUCTION_SUMMARY.json) | Complete verified 19-method `Ouro-1.4B` Orig-6 + ARC-C production table |
 | [`results/OURO_2.6B_7BENCH_SUMMARY.json`](results/OURO_2.6B_7BENCH_SUMMARY.json) | Complete verified 7-dataset `Ouro-2.6B` (48L × 4) Full / PrismKV / FlashLoop / LoopKV-M aligned summary |
+| [`results/HUGINN_3.5B_4BENCH_SUMMARY.json`](results/HUGINN_3.5B_4BENCH_SUMMARY.json) | Complete verified 4-dataset `Huginn-3.5B` ($R=32$ recurrent loops) all 7 arms summary |
+| [`results/V4_GPU_TTFT_BENCHMARK.json`](results/V4_GPU_TTFT_BENCHMARK.json) | Verified `4K → 32K` Pure-GPU CUDA solver parity (`99.9998–100.0000%`) & TTFT latency breakdown (`57×–82.7×` compression speedup) |
 | [`results/V4_SERVING_BENCHMARK.json`](results/V4_SERVING_BENCHMARK.json) | Verified lossless-envelope `4K → 64K` single-A100-40GB serving metrics (`50% / 75% / 80% / 82.5% / 85%`) |
 
 ---
@@ -61,15 +65,24 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | **LoopKV-M (INT4/2 + Profiling)** | ~52% | 0.4849 | 87.49 | 71.80 | 62.17 | 36.33 | 62.24 | 64.74 | **64.13** | 93.86 | **68.38** |
 | **PrismKV [LK-match]** (Pure BF16, 0-prof) | ~52% | 0.4849 | 87.34 | **72.00** | **63.23** | 34.56 | **67.33** | 63.78 | **64.71 (+0.58)** | 93.86 | **68.87 (+0.49)** |
 
-### C. Thinking Models & Deep-Recurrence Generalization (Same Frozen `SP_G10_C64`)
-- **`Ouro-1.4B-Thinking` (4-Bench Avg)**: Full `80.44` | **PrismKV 50% `82.37 (+1.93, 4/4 beat Full!)`** | PrismKV 75% `79.03`.
-- **`Ouro-2.6B-Thinking` (48L Thinking, 4-Bench Avg)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.56 (+0.47, beats Full at 4× Pure BF16!)`**.
-- **`Huginn-3.5B` (32 Recurrent Loops, Zero Profiling)**:
-  - `ARC-C (1172)`: Full `46.33` | PrismKV 50% `45.99` | **PrismKV 75% `47.35 (+1.02, #1 highest across all 7 arms)`**.
-  - `GSM8K (1319)`: Full `33.51` | PrismKV 50% `33.36` | **PrismKV 75% `33.51 (0.00 exact tie at 4×)`** | LoopKV-M `33.74` vs **PrismKV [LK-match] `34.12 (+0.38, #1 highest across all 7 arms)`**.
+### C. `Huginn-3.5B` ($R=32$ Recurrent Loops) — Complete 4-Benchmark Table (100% Verified, Zero Profiling)
+| Method | Mean End Payload | ARC-C (1172) | GSM8K (1319) | MBPP+ (378) | MATH-500 (500) | **4-Bench Avg** | Δ vs Full |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Full KV (0%)** | 1.0000 | 46.33 | 33.51 | 26.46 | 14.20 | **30.13** | +0.00 |
+| **PrismKV (50% / 2×)** | 0.5000 | 45.99 | 33.36 | 26.19 | 14.00 | **29.89** | -0.24 |
+| **PrismKV (75% / 4× Pure BF16)** | **0.2500** | **47.35** | **33.51** | **26.98** | **15.00** | **30.71 (#1)** | **+0.58** |
+| **FlashLoop (4-bit)** | 0.4828 | 47.01 | 32.98 | 26.46 | 13.20 | **29.91** | -0.22 |
+| **PrismKV [FL-match]** (Pure BF16) | 0.4828 | 46.42 | 32.68 | **26.98** | **14.80** | **30.22 (+0.31)** | **+0.09** |
+| **LoopKV-M (INT4/2 + Profiling)** | 0.7076 | 46.50 | 33.74 | 26.46 | 15.20 | **30.48** | +0.35 |
+| **PrismKV [LK-match]** (Pure BF16) | 0.7076 | 46.25 | **34.12** | **26.72** | 13.60 | **30.17** | +0.04 |
 
-### D. Long-Context Lossless Frontier & Single-A100-40GB Serving (`Ouro-1.4B`)
+### D. Thinking Models Generalization (Same Frozen `SP_G10_C64`)
+- **`Ouro-1.4B-Thinking` (4-Bench Avg)**: Full `80.44` | **PrismKV 50% `82.37 (+1.93, 4/4 beat Full & LoopKV-M!)`** | PrismKV 75% `79.03` | FlashLoop `79.96` | LoopKV-M `81.36`.
+- **`Ouro-2.6B-Thinking` (48L Thinking, 4-Bench Avg)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.56 (+0.47, beats Full at 4× Pure BF16!)`**.
+
+### E. Long-Context Lossless Frontier, Pure-GPU TTFT & Single-A100-40GB Serving (`Ouro-1.4B`)
 - **Verified Max Strictly-Lossless Operating Point = `82.5%` (`5.71×` pure BF16)**: LongBench `26.82 (+0.82)` | RULER-16K `49.09 (-0.42)` | RULER-32K `48.35 (-0.27)` | **Long-3 Avg = `41.42` vs Full `41.38` (`+0.04`)**.
+- **Pure-GPU CUDA Compression TTFT (`prismkv_gpu_solver.cu`, 4-Pass IEEE-754 Radix Dual, `br=0.25`)**: `57×–82.7×` faster than CPU OpenMP with `99.9998%–100.0000%` exact mask parity — adds only `+60.9 ms` (+9.8%) at `8K`, `+99.3 ms` (+6.5%) at `16K`, and `+316.3 ms` (+8.1%) at `32K` (post-prefill `d6 + anchors + 4-pass Radix dual + materialize` = only `7.7 ms @ 4K`, `27.8 ms @ 16K`, `52.2 ms @ 32K`).
 - **Single-A100-40GB Serving at `82.5%` (Strictly Lossless)**:
   - `16K`: `B_max` `2 → 14` (**`7.0×`**), throughput `67.4 → 311.9 tok/s` (**`4.63×`**)
   - `32K`: `B_max` `1 → 7` (**`7.0×`**), throughput `33.7 → 171.6 tok/s` (**`5.10×`**), `B=1` latency `29.7 → 16.4 ms` (**`1.81×`**)
