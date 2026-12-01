@@ -80,10 +80,10 @@
       },
       "full_k_avg_v": {
         "gsm8k": {
-          "done": 976,
+          "done": 1319,
           "total": 1319,
-          "score": 4.3,
-          "correct": 42
+          "score": 6.37,
+          "correct": 84
         },
         "mbpp_plus": {
           "done": 378,
