@@ -1,0 +1,66 @@
+{
+  "framework": {
+    "name": "Head-A2KV v4 (Zero-Branch Unified Asymmetric K-V Framework)",
+    "core_novelty": "Geometric Compressibility Reversal: Linear Value Centroid Merging + Nonlinear On-Manifold Key Sharing => Counter-Intuitive B_K > B_V Memory Allocation",
+    "pillars": [
+      {
+        "step": "01 · 现有方法对称盲区",
+        "title": "默认 K 与 V 50:50 平分显存 (B_K = B_V)",
+        "detail": "FlashLoop / LoopKV 成对复用或绑定同格决策；普通 LLM 跨词融合（WeightedKV / ECM）虽在删词时“删 K 并 V”，但每词仅一对 KV，留 M 词仍存 M 个 K + M 个 V，永远困在 1:1 对称预算。"
+      },
+      {
+        "step": "02 · 第一层表象陷阱",
+        "title": "直接跨 Loop 复用时，压 V 伤害是压 K 的 7.9×–10.9×",
+        "detail": "受控单边跨 Loop 复用实验表明：在 Ouro-1.4B/2.6B 上直接复用 Value 的输出 KL 散度高达 Key 的 7.9×–10.9×（Layer 0 达 39.1×–52.7×），表象直觉误导人们以为应当“重 V 轻 K (B_V > B_K)”。"
+      },
+      {
+        "step": "03 · 核心反转 (Core Novelty)",
+        "title": "几何可压缩性反转：Centroid V (-4×) + On-Manifold K ⇒ B_K > B_V",
+        "detail": "Value 在 Softmax 后做线性求和，同一词跨 Loop 加权质心融合（Voronoi Centroid V）使误差暴跌 4.0×（单锚点 KL 降 16.1×）；Key 在 Softmax 前做非线性打分寻址，跨步平均导致生成崩盘（-16.4% ~ -31.3%），只能保在流形真实向量。匹配本征算子后，精确 Key 残余误差反超质心 V 达 3.42×，因此 K 必须分得比 V 更多的显存槽位（B_K > B_V）！"
+      },
+      {
+        "step": "04 · 零分支统一物理标尺",
+        "title": "去平移 + Query 子空间投影 + 二次能量联合凸包",
+        "detail": "扣除全句同涨同跌的 Softmax 零伤害平移（浅层消除 >60% 假误差），用真实 Query 协方差投影修正 2.55× 各向异性低估；结合词内相对几何自由选独立锚点 a_K, a_V ∈ {0..R-1} 与二次能量 E[α²]+max(α²) 词驱逐，一套零分支算法通吃全长度、全压缩率、全架构。"
+      }
+    ]
+  },
+  "probe_m1_models": [
+    {
+      "model": "Ouro-1.4B (24L × 4 Loops)",
+      "k_only_kl": 0.0297,
+      "v_only_kl": 0.3247,
+      "v_over_k": "10.94×",
+      "v_centroid_kl": 0.1438,
+      "cent_gain": "2.26× ↓ (单锚点 6.19→0.38, 16.1× ↓)",
+      "l0_ratio": "39.09× (去平移消除 60.5% K 假漂移)"
+    },
+    {
+      "model": "Ouro-2.6B (48L × 4 Loops)",
+      "k_only_kl": 0.0136,
+      "v_only_kl": 0.1071,
+      "v_over_k": "7.86×",
+      "v_centroid_kl": 0.0634,
+      "cent_gain": "1.69× ↓ (全平均 K_avg=0.572 vs V_avg=0.204, K 差 2.80×!)",
+      "l0_ratio": "52.65× (Layer 18 反转为 0.96×)"
+    },
+    {
+      "model": "Huginn-3.5B (2 Pre + 4×32 Loops + 2 Coda)",
+      "k_only_kl": 0.000504,
+      "v_only_kl": 0.000364,
+      "v_over_k": "0.72× (K/V = 1.38×)",
+      "v_centroid_kl": 0.000282,
+      "cent_gain": "1.19× ↓ (Prelude 吸收嵌入跳变后天然 K > V)",
+      "l0_ratio": "证明固定全局比例无法跨架构泛化"
+    }
+  ],
+  "layer_reversal_ouro14b": {
+    "layers": ["L00", "L01", "L02", "L03", "L06", "L12", "L18", "L23", "24L Mean"],
+    "iso_k":       [1.1116, 0.8040, 0.6542, 0.4882, 0.4719, 0.4133, 0.1888, 0.2592, 0.4047],
+    "qproj_k_raw": [7.8580, 1.4933, 1.0520, 1.0086, 1.0341, 0.8701, 0.3673, 0.4727, 1.0337],
+    "k_shift_inv": [1.1102, 1.1403, 0.7922, 0.7752, 0.9607, 0.8120, 0.3587, 0.4217, 0.6829],
+    "v_medoid":    [2.4853, 1.6233, 1.3170, 1.0146, 0.6884, 0.7643, 0.5562, 0.5943, 0.7991],
+    "v_centroid":  [0.6213, 0.4058, 0.3292, 0.2536, 0.1721, 0.1911, 0.1390, 0.1486, 0.1998],
+    "k_over_vcent":[1.79,   2.81,   2.41,   3.06,   5.58,   4.25,   2.58,   2.84,   3.42]
+  }
+}

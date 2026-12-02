@@ -1,0 +1,239 @@
+{
+  "elapsed_s": 17.15073928050697,
+  "datasets": {
+    "gsm8k": {
+      "flashloop": {
+        "done": 1319,
+        "total": 1319,
+        "score": 75.5117513267627,
+        "pre_payload": 0.4108775794032423,
+        "final_payload": 0.34612709333646585
+      },
+      "arms": {
+        "fl_v2_opt": {
+          "done": 1319,
+          "total": 1319,
+          "score": 77.17968157695223,
+          "pre_payload": 0.4108775890826381,
+          "end_payload": 0.3694339651250949,
+          "end_live_pct": 91.45390447308559
+        },
+        "fl_v2_ba": {
+          "done": 1319,
+          "total": 1319,
+          "score": 77.17968157695223,
+          "pre_payload": 0.4108775890826381,
+          "end_payload": 0.3694339651250949,
+          "end_live_pct": 91.45390447308559
+        },
+        "fl_v3": {
+          "done": 1319,
+          "total": 1319,
+          "score": 78.54435178165276,
+          "pre_payload": 0.4108775890826381,
+          "end_payload": 0.36955494313874143,
+          "end_live_pct": 98.74086429112961
+        },
+        "fl_v3_champ": {
+          "done": 1319,
+          "total": 1319,
+          "score": 79.07505686125853,
+          "pre_payload": 0.4108775890826381,
+          "end_payload": 0.3698475587566335,
+          "end_live_pct": 98.74043214556484
+        }
+      }
+    },
+    "math500": {
+      "flashloop": {
+        "done": 500,
+        "total": 500,
+        "score": 69.19999999999999,
+        "pre_payload": 0.920086728022241,
+        "final_payload": 0.35153407137581244
+      },
+      "arms": {
+        "fl_v2_opt": {
+          "done": 500,
+          "total": 500,
+          "score": 69.0,
+          "pre_payload": 0.8386521399999997,
+          "end_payload": 0.3662091999999997,
+          "end_live_pct": 85.27809999999991
+        },
+        "fl_v2_ba": {
+          "done": 500,
+          "total": 500,
+          "score": 67.4,
+          "pre_payload": 0.9200866399999998,
+          "end_payload": 0.36740381999999994,
+          "end_live_pct": 85.44128000000003
+        },
+        "fl_v3": {
+          "done": 500,
+          "total": 500,
+          "score": 70.0,
+          "pre_payload": 0.9200866199999999,
+          "end_payload": 0.3670958200000001,
+          "end_live_pct": 98.35790000000007
+        },
+        "fl_v3_champ": {
+          "done": 500,
+          "total": 500,
+          "score": 73.0,
+          "pre_payload": 0.4926737999999999,
+          "end_payload": 0.3639467599999996,
+          "end_live_pct": 98.35624000000001
+        }
+      }
+    },
+    "mbpp_plus": {
+      "flashloop": {
+        "done": 378,
+        "total": 378,
+        "score": 55.29100529100529,
+        "pre_payload": 0.991120126984127,
+        "final_payload": 0.5345003941798943
+      },
+      "arms": {
+        "fl_v2_opt": {
+          "done": 378,
+          "total": 378,
+          "score": 50.0,
+          "pre_payload": 0.9198415079365081,
+          "end_payload": 0.5400793915343917,
+          "end_live_pct": 86.50666666666672
+        },
+        "fl_v2_ba": {
+          "done": 378,
+          "total": 378,
+          "score": 52.38095238095238,
+          "pre_payload": 0.9911201058201058,
+          "end_payload": 0.5576522222222227,
+          "end_live_pct": 88.36785714285713
+        },
+        "fl_v3": {
+          "done": 378,
+          "total": 378,
+          "score": 54.232804232804234,
+          "pre_payload": 0.9911200793650794,
+          "end_payload": 0.5631506613756614,
+          "end_live_pct": 99.73928571428573
+        },
+        "fl_v3_champ": {
+          "done": 378,
+          "total": 378,
+          "score": 56.87830687830688,
+          "pre_payload": 0.5,
+          "end_payload": 0.4672734126984129,
+          "end_live_pct": 99.74208994708995
+        }
+      }
+    },
+    "longbench": {
+      "flashloop": {
+        "done": 64,
+        "total": 64,
+        "score": 27.123809523809523,
+        "pre_payload": 0.15958520312500002,
+        "final_payload": 0.15967571874999997
+      },
+      "arms": {
+        "fl_v2_opt": {
+          "done": 64,
+          "total": 64,
+          "score": 15.963809523809525,
+          "pre_payload": 0.1595846874999999,
+          "end_payload": 0.15229296874999998,
+          "end_live_pct": 46.10468749999999
+        },
+        "fl_v2_ba": {
+          "done": 64,
+          "total": 64,
+          "score": 25.434285714285714,
+          "pre_payload": 0.15718468749999995,
+          "end_payload": 0.13637625000000003,
+          "end_live_pct": 18.1078125
+        },
+        "fl_v3_champ": {
+          "done": 64,
+          "total": 64,
+          "score": 25.79523809523809,
+          "pre_payload": 0.15718468749999995,
+          "end_payload": 0.13683578125,
+          "end_live_pct": 17.69203125
+        }
+      }
+    },
+    "ruler16k": {
+      "flashloop": {
+        "done": 130,
+        "total": 130,
+        "score": 48.46153846153846,
+        "pre_payload": 0.15203190769230776,
+        "final_payload": 0.15201005384615393
+      },
+      "arms": {
+        "fl_v2_opt": {
+          "done": 130,
+          "total": 130,
+          "score": 33.26923076923077,
+          "pre_payload": 0.1520315384615385,
+          "end_payload": 0.13866107692307697,
+          "end_live_pct": 48.99507692307693
+        },
+        "fl_v2_ba": {
+          "done": 130,
+          "total": 130,
+          "score": 48.94846153846153,
+          "pre_payload": 0.1520315384615385,
+          "end_payload": 0.12090030769230771,
+          "end_live_pct": 18.927923076923076
+        },
+        "fl_v3_champ": {
+          "done": 130,
+          "total": 130,
+          "score": 47.2176923076923,
+          "pre_payload": 0.1520315384615385,
+          "end_payload": 0.12072269230769234,
+          "end_live_pct": 18.89076923076923
+        }
+      }
+    },
+    "ruler32k": {
+      "flashloop": {
+        "done": 130,
+        "total": 130,
+        "score": 48.07692307692308,
+        "pre_payload": 0.1494601230769231,
+        "final_payload": 0.14945042307692305
+      },
+      "arms": {
+        "fl_v2_opt": {
+          "done": 130,
+          "total": 130,
+          "score": 30.320769230769233,
+          "pre_payload": 0.14945938461538455,
+          "end_payload": 0.13429853846153852,
+          "end_live_pct": 43.515230769230776
+        },
+        "fl_v2_ba": {
+          "done": 130,
+          "total": 130,
+          "score": 50.65384615384615,
+          "pre_payload": 0.14945938461538455,
+          "end_payload": 0.11839661538461539,
+          "end_live_pct": 17.130230769230767
+        },
+        "fl_v3_champ": {
+          "done": 130,
+          "total": 130,
+          "score": 50.07692307692308,
+          "pre_payload": 0.14945938461538455,
+          "end_payload": 0.11797746153846148,
+          "end_live_pct": 17.028769230769228
+        }
+      }
+    }
+  }
+}

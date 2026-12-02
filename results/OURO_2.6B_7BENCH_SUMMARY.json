@@ -1,399 +1,2298 @@
 {
-  "model": "Ouro-2.6B (48L x 4 Loops)",
-  "updated_at": {
-    "ts": "2026-11-30 19:42:13",
-    "elapsed_s": 1.19,
-    "done_items": 254828,
-    "total_items": 964839,
-    "done_cells": 270,
-    "total_cells": 760
-  },
-  "config": "SP_G10_C64 (frozen, zero-branch, pure BF16)",
-  "methods": {
+  "model": "ouro_2.6b",
+  "datasets": [
+    "gsm8k",
+    "math500",
+    "mbpp_plus",
+    "arc_c",
+    "ruler16k",
+    "ruler32k",
+    "longbench"
+  ],
+  "methods": [
+    "full",
+    "h2o",
+    "snapkv_d",
+    "rkv",
+    "triattention",
+    "fts",
+    "head_a2kv_v4_50",
+    "h2o_75",
+    "snapkv_d_75",
+    "rkv_75",
+    "triattention_75",
+    "first_loop",
+    "last_loop",
+    "averaged",
+    "head_a2kv_v4_75",
+    "flashloop",
+    "fl_v4_champ",
+    "loopkv_m",
+    "loopkv_v4_champ"
+  ],
+  "results": {
     "full": {
       "gsm8k": {
         "done": 1319,
         "total": 1319,
         "score": 87.95,
+        "pre_payload": 1.0,
         "end_payload": 1.0,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": 100.0
       },
       "math500": {
         "done": 500,
         "total": 500,
         "score": 72.2,
+        "pre_payload": 1.0,
         "end_payload": 1.0,
-        "live_pct": 100.0
+        "end_k_pct": 50.0,
+        "end_live_pct": 100.0
       },
       "mbpp_plus": {
         "done": 378,
         "total": 378,
         "score": 61.9,
+        "pre_payload": 1.0,
         "end_payload": 1.0,
-        "live_pct": 100.0
-      },
-      "longbench": {
-        "done": 64,
-        "total": 64,
-        "score": 36.46,
-        "end_payload": 1.0,
-        "live_pct": 100.0
-      },
-      "ruler16k": {
-        "done": 130,
-        "total": 130,
-        "score": 64.42,
-        "end_payload": 1.0,
-        "live_pct": 100.0
-      },
-      "ruler32k": {
-        "done": 130,
-        "total": 130,
-        "score": 65.19,
-        "end_payload": 1.0,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": 100.0
       },
       "arc_c": {
         "done": 1172,
         "total": 1172,
         "score": 93.94,
+        "pre_payload": 1.0,
         "end_payload": 1.0,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": 100.0
       },
-      "orig6_avg": 64.69,
-      "bench7_avg": 68.87,
-      "long3_avg": 55.36,
-      "orig6_avg_payload": 1.0
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 64.42,
+        "pre_payload": 1.0,
+        "end_payload": 1.0,
+        "end_k_pct": 50.0,
+        "end_live_pct": 100.0,
+        "tasks": {
+          "cwe": 40.0,
+          "fwe": 100.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 70.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 60.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 30.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 65.19,
+        "pre_payload": 1.0,
+        "end_payload": 1.0,
+        "end_k_pct": null,
+        "end_live_pct": 100.0,
+        "tasks": {
+          "cwe": 15.0,
+          "fwe": 100.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 80.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 95.0,
+          "niah_multivalue": 97.5,
+          "niah_single_1": 100.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 30.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 36.46,
+        "pre_payload": 1.0,
+        "end_payload": 1.0,
+        "end_k_pct": 50.0,
+        "end_live_pct": 100.0,
+        "tasks": {
+          "2wikimqa": 13.33,
+          "dureader": 17.83,
+          "gov_report": 23.95,
+          "hotpotqa": 4.76,
+          "lcc": 33.33,
+          "lsht": 66.67,
+          "multi_news": 18.98,
+          "multifieldqa_en": 32.7,
+          "multifieldqa_zh": 69.03,
+          "musique": 29.44,
+          "narrativeqa": 3.43,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 66.67,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 11.77,
+          "qmsum": 15.16,
+          "repobench-p": 63.67,
+          "samsum": 10.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 18.14
+        }
+      }
+    },
+    "h2o": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 68.69,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 7.8,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 9.52,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 77.05,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 34.28,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 34.0,
+          "fwe": 96.67,
+          "niah_multikey_1": 30.0,
+          "niah_multikey_2": 40.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 35.0,
+          "niah_multivalue": 30.0,
+          "niah_single_1": 60.0,
+          "niah_single_2": 30.0,
+          "niah_single_3": 20.0,
+          "qa_1": 30.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 27.42,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 14.0,
+          "fwe": 90.0,
+          "niah_multikey_1": 20.0,
+          "niah_multikey_2": 50.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 27.5,
+          "niah_multivalue": 25.0,
+          "niah_single_1": 40.0,
+          "niah_single_2": 30.0,
+          "niah_single_3": 30.0,
+          "qa_1": 20.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 35.35,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 22.86,
+          "dureader": 18.57,
+          "gov_report": 21.77,
+          "hotpotqa": 4.76,
+          "lcc": 45.33,
+          "lsht": 66.67,
+          "multi_news": 18.7,
+          "multifieldqa_en": 37.05,
+          "multifieldqa_zh": 57.13,
+          "musique": 29.44,
+          "narrativeqa": 4.03,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 14.19,
+          "qmsum": 16.73,
+          "repobench-p": 59.0,
+          "samsum": 10.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 15.93
+        }
+      }
+    },
+    "snapkv_d": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 59.21,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 5.2,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 5.56,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 76.88,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 32.65,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 32.0,
+          "fwe": 80.0,
+          "niah_multikey_1": 20.0,
+          "niah_multikey_2": 30.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 30.0,
+          "niah_multivalue": 2.5,
+          "niah_single_1": 90.0,
+          "niah_single_2": 70.0,
+          "niah_single_3": 0.0,
+          "qa_1": 30.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 29.24,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 16.0,
+          "fwe": 86.67,
+          "niah_multikey_1": 30.0,
+          "niah_multikey_2": 20.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 62.5,
+          "niah_multivalue": 5.0,
+          "niah_single_1": 100.0,
+          "niah_single_2": 30.0,
+          "niah_single_3": 0.0,
+          "qa_1": 20.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 35.47,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 13.33,
+          "dureader": 18.13,
+          "gov_report": 24.36,
+          "hotpotqa": 4.76,
+          "lcc": 33.33,
+          "lsht": 66.67,
+          "multi_news": 17.14,
+          "multifieldqa_en": 31.92,
+          "multifieldqa_zh": 69.03,
+          "musique": 29.44,
+          "narrativeqa": 2.95,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 16.96,
+          "qmsum": 14.87,
+          "repobench-p": 63.67,
+          "samsum": 24.84,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 13.48
+        }
+      }
+    },
+    "rkv": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 65.05,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 10.2,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 16.67,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 76.19,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 66.94,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 46.0,
+          "fwe": 96.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 80.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 80.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 40.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 62.28,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 18.0,
+          "fwe": 96.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 70.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 95.0,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 100.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 20.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 34.06,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 0.0,
+          "dureader": 19.22,
+          "gov_report": 24.5,
+          "hotpotqa": 4.76,
+          "lcc": 16.0,
+          "lsht": 66.67,
+          "multi_news": 13.1,
+          "multifieldqa_en": 32.17,
+          "multifieldqa_zh": 69.03,
+          "musique": 29.44,
+          "narrativeqa": 4.63,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 50.0,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 15.01,
+          "qmsum": 16.95,
+          "repobench-p": 63.67,
+          "samsum": 8.45,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 14.93
+        }
+      }
+    },
+    "triattention": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 21.83,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 10.0,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 22.22,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 76.11,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 48.88,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 38.0,
+          "fwe": 90.0,
+          "niah_multikey_1": 90.0,
+          "niah_multikey_2": 10.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 75.0,
+          "niah_multivalue": 72.5,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 30.0,
+          "qa_1": 30.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 45.24,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 19.0,
+          "fwe": 86.67,
+          "niah_multikey_1": 80.0,
+          "niah_multikey_2": 20.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 62.5,
+          "niah_multivalue": 70.0,
+          "niah_single_1": 100.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 10.0,
+          "qa_1": 30.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 34.78,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 8.33,
+          "dureader": 19.05,
+          "gov_report": 23.21,
+          "hotpotqa": 3.92,
+          "lcc": 29.0,
+          "lsht": 66.67,
+          "multi_news": 8.35,
+          "multifieldqa_en": 31.47,
+          "multifieldqa_zh": 69.03,
+          "musique": 29.84,
+          "narrativeqa": 4.4,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 14.01,
+          "qmsum": 17.5,
+          "repobench-p": 65.67,
+          "samsum": 24.24,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 15.77
+        }
+      }
+    },
+    "fts": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 84.53,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 71.4,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 60.32,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 94.03,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 58.69,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 33.0,
+          "fwe": 90.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 20.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 100.0,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 40.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 40.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 63.0,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 19.0,
+          "fwe": 90.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 70.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 90.0,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 80.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 20.0,
+          "qa_2": 50.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 35.07,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 9.52,
+          "dureader": 17.4,
+          "gov_report": 22.94,
+          "hotpotqa": 22.94,
+          "lcc": 26.0,
+          "lsht": 66.67,
+          "multi_news": 21.54,
+          "multifieldqa_en": 21.49,
+          "multifieldqa_zh": 39.68,
+          "musique": 29.44,
+          "narrativeqa": 4.13,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 66.67,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 12.88,
+          "qmsum": 16.7,
+          "repobench-p": 69.67,
+          "samsum": 3.51,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 18.73
+        }
+      }
     },
     "head_a2kv_v4_50": {
       "gsm8k": {
         "done": 1319,
         "total": 1319,
         "score": 88.48,
+        "pre_payload": 0.5,
         "end_payload": 0.5,
-        "live_pct": 99.0
+        "end_k_pct": 53.01,
+        "end_live_pct": 98.96
       },
       "math500": {
         "done": 500,
         "total": 500,
         "score": 71.8,
+        "pre_payload": 0.5,
         "end_payload": 0.5,
-        "live_pct": 98.7
+        "end_k_pct": 53.12,
+        "end_live_pct": 98.74
       },
       "mbpp_plus": {
         "done": 378,
         "total": 378,
         "score": 63.23,
+        "pre_payload": 0.5,
         "end_payload": 0.5,
-        "live_pct": 99.5
-      },
-      "longbench": {
-        "done": 64,
-        "total": 64,
-        "score": 35.27,
-        "end_payload": 0.5,
-        "live_pct": 54.3
-      },
-      "ruler16k": {
-        "done": 130,
-        "total": 130,
-        "score": 64.19,
-        "end_payload": 0.5,
-        "live_pct": 52.3
-      },
-      "ruler32k": {
-        "done": 130,
-        "total": 130,
-        "score": 64.67,
-        "end_payload": 0.5,
-        "live_pct": 50.9
+        "end_k_pct": 53.49,
+        "end_live_pct": 99.46
       },
       "arc_c": {
         "done": 1172,
         "total": 1172,
         "score": 94.37,
+        "pre_payload": 0.5,
         "end_payload": 0.5,
-        "live_pct": 92.6
+        "end_k_pct": 52.46,
+        "end_live_pct": 92.56
       },
-      "orig6_avg": 64.61,
-      "bench7_avg": 68.86,
-      "long3_avg": 54.71,
-      "orig6_avg_payload": 0.5
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 64.19,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": 50.26,
+        "end_live_pct": 52.31,
+        "tasks": {
+          "cwe": 37.0,
+          "fwe": 100.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 80.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 50.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 90.0,
+          "qa_1": 40.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 64.67,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": 50.08,
+        "end_live_pct": 50.93,
+        "tasks": {
+          "cwe": 19.0,
+          "fwe": 96.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 95.0,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 80.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 30.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 35.27,
+        "pre_payload": 0.5,
+        "end_payload": 0.5,
+        "end_k_pct": 50.44,
+        "end_live_pct": 54.27,
+        "tasks": {
+          "2wikimqa": 21.67,
+          "dureader": 18.07,
+          "gov_report": 26.44,
+          "hotpotqa": 4.76,
+          "lcc": 33.33,
+          "lsht": 66.67,
+          "multi_news": 18.63,
+          "multifieldqa_en": 32.7,
+          "multifieldqa_zh": 42.36,
+          "musique": 37.78,
+          "narrativeqa": 5.18,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 13.53,
+          "qmsum": 16.16,
+          "repobench-p": 63.67,
+          "samsum": 24.84,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 14.94
+        }
+      }
+    },
+    "h2o_75": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 14.03,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 2.0,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 5.29,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 76.02,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 26.6,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 25.0,
+          "fwe": 83.33,
+          "niah_multikey_1": 30.0,
+          "niah_multikey_2": 30.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 20.0,
+          "niah_multivalue": 17.5,
+          "niah_single_1": 50.0,
+          "niah_single_2": 20.0,
+          "niah_single_3": 10.0,
+          "qa_1": 30.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 20.96,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 15.0,
+          "fwe": 80.0,
+          "niah_multikey_1": 10.0,
+          "niah_multikey_2": 50.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 17.5,
+          "niah_multivalue": 10.0,
+          "niah_single_1": 40.0,
+          "niah_single_2": 20.0,
+          "niah_single_3": 10.0,
+          "qa_1": 10.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 33.83,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 8.33,
+          "dureader": 16.79,
+          "gov_report": 26.73,
+          "hotpotqa": 3.92,
+          "lcc": 28.0,
+          "lsht": 66.67,
+          "multi_news": 7.03,
+          "multifieldqa_en": 35.87,
+          "multifieldqa_zh": 57.13,
+          "musique": 29.44,
+          "narrativeqa": 3.28,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 16.67,
+          "passage_retrieval_zh": 66.67,
+          "qasper": 12.13,
+          "qmsum": 15.67,
+          "repobench-p": 58.0,
+          "samsum": 10.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 14.66
+        }
+      }
+    },
+    "snapkv_d_75": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 5.16,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 1.2,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 1.85,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 76.45,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 22.74,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 24.0,
+          "fwe": 76.67,
+          "niah_multikey_1": 10.0,
+          "niah_multikey_2": 10.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 15.0,
+          "niah_multivalue": 0.0,
+          "niah_single_1": 70.0,
+          "niah_single_2": 20.0,
+          "niah_single_3": 0.0,
+          "qa_1": 30.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 23.01,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 10.0,
+          "fwe": 66.67,
+          "niah_multikey_1": 0.0,
+          "niah_multikey_2": 30.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 40.0,
+          "niah_multivalue": 2.5,
+          "niah_single_1": 90.0,
+          "niah_single_2": 30.0,
+          "niah_single_3": 0.0,
+          "qa_1": 20.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 33.95,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 0.0,
+          "dureader": 17.81,
+          "gov_report": 23.3,
+          "hotpotqa": 4.76,
+          "lcc": 27.33,
+          "lsht": 66.67,
+          "multi_news": 5.29,
+          "multifieldqa_en": 31.81,
+          "multifieldqa_zh": 69.03,
+          "musique": 29.44,
+          "narrativeqa": 2.88,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 13.98,
+          "qmsum": 16.3,
+          "repobench-p": 63.67,
+          "samsum": 24.84,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 15.79
+        }
+      }
+    },
+    "rkv_75": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 9.4,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 1.8,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 1.85,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 76.02,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 60.87,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 28.0,
+          "fwe": 83.33,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 60.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 100.0,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 80.0,
+          "qa_1": 30.0,
+          "qa_2": 20.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 52.58,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 16.0,
+          "fwe": 70.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 40.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 92.5,
+          "niah_multivalue": 95.0,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 40.0,
+          "qa_1": 20.0,
+          "qa_2": 20.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 33.93,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 0.0,
+          "dureader": 18.82,
+          "gov_report": 26.97,
+          "hotpotqa": 4.76,
+          "lcc": 19.33,
+          "lsht": 66.67,
+          "multi_news": 7.62,
+          "multifieldqa_en": 32.7,
+          "multifieldqa_zh": 69.03,
+          "musique": 29.44,
+          "narrativeqa": 5.03,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 50.0,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 13.72,
+          "qmsum": 15.8,
+          "repobench-p": 63.67,
+          "samsum": 7.21,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 15.13
+        }
+      }
+    },
+    "triattention_75": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 0.0,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 6.6,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 14.81,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 72.61,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 33.4,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 25.0,
+          "fwe": 76.67,
+          "niah_multikey_1": 50.0,
+          "niah_multikey_2": 0.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 27.5,
+          "niah_multivalue": 25.0,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 0.0,
+          "qa_1": 30.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 29.01,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 18.0,
+          "fwe": 76.67,
+          "niah_multikey_1": 20.0,
+          "niah_multikey_2": 0.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 37.5,
+          "niah_multivalue": 35.0,
+          "niah_single_1": 100.0,
+          "niah_single_2": 80.0,
+          "niah_single_3": 0.0,
+          "qa_1": 0.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 28.4,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 8.33,
+          "dureader": 20.11,
+          "gov_report": 23.89,
+          "hotpotqa": 22.35,
+          "lcc": 29.0,
+          "lsht": 0.0,
+          "multi_news": 8.17,
+          "multifieldqa_en": 26.61,
+          "multifieldqa_zh": 55.1,
+          "musique": 29.57,
+          "narrativeqa": 3.33,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 0.0,
+          "qasper": 8.84,
+          "qmsum": 16.4,
+          "repobench-p": 64.67,
+          "samsum": 31.86,
+          "trec": 66.67,
+          "triviaqa": 100.0,
+          "vcsum": 14.74
+        }
+      }
+    },
+    "first_loop": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 4.78,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 12.4,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 3.44,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 66.3,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 33.91,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 0.0,
+          "fwe": 3.33,
+          "niah_multikey_1": 90.0,
+          "niah_multikey_2": 10.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 45.0,
+          "niah_multivalue": 72.5,
+          "niah_single_1": 70.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 10.0,
+          "qa_1": 20.0,
+          "qa_2": 20.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 31.41,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 0.0,
+          "fwe": 13.33,
+          "niah_multikey_1": 90.0,
+          "niah_multikey_2": 20.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 27.5,
+          "niah_multivalue": 57.5,
+          "niah_single_1": 80.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 0.0,
+          "qa_1": 10.0,
+          "qa_2": 10.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 18.99,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 0.0,
+          "dureader": 12.03,
+          "gov_report": 5.39,
+          "hotpotqa": 37.04,
+          "lcc": 18.67,
+          "lsht": 66.67,
+          "multi_news": 16.48,
+          "multifieldqa_en": 2.96,
+          "multifieldqa_zh": 0.0,
+          "musique": 0.0,
+          "narrativeqa": 1.32,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 0.0,
+          "passage_retrieval_zh": 0.0,
+          "qasper": 4.6,
+          "qmsum": 22.16,
+          "repobench-p": 23.67,
+          "samsum": 15.71,
+          "trec": 66.67,
+          "triviaqa": 66.67,
+          "vcsum": 5.42
+        }
+      }
+    },
+    "last_loop": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 75.51,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 24.2,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 34.39,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 19.37,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 41.92,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 14.0,
+          "fwe": 20.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 75.0,
+          "niah_multivalue": 50.0,
+          "niah_single_1": 40.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 0.0,
+          "qa_1": 10.0,
+          "qa_2": 10.0,
+          "vt": 36.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 37.44,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 8.0,
+          "fwe": 16.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 70.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 27.5,
+          "niah_multivalue": 62.5,
+          "niah_single_1": 70.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 0.0,
+          "qa_1": 0.0,
+          "qa_2": 20.0,
+          "vt": 12.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 19.48,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 8.89,
+          "dureader": 0.0,
+          "gov_report": 4.77,
+          "hotpotqa": 0.0,
+          "lcc": 19.67,
+          "lsht": 0.0,
+          "multi_news": 8.22,
+          "multifieldqa_en": 27.34,
+          "multifieldqa_zh": 0.0,
+          "musique": 9.52,
+          "narrativeqa": 3.85,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 66.67,
+          "passage_retrieval_zh": 4.76,
+          "qasper": 3.33,
+          "qmsum": 8.08,
+          "repobench-p": 6.33,
+          "samsum": 2.15,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 2.17
+        }
+      }
+    },
+    "averaged": {
+      "gsm8k": {
+        "done": 1319,
+        "total": 1319,
+        "score": 19.18,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "math500": {
+        "done": 500,
+        "total": 500,
+        "score": 3.2,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "mbpp_plus": {
+        "done": 378,
+        "total": 378,
+        "score": 25.4,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "arc_c": {
+        "done": 1172,
+        "total": 1172,
+        "score": 87.2,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null
+      },
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 48.81,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 17.0,
+          "fwe": 30.0,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 40.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 92.5,
+          "niah_multivalue": 85.0,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 20.0,
+          "qa_1": 20.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 44.81,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 0.0,
+          "fwe": 10.0,
+          "niah_multikey_1": 90.0,
+          "niah_multikey_2": 40.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 85.0,
+          "niah_multivalue": 87.5,
+          "niah_single_1": 90.0,
+          "niah_single_2": 90.0,
+          "niah_single_3": 30.0,
+          "qa_1": 30.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 23.31,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 8.89,
+          "dureader": 4.08,
+          "gov_report": 24.34,
+          "hotpotqa": 33.33,
+          "lcc": 35.67,
+          "lsht": 0.0,
+          "multi_news": 16.82,
+          "multifieldqa_en": 32.62,
+          "multifieldqa_zh": 0.0,
+          "musique": 6.23,
+          "narrativeqa": 9.73,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 0.0,
+          "passage_retrieval_zh": 0.0,
+          "qasper": 17.79,
+          "qmsum": 19.24,
+          "repobench-p": 22.67,
+          "samsum": 23.28,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 1.56
+        }
+      }
     },
     "head_a2kv_v4_75": {
       "gsm8k": {
         "done": 1319,
         "total": 1319,
         "score": 88.86,
+        "pre_payload": 0.25,
         "end_payload": 0.25,
-        "live_pct": 93.0
+        "end_k_pct": 51.74,
+        "end_live_pct": 93.04
       },
       "math500": {
         "done": 500,
         "total": 500,
         "score": 70.2,
+        "pre_payload": 0.25,
         "end_payload": 0.25,
-        "live_pct": 92.6
+        "end_k_pct": 51.87,
+        "end_live_pct": 92.61
       },
       "mbpp_plus": {
         "done": 378,
         "total": 378,
         "score": 62.17,
+        "pre_payload": 0.25,
         "end_payload": 0.25,
-        "live_pct": 94.9
-      },
-      "longbench": {
-        "done": 64,
-        "total": 64,
-        "score": 34.87,
-        "end_payload": 0.25,
-        "live_pct": 33.0
-      },
-      "ruler16k": {
-        "done": 130,
-        "total": 130,
-        "score": 65.21,
-        "end_payload": 0.25,
-        "live_pct": 29.6
-      },
-      "ruler32k": {
-        "done": 130,
-        "total": 130,
-        "score": 64.59,
-        "end_payload": 0.25,
-        "live_pct": 27.7
+        "end_k_pct": 51.49,
+        "end_live_pct": 94.9
       },
       "arc_c": {
         "done": 1172,
         "total": 1172,
         "score": 93.77,
+        "pre_payload": 0.25,
         "end_payload": 0.25,
-        "live_pct": 85.4
+        "end_k_pct": 52.5,
+        "end_live_pct": 85.44
       },
-      "orig6_avg": 64.32,
-      "bench7_avg": 68.52,
-      "long3_avg": 54.89,
-      "orig6_avg_payload": 0.25
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 65.21,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": 50.9,
+        "end_live_pct": 29.63,
+        "tasks": {
+          "cwe": 36.0,
+          "fwe": 96.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 97.5,
+          "niah_single_1": 70.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 90.0,
+          "qa_1": 40.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 64.59,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": 50.56,
+        "end_live_pct": 27.69,
+        "tasks": {
+          "cwe": 18.0,
+          "fwe": 86.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 95.0,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 30.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 34.87,
+        "pre_payload": 0.25,
+        "end_payload": 0.25,
+        "end_k_pct": 51.19,
+        "end_live_pct": 32.96,
+        "tasks": {
+          "2wikimqa": 22.86,
+          "dureader": 17.75,
+          "gov_report": 23.72,
+          "hotpotqa": 4.76,
+          "lcc": 33.33,
+          "lsht": 66.67,
+          "multi_news": 17.46,
+          "multifieldqa_en": 32.7,
+          "multifieldqa_zh": 42.36,
+          "musique": 37.78,
+          "narrativeqa": 5.68,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 18.02,
+          "qmsum": 16.02,
+          "repobench-p": 63.67,
+          "samsum": 10.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 19.38
+        }
+      }
     },
     "flashloop": {
       "gsm8k": {
         "done": 1319,
         "total": 1319,
         "score": 88.7,
+        "pre_payload": 0.4105,
         "end_payload": 0.344,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
       "math500": {
         "done": 500,
         "total": 500,
         "score": 67.2,
+        "pre_payload": 0.9199,
         "end_payload": 0.3438,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
       "mbpp_plus": {
         "done": 378,
         "total": 378,
         "score": 62.7,
+        "pre_payload": 0.991,
         "end_payload": 0.6066,
-        "live_pct": 100.0
-      },
-      "longbench": {
-        "done": 64,
-        "total": 64,
-        "score": 37.31,
-        "end_payload": 0.1601,
-        "live_pct": 100.0
-      },
-      "ruler16k": {
-        "done": 130,
-        "total": 130,
-        "score": 59.4,
-        "end_payload": 0.1521,
-        "live_pct": 100.0
-      },
-      "ruler32k": {
-        "done": 130,
-        "total": 130,
-        "score": 59.13,
-        "end_payload": 0.1495,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
       "arc_c": {
         "done": 1172,
         "total": 1172,
         "score": 91.89,
+        "pre_payload": 0.2764,
         "end_payload": 0.2748,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
-      "orig6_avg": 62.41,
-      "bench7_avg": 66.62,
-      "long3_avg": 51.95,
-      "orig6_avg_payload": 0.2927
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 59.4,
+        "pre_payload": 0.152,
+        "end_payload": 0.1521,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 18.0,
+          "fwe": 76.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 80.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 40.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 40.0,
+          "qa_2": 20.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 59.13,
+        "pre_payload": 0.1495,
+        "end_payload": 0.1495,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 7.0,
+          "fwe": 86.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 60.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 77.5,
+          "niah_multivalue": 87.5,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 40.0,
+          "qa_2": 20.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 37.31,
+        "pre_payload": 0.1595,
+        "end_payload": 0.1601,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 21.67,
+          "dureader": 21.78,
+          "gov_report": 20.84,
+          "hotpotqa": 22.22,
+          "lcc": 26.33,
+          "lsht": 66.67,
+          "multi_news": 18.6,
+          "multifieldqa_en": 32.17,
+          "multifieldqa_zh": 46.35,
+          "musique": 37.78,
+          "narrativeqa": 2.4,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 66.67,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 13.36,
+          "qmsum": 13.21,
+          "repobench-p": 45.33,
+          "samsum": 42.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 19.34
+        }
+      }
     },
     "fl_v4_champ": {
       "gsm8k": {
         "done": 1319,
         "total": 1319,
         "score": 88.63,
+        "pre_payload": 0.4105,
         "end_payload": 0.344,
-        "live_pct": 97.2
+        "end_k_pct": 53.11,
+        "end_live_pct": 97.17
       },
       "math500": {
         "done": 500,
         "total": 500,
         "score": 71.0,
+        "pre_payload": 0.9199,
         "end_payload": 0.3438,
-        "live_pct": 96.4
+        "end_k_pct": 53.01,
+        "end_live_pct": 96.37
       },
       "mbpp_plus": {
         "done": 378,
         "total": 378,
         "score": 62.96,
+        "pre_payload": 0.991,
         "end_payload": 0.6066,
-        "live_pct": 99.3
-      },
-      "longbench": {
-        "done": 64,
-        "total": 64,
-        "score": 34.69,
-        "end_payload": 0.16,
-        "live_pct": 25.0
-      },
-      "ruler16k": {
-        "done": 130,
-        "total": 130,
-        "score": 66.87,
-        "end_payload": 0.1521,
-        "live_pct": 20.6
-      },
-      "ruler32k": {
-        "done": 130,
-        "total": 130,
-        "score": 64.76,
-        "end_payload": 0.1495,
-        "live_pct": 18.6
+        "end_k_pct": 52.51,
+        "end_live_pct": 99.3
       },
       "arc_c": {
         "done": 1172,
         "total": 1172,
         "score": 93.94,
+        "pre_payload": 0.2764,
         "end_payload": 0.2737,
-        "live_pct": 86.2
+        "end_k_pct": 52.41,
+        "end_live_pct": 86.24
       },
-      "orig6_avg": 64.82,
-      "bench7_avg": 68.98,
-      "long3_avg": 55.44,
-      "orig6_avg_payload": 0.2927
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 66.87,
+        "pre_payload": 0.152,
+        "end_payload": 0.1521,
+        "end_k_pct": 51.29,
+        "end_live_pct": 20.55,
+        "tasks": {
+          "cwe": 41.0,
+          "fwe": 93.33,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 97.5,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 90.0,
+          "qa_1": 40.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 64.76,
+        "pre_payload": 0.1495,
+        "end_payload": 0.1495,
+        "end_k_pct": 50.92,
+        "end_live_pct": 18.57,
+        "tasks": {
+          "cwe": 16.0,
+          "fwe": 83.33,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 100.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 95.0,
+          "niah_multivalue": 97.5,
+          "niah_single_1": 100.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 90.0,
+          "qa_1": 20.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 34.69,
+        "pre_payload": 0.1595,
+        "end_payload": 0.16,
+        "end_k_pct": 51.61,
+        "end_live_pct": 24.98,
+        "tasks": {
+          "2wikimqa": 21.67,
+          "dureader": 18.07,
+          "gov_report": 26.33,
+          "hotpotqa": 4.76,
+          "lcc": 45.33,
+          "lsht": 66.67,
+          "multi_news": 16.33,
+          "multifieldqa_en": 32.7,
+          "multifieldqa_zh": 42.36,
+          "musique": 29.44,
+          "narrativeqa": 5.25,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 11.03,
+          "qmsum": 13.77,
+          "repobench-p": 68.67,
+          "samsum": 10.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 15.85
+        }
+      }
     },
     "loopkv_m": {
       "gsm8k": {
         "done": 1319,
         "total": 1319,
         "score": 87.49,
+        "pre_payload": 0.9527,
         "end_payload": 0.7725,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
       "math500": {
         "done": 500,
         "total": 500,
         "score": 71.8,
+        "pre_payload": 0.9933,
         "end_payload": 0.5718,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
       "mbpp_plus": {
         "done": 378,
         "total": 378,
         "score": 62.17,
+        "pre_payload": 1.0,
         "end_payload": 0.9005,
-        "live_pct": 100.0
-      },
-      "longbench": {
-        "done": 64,
-        "total": 64,
-        "score": 36.33,
-        "end_payload": 0.2362,
-        "live_pct": 100.0
-      },
-      "ruler16k": {
-        "done": 130,
-        "total": 130,
-        "score": 62.24,
-        "end_payload": 0.2179,
-        "live_pct": 100.0
-      },
-      "ruler32k": {
-        "done": 130,
-        "total": 130,
-        "score": 64.74,
-        "end_payload": 0.2103,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
       "arc_c": {
         "done": 1172,
         "total": 1172,
         "score": 93.86,
+        "pre_payload": 0.6,
         "end_payload": 0.576,
-        "live_pct": 100.0
+        "end_k_pct": null,
+        "end_live_pct": null
       },
-      "orig6_avg": 64.13,
-      "bench7_avg": 68.38,
-      "long3_avg": 54.44,
-      "orig6_avg_payload": 0.4849
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 62.24,
+        "pre_payload": 0.2181,
+        "end_payload": 0.2179,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 45.0,
+          "fwe": 96.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 70.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 20.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 30.0,
+          "qa_2": 50.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 64.74,
+        "pre_payload": 0.2103,
+        "end_payload": 0.2103,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "cwe": 20.0,
+          "fwe": 96.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 97.5,
+          "niah_single_1": 80.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 100.0,
+          "qa_1": 30.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 36.33,
+        "pre_payload": 0.2399,
+        "end_payload": 0.2362,
+        "end_k_pct": null,
+        "end_live_pct": null,
+        "tasks": {
+          "2wikimqa": 13.33,
+          "dureader": 17.83,
+          "gov_report": 24.75,
+          "hotpotqa": 4.76,
+          "lcc": 33.33,
+          "lsht": 66.67,
+          "multi_news": 18.36,
+          "multifieldqa_en": 32.43,
+          "multifieldqa_zh": 69.03,
+          "musique": 29.44,
+          "narrativeqa": 4.0,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 66.67,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 11.52,
+          "qmsum": 15.34,
+          "repobench-p": 63.67,
+          "samsum": 10.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 14.91
+        }
+      }
     },
     "loopkv_v4_champ": {
       "gsm8k": {
         "done": 1319,
         "total": 1319,
         "score": 87.34,
+        "pre_payload": 0.9527,
         "end_payload": 0.7725,
-        "live_pct": 99.6
+        "end_k_pct": 51.56,
+        "end_live_pct": 99.65
       },
       "math500": {
         "done": 500,
         "total": 500,
         "score": 72.0,
+        "pre_payload": 0.9933,
         "end_payload": 0.5718,
-        "live_pct": 98.3
+        "end_k_pct": 52.57,
+        "end_live_pct": 98.29
       },
       "mbpp_plus": {
         "done": 378,
         "total": 378,
         "score": 63.23,
+        "pre_payload": 1.0,
         "end_payload": 0.9005,
-        "live_pct": 99.8
-      },
-      "longbench": {
-        "done": 64,
-        "total": 64,
-        "score": 34.56,
-        "end_payload": 0.2362,
-        "live_pct": 31.4
-      },
-      "ruler16k": {
-        "done": 130,
-        "total": 130,
-        "score": 67.33,
-        "end_payload": 0.2179,
-        "live_pct": 26.7
-      },
-      "ruler32k": {
-        "done": 130,
-        "total": 130,
-        "score": 63.78,
-        "end_payload": 0.2103,
-        "live_pct": 24.1
+        "end_k_pct": 50.78,
+        "end_live_pct": 99.76
       },
       "arc_c": {
         "done": 1172,
         "total": 1172,
         "score": 93.86,
+        "pre_payload": 0.6,
         "end_payload": 0.576,
-        "live_pct": 93.5
+        "end_k_pct": 52.04,
+        "end_live_pct": 93.47
       },
-      "orig6_avg": 64.71,
-      "bench7_avg": 68.87,
-      "long3_avg": 55.22,
-      "orig6_avg_payload": 0.4849
+      "ruler16k": {
+        "done": 130,
+        "total": 130,
+        "score": 67.33,
+        "pre_payload": 0.2181,
+        "end_payload": 0.2179,
+        "end_k_pct": 51.02,
+        "end_live_pct": 26.69,
+        "tasks": {
+          "cwe": 37.0,
+          "fwe": 93.33,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 97.5,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 90.0,
+          "qa_1": 40.0,
+          "qa_2": 40.0,
+          "vt": 0.0
+        }
+      },
+      "ruler32k": {
+        "done": 130,
+        "total": 130,
+        "score": 63.78,
+        "pre_payload": 0.2103,
+        "end_payload": 0.2103,
+        "end_k_pct": 50.69,
+        "end_live_pct": 24.08,
+        "tasks": {
+          "cwe": 15.0,
+          "fwe": 86.67,
+          "niah_multikey_1": 100.0,
+          "niah_multikey_2": 90.0,
+          "niah_multikey_3": 0.0,
+          "niah_multiquery": 97.5,
+          "niah_multivalue": 100.0,
+          "niah_single_1": 90.0,
+          "niah_single_2": 100.0,
+          "niah_single_3": 90.0,
+          "qa_1": 30.0,
+          "qa_2": 30.0,
+          "vt": 0.0
+        }
+      },
+      "longbench": {
+        "done": 64,
+        "total": 64,
+        "score": 34.56,
+        "pre_payload": 0.2399,
+        "end_payload": 0.2362,
+        "end_k_pct": 51.27,
+        "end_live_pct": 31.41,
+        "tasks": {
+          "2wikimqa": 21.67,
+          "dureader": 18.13,
+          "gov_report": 26.71,
+          "hotpotqa": 4.76,
+          "lcc": 33.33,
+          "lsht": 66.67,
+          "multi_news": 17.65,
+          "multifieldqa_en": 25.46,
+          "multifieldqa_zh": 42.36,
+          "musique": 37.78,
+          "narrativeqa": 5.01,
+          "passage_count": 33.33,
+          "passage_retrieval_en": 33.33,
+          "passage_retrieval_zh": 33.33,
+          "qasper": 16.72,
+          "qmsum": 16.47,
+          "repobench-p": 63.67,
+          "samsum": 10.18,
+          "trec": 100.0,
+          "triviaqa": 100.0,
+          "vcsum": 19.19
+        }
+      }
     }
+  },
+  "macro_avg_7bench": {
+    "full": 68.87,
+    "h2o": 37.16,
+    "snapkv_d": 34.89,
+    "rkv": 47.34,
+    "triattention": 37.01,
+    "fts": 66.72,
+    "head_a2kv_v4_50": 68.86,
+    "h2o_75": 25.53,
+    "snapkv_d_75": 23.48,
+    "rkv_75": 33.78,
+    "triattention_75": 26.4,
+    "first_loop": 24.46,
+    "last_loop": 36.04,
+    "averaged": 35.99,
+    "head_a2kv_v4_75": 68.52,
+    "flashloop": 66.62,
+    "fl_v4_champ": 68.98,
+    "loopkv_m": 68.38,
+    "loopkv_v4_champ": 68.87
   }
 }

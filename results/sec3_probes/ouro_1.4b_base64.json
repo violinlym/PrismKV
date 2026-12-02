@@ -1,0 +1,114 @@
+{
+  "R": 4,
+  "n_layer_samples": 1536,
+  "n_loop_layer_samples": 6144,
+  "evolution": {
+    "loops": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "cos_k_to_last": [
+      0.833585,
+      0.955399,
+      0.984773,
+      1.0
+    ],
+    "cos_v_to_last": [
+      0.612323,
+      0.832042,
+      0.937901,
+      1.0
+    ],
+    "cos_k_adj": [
+      null,
+      0.865905,
+      0.969854,
+      0.984773
+    ],
+    "cos_v_adj": [
+      null,
+      0.692262,
+      0.880907,
+      0.937901
+    ],
+    "norm_k_rel": [
+      1.016389,
+      0.998564,
+      0.998896,
+      1.0
+    ],
+    "norm_v_rel": [
+      1.101397,
+      1.03061,
+      1.015877,
+      1.0
+    ]
+  },
+  "table2_key": {
+    "avg_k": {
+      "raw_err": 0.221286,
+      "attn_weight_err": 0.565511,
+      "attn_out_err": 0.690282,
+      "norm_ratio": 0.966893
+    },
+    "first_k": {
+      "raw_err": 0.361587,
+      "attn_weight_err": 0.892085,
+      "attn_out_err": 1.485588,
+      "norm_ratio": 1.009531
+    },
+    "last_k": {
+      "raw_err": 0.240494,
+      "attn_weight_err": 0.433134,
+      "attn_out_err": 0.37048,
+      "norm_ratio": 1.002432
+    },
+    "exact_k_m1": {
+      "raw_err": 0.243724,
+      "attn_weight_err": 0.445823,
+      "attn_out_err": 0.581463,
+      "norm_ratio": 0.999632
+    },
+    "exact_k_m2": {
+      "raw_err": 0.153351,
+      "attn_weight_err": 0.098377,
+      "attn_out_err": 0.195429,
+      "norm_ratio": 0.996923
+    },
+    "centroid_k": {
+      "raw_err": 0.261638,
+      "attn_weight_err": 0.62181,
+      "attn_out_err": 0.989936,
+      "norm_ratio": 0.989103
+    }
+  },
+  "table2_value": {
+    "avg_v": {
+      "raw_err": 0.393832,
+      "attn_out_err": 0.672716
+    },
+    "centroid_v": {
+      "raw_err": 0.436523,
+      "attn_out_err": 0.29174
+    },
+    "first_v": {
+      "raw_err": 0.639705,
+      "attn_out_err": 1.281127
+    },
+    "last_v": {
+      "raw_err": 0.429966,
+      "attn_out_err": 0.817793
+    },
+    "exact_v_m1": {
+      "raw_err": 0.443407,
+      "attn_out_err": 0.436516
+    }
+  },
+  "model": "ouro_1.4b",
+  "num_samples": 64,
+  "seed": 42,
+  "include_cot": true,
+  "max_seq": 512
+}

@@ -11,7 +11,7 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 **PrismKV** builds on three empirical findings:
 1. **Asymmetric Cross-Loop Sensitivity ($K$ vs. $V$):** Across recurrent loops, Keys govern nonlinear exponential softmax routing ($\exp(q^\top k / \sqrt{d})$) and cannot be averaged across loops without distorting attention patterns; Values enter attention linearly ($\sum_j w_j v_j$), allowing loop-shared Values to be replaced by **attention-weighted Voronoi centroids** that strictly reduce reconstruction MSE (Huygens–Steiner $0.25\times$ variance reduction).
 2. **Per-Head Independent Anchor Geometry:** Different heads and modalities ($K$ vs. $V$) converge along different loop trajectories (e.g., Loop 0 vs. Loop 3 on Ouro; late loops on 32-loop Huginn). Allowing each $(l, h, \text{kind} \in \{K, V\})$ to independently select its optimal anchor loop $a_{l,h,\text{kind}} \in \{0, \dots, R-1\}$ online eliminates fixed-loop bias without offline profiling.
-3. **Unified Budgeted Eviction + Cross-Loop Sharing (`SP_G10_C64`):** Rather than separating token eviction and cross-loop sharing with brittle heuristics, PrismKV formulates both in a single continuous marginal-gain objective with a **Harmonic Soft-Min eviction ceiling** (`evict_additive=3`), seamlessly transitioning from pure cross-loop sharing on dense reasoning tasks to aggressive haystack eviction on 16K–64K contexts under **one frozen, zero-branch, pure-BF16 configuration** (`k_scale=2.0`, `peak_beta=0.10`, `evict_c=0.45`, `evict_c2=20.0`, `evict_peak_c=64.0`, `v_centroid=True`).
+3. **Unified Budgeted Eviction + Cross-Loop Sharing (`SP_G10_C64`):** Rather than separating token eviction and cross-loop sharing with brittle heuristics, PrismKV formulates both in a single continuous marginal-gain objective with a **Harmonic Soft-Min eviction ceiling** (`evict_additive=3`), seamlessly transitioning from pure cross-loop sharing on dense reasoning tasks to aggressive haystack eviction on 16K–64K contexts under **one frozen, zero-branch, pure-BF16 configuration** (`k_scale=3.5`, `peak_beta=0.15`, `peak_pool_k=15`, `evict_c=0.0`, `evict_c2=2.0`, `evict_pk_support_gamma=1.0`, `evict_pk_c=64.0`, `k_centroid=False`, `v_centroid=True`, `restrict_23=False`).
 
 ---
 
@@ -19,8 +19,12 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 
 | Path | Description |
 | :--- | :--- |
-| [`docs/PAPER_BLUEPRINT.md`](docs/PAPER_BLUEPRINT.md) | Finalized paper title, §1 contributions (bilingual EN/ZH), Motivation #1–#3, §3 method formulation, and 3-table ablation blueprint |
-| [`docs/CURRENT_VERIFIED_RESULTS.md`](docs/CURRENT_VERIFIED_RESULTS.md) | Auto-exported verified scores across all 5 Looped Transformer models + `0% → 90%` long-context lossless frontier + single-A100 Serving table |
+| [`docs/METHOD_WRITING_REFERENCE.md`](docs/METHOD_WRITING_REFERENCE.md) | **Section 4 (Method) Writing Reference**: 100% code-verified equations, operators, `SP_G10_C64` formulation, system co-design, frozen hyperparameters, and LaTeX Algorithm 1 |
+| [`docs/EXPERIMENT_WRITING_REFERENCE.md`](docs/EXPERIMENT_WRITING_REFERENCE.md) | **Section 5 (Experiments) Writing Reference**: complete model/dataset/baseline specs, Table/Figure → JSON map, systems & ablation summaries, and migration build guide |
+| [`docs/SEC3_1_AND_3_2_EXPERIMENTS.md`](docs/SEC3_1_AND_3_2_EXPERIMENTS.md) | **Section 3.1 & 3.2 Paper Tables & LaTeX**: Table 1 orthogonal controls, Fig 2 K/V evolution, and unified single-slot Table 2 (`Centroid` vs. `Exact` + `r=0..3` breakdown) |
+| [`docs/PAPER_BLUEPRINT.md`](docs/PAPER_BLUEPRINT.md) | Finalized paper title, §1 contributions (bilingual EN/ZH), Motivation #1–#3, and 3-table ablation blueprint |
+| [`docs/CURRENT_VERIFIED_RESULTS.md`](docs/CURRENT_VERIFIED_RESULTS.md) | Full verified tables across all 5 Looped Transformer models + `0% → 90%` long-context frontier + completed P5 full long-context 8× runs |
+| [`prismkv/build_kernels.sh`](prismkv/build_kernels.sh) | One-click build script compiling all 7 native CUDA (`.cu`) & C++ OpenMP (`.cpp`) libraries after server migration |
 | [`prismkv/a2kv_v4_k0_ops.py`](prismkv/a2kv_v4_k0_ops.py) | **Core PrismKV (`SP_G10_C64`) engine**: frozen joint solver interface, online periodic re-compression, single-request & batched CUDA Graph decode engines |
 | [`prismkv/a2kv_v4_k0_ops.cpp`](prismkv/a2kv_v4_k0_ops.cpp) | **OpenMP C++ Joint Solver**: exact unrestricted K/V anchor selection, Harmonic Soft-Min unified eviction + asymmetric $K/V$ marginal-gain allocation, Voronoi weighted-centroid $V$ materialization, and per-head routing table builder |
 | [`prismkv/a2kv_head_cuda.cu`](prismkv/a2kv_head_cuda.cu) | **Custom Paged Per-Head Routed BF16 Flash-Decode CUDA Kernel**: zero-copy split-K FlashDecoding directly reading compact routed BF16 slabs + bitpacked route tables (zero dequantization overhead) |
@@ -88,7 +92,7 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
 | **LoopKV-M (INT4/2 + Profiling)** | 0.5305 | 91.55 | 92.57 | **69.31** | 72.00 | **81.36** | +0.92 |
 | **PrismKV [LK-match]** (Pure BF16, 0-prof) | 0.5305 | **91.98** | **93.03** | 68.52 | **73.00** | **81.63 (+0.27)** | **+1.19** |
 
-- **`Ouro-2.6B-Thinking` (48L Thinking, 4-Bench Avg — aligned baselines in progress)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.56 (+0.47, beats Full at 4× Pure BF16!)`** *(ARC-C: FlashLoop `93.52`, LoopKV-M `94.20`; GSM8K: FlashLoop `95.07` vs PrismKV 75% `95.38` & 50% `95.45`!)*.
+- **`Ouro-2.6B-Thinking` (48L Thinking, Complete 28/28 Verified)**: Full `84.09` | PrismKV 50% `84.01 (-0.08)` | **PrismKV 75% `84.55 (+0.46, beats Full at 4× Pure BF16!)`** | FlashLoop `83.22` vs **PrismKV [FL-match] `84.67 (+1.45, 4-0 sweep)`** | LoopKV-M `83.48` vs **PrismKV [LK-match] `84.89 (+1.41, 4-0 sweep)`** ([`results/OURO_2.6B_THINKING_4BENCH_SUMMARY.json`](results/OURO_2.6B_THINKING_4BENCH_SUMMARY.json)).
 
 ### E. Long-Context Lossless Frontier, Pure-GPU TTFT & Single-A100-40GB Serving (`Ouro-1.4B`)
 - **Verified Max Strictly-Lossless Operating Point = `82.5%` (`5.71×` pure BF16)**: LongBench `26.82 (+0.82)` | RULER-16K `49.09 (-0.42)` | RULER-32K `48.35 (-0.27)` | **Long-3 Avg = `41.42` vs Full `41.38` (`+0.04`)**.

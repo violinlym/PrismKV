@@ -1,0 +1,147 @@
+{
+  "math_level5": {
+    "full": {
+      "done": 1315,
+      "total": 1324,
+      "correct": 719,
+      "score": 54.67680608365019,
+      "subjects": {
+        "Algebra": 79.61,
+        "Counting & Probability": 52.03,
+        "Geometry": 35.61,
+        "Intermediate Algebra": 31.9,
+        "Number Theory": 61.18,
+        "Prealgebra": 74.21,
+        "Precalculus": 31.85
+      },
+      "mean_pre_payload": 1.0,
+      "mean_end_payload": 1.0,
+      "max_payload": 1.0,
+      "mean_end_live_pct": 100.0,
+      "payload_compliant": true,
+      "complete": false
+    },
+    "head_a2kv_v3_50": {
+      "done": 1314,
+      "total": 1324,
+      "correct": 696,
+      "score": 52.96803652968037,
+      "subjects": {
+        "Algebra": 77.96,
+        "Counting & Probability": 55.28,
+        "Geometry": 37.4,
+        "Intermediate Algebra": 29.75,
+        "Number Theory": 59.87,
+        "Prealgebra": 67.37,
+        "Precalculus": 29.63
+      },
+      "mean_pre_payload": 0.5,
+      "mean_end_payload": 0.50916,
+      "max_payload": 0.55415,
+      "mean_end_live_pct": 99.9,
+      "payload_compliant": false,
+      "complete": false
+    },
+    "head_a2kv_v3hc_75": {
+      "done": 1314,
+      "total": 1324,
+      "correct": 657,
+      "score": 50.0,
+      "subjects": {
+        "Algebra": 72.7,
+        "Counting & Probability": 49.59,
+        "Geometry": 36.64,
+        "Intermediate Algebra": 26.88,
+        "Number Theory": 59.87,
+        "Prealgebra": 64.21,
+        "Precalculus": 28.89
+      },
+      "mean_pre_payload": 0.25,
+      "mean_end_payload": 0.2633,
+      "max_payload": 0.32549,
+      "mean_end_live_pct": 94.02,
+      "payload_compliant": false,
+      "complete": false
+    }
+  },
+  "ruler16k_full": {
+    "full": {
+      "done": 1276,
+      "total": 1300,
+      "score": 48.92076923076924,
+      "tasks": {
+        "cwe": 4.5,
+        "fwe": 3.67,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 20.0,
+        "niah_multikey_3": 0.0,
+        "niah_multiquery": 95.5,
+        "niah_multivalue": 96.75,
+        "niah_single_1": 94.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 97.0,
+        "qa_1": 10.11,
+        "qa_2": 14.44,
+        "vt": 0.0
+      },
+      "mean_pre_payload": 1.0,
+      "mean_end_payload": 1.0,
+      "max_payload": 1.0,
+      "mean_end_live_pct": 100.0,
+      "payload_compliant": true,
+      "complete": false
+    },
+    "head_a2kv_v3_50": {
+      "done": 1276,
+      "total": 1300,
+      "score": 48.00230769230769,
+      "tasks": {
+        "cwe": 2.7,
+        "fwe": 3.67,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 17.0,
+        "niah_multikey_3": 0.0,
+        "niah_multiquery": 95.75,
+        "niah_multivalue": 94.0,
+        "niah_single_1": 88.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 95.0,
+        "qa_1": 11.24,
+        "qa_2": 16.67,
+        "vt": 0.0
+      },
+      "mean_pre_payload": 0.49987,
+      "mean_end_payload": 0.44196,
+      "max_payload": 0.50116,
+      "mean_end_live_pct": 49.03,
+      "payload_compliant": false,
+      "complete": false
+    },
+    "head_a2kv_v3hc_75": {
+      "done": 1276,
+      "total": 1300,
+      "score": 48.223846153846154,
+      "tasks": {
+        "cwe": 0.3,
+        "fwe": 5.0,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 14.0,
+        "niah_multikey_3": 0.0,
+        "niah_multiquery": 95.5,
+        "niah_multivalue": 96.0,
+        "niah_single_1": 91.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 95.0,
+        "qa_1": 10.11,
+        "qa_2": 20.0,
+        "vt": 0.0
+      },
+      "mean_pre_payload": 0.25,
+      "mean_end_payload": 0.23083,
+      "max_payload": 0.25175,
+      "mean_end_live_pct": 49.55,
+      "payload_compliant": false,
+      "complete": false
+    }
+  }
+}

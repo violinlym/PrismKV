@@ -88,7 +88,66 @@ Publication-ready figures saved in `figures/`:
 
 ---
 
-## 3. Section 3.2 — Table 2A: End-to-End Teacher-Forcing State Drift vs. Logit KL & Top-1 Match (Final 4-Row Core Table)
+## 3. Section 3.2 — Table 2 (Unified Single-Slot `Centroid` vs. `Exact` Showdown — 100% Same Protocol)
+
+Evaluated on the **exact same 64 GSM8K sequences (`27,288` total tokens, `6,656` answer-generation tokens; `seed=42, max_seq=512`; single Teacher-Forcing forward pass)** on `Ouro-1.4B` (24L) and `Ouro-2.6B` (48L) via [`eval/sec3/exp_sec3_2_table2_single_slot.py`](../eval/sec3/exp_sec3_2_table2_single_slot.py), saved in [`results/sec3_probes/table2_single_slot_centroid_vs_exact_64.json`](../results/sec3_probes/table2_single_slot_centroid_vs_exact_64.json).
+- **Weight & Post-RoPE Consistency**: Strictly post-RoPE replacement with causal softmax column-sum loop-normalized weights $\omega_i^{(r)}$ matching Section 3.1 (`a2kv_prefill_attn_with_stats`, verified `max|Δω| = 5.36e-7 / 5.96e-7`).
+- **Sanity Check (`Full KV` 4:4)**: `state_drift = 0.0`, `all_tokens_kl = 0.00e+00`, `gen_only_kl = 0.00e+00` on both models.
+
+### Single-Slot Main Table (`Centroid` vs. `Exact`, 64 GSM8K / 27,288 tokens)
+
+| Config | Drift Side | 1.4B State Drift | 1.4B All-Tok KL (nat) | 1.4B Gen-Only KL (nat) | 2.6B State Drift | 2.6B All-Tok KL (nat) | 2.6B Gen-Only KL (nat) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **0. `Full KV` (4:4) [Sanity]** | — | 0.0 | 0.00e+00 | 0.00e+00 | 0.0 | 0.00e+00 | 0.00e+00 |
+| **1. `Centroid-K, Full-V` (1:4)** | K | 0.0578 | 2.1756 | 1.9179 | 0.0479 | 3.2098 | 3.3056 |
+| **2. `Exact-K (M_K=1, 4-loop avg), Full-V` (1:4)** | K | 0.0685 | 1.0676 | 0.9949 | 0.0592 | 1.2064 | 1.2360 |
+| **3. `Exact-K (M_K=1, Attn-Sel), Full-V` (1:4)** | K | 0.0850 | 2.2493 | 1.9348 | 0.0727 | 2.8584 | 2.8959 |
+| **4. `Full-K, Centroid-V` (4:1)** | V | 0.1174 | **0.0421** | **0.0066** | 0.1130 | **0.0374** | **0.0071** |
+| **5. `Full-K, Exact-V (M_V=1, 4-loop avg)` (4:1)** | V | 0.1767 | 1.4140 | 1.1655 | 0.1692 | 0.8709 | 0.7369 |
+| **6. `Full-K, Exact-V (M_V=1, Attn-Sel)` (4:1)** | V | 0.1946 | 0.0607 | 0.0117 | 0.1888 | 0.0543 | 0.0118 |
+
+#### Per-Loop Breakdown (`r = 0, 1, 2, 3`) for `4-loop avg` Configs
+
+| Config | Loop | 1.4B Drift | 1.4B All-Tok KL | 1.4B Gen-Only KL | 2.6B Drift | 2.6B All-Tok KL | 2.6B Gen-Only KL |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`Exact-K, Full-V` (1:4)** | `r=0` | 0.1145 | 3.4285 | 3.1704 | 0.0972 | 4.7215 | 4.9076 |
+| **`Exact-K, Full-V` (1:4)** | `r=1` | 0.0522 | 0.2781 | 0.2551 | 0.0461 | 0.0533 | 0.0134 |
+| **`Exact-K, Full-V` (1:4)** | `r=2` | 0.0508 | 0.2685 | 0.2643 | 0.0447 | 0.0271 | 0.0110 |
+| **`Exact-K, Full-V` (1:4)** | `r=3` | 0.0565 | 0.2953 | 0.2897 | 0.0487 | 0.0237 | 0.0120 |
+| **`Full-K, Exact-V` (4:1)** | `r=0` | 0.2662 | 2.8187 | 2.7970 | 0.2566 | 1.8639 | 2.1572 |
+| **`Full-K, Exact-V` (4:1)** | `r=1` | 0.1487 | 0.9068 | 0.3540 | 0.1416 | 0.6257 | 0.3186 |
+| **`Full-K, Exact-V` (4:1)** | `r=2` | 0.1376 | 0.8905 | 0.5778 | 0.1331 | 0.5388 | 0.2470 |
+| **`Full-K, Exact-V` (4:1)** | `r=3` | 0.1544 | 1.0400 | 0.9332 | 0.1454 | 0.4553 | 0.2248 |
+
+### LaTeX (`booktabs`) for Unified Single-Slot Table 2
+
+```latex
+\begin{table}[t]
+\centering
+\caption{Unified single-slot one-sided cross-loop Teacher-Forcing probe on 64 GSM8K sequences (27,288 tokens; 6,656 answer tokens) using identical post-RoPE placement and causal attention weights $\omega_i^{(r)}$ as Table~\ref{tab:sec3_1_orthogonal}. Full-KV sanity check yields $0.0$ drift and $0.00$ KL on both models. On Values, \texttt{Centroid-V} outperforms both single-loop \texttt{Exact-V} (4-loop avg and dynamic \texttt{Attn-Sel}) by $23\times$--$34\times$ and $31\%$, reaching $0.042/0.037$ nat KL ($0.0066/0.0071$ gen-only) despite $2.0\times$--$2.4\times$ larger state drift. On Keys, \texttt{Centroid-K} collapses ($2.18/3.21$ nat KL, $52\times$--$86\times$ worse than \texttt{Centroid-V}), whereas retaining a coherent late loop ($r \in \{1,2,3\}$) achieves $0.024$--$0.053$ nat on Ouro-2.6B.}
+\label{tab:sec3_2_single_slot}
+\small
+\setlength{\tabcolsep}{4.0pt}
+\begin{tabular}{lc|ccc|ccc}
+\toprule
+& & \multicolumn{3}{c|}{\textbf{Ouro-1.4B (24L)}} & \multicolumn{3}{c}{\textbf{Ouro-2.6B (48L)}} \\
+\textbf{Single-Slot Config} & \textbf{K:V} & Drift $\downarrow$ & All KL $\downarrow$ & Gen KL $\downarrow$ & Drift $\downarrow$ & All KL $\downarrow$ & Gen KL $\downarrow$ \\
+\midrule
+Centroid-K, Full-V & $1{:}4$ & 0.0578 & 2.1756 & 1.9179 & 0.0479 & 3.2098 & 3.3056 \\
+Exact-K ($M_K{=}1$, 4-loop avg), Full-V & $1{:}4$ & 0.0685 & \textbf{1.0676} & \textbf{0.9949} & 0.0592 & \textbf{1.2064} & \textbf{1.2360} \\
+Exact-K ($M_K{=}1$, Attn-Sel), Full-V & $1{:}4$ & 0.0850 & 2.2493 & 1.9348 & 0.0727 & 2.8584 & 2.8959 \\
+\midrule
+\textbf{Full-K, Centroid-V} & $4{:}1$ & 0.1174 & \textbf{0.0421} & \textbf{0.0066} & 0.1130 & \textbf{0.0374} & \textbf{0.0071} \\
+Full-K, Exact-V ($M_V{=}1$, 4-loop avg) & $4{:}1$ & 0.1767 & 1.4140 & 1.1655 & 0.1692 & 0.8709 & 0.7369 \\
+Full-K, Exact-V ($M_V{=}1$, Attn-Sel) & $4{:}1$ & 0.1946 & 0.0607 & 0.0117 & 0.1888 & 0.0543 & 0.0118 \\
+\bottomrule
+\end{tabular}
+\end{table}
+```
+
+---
+
+## 3B. Supplementary Multi-Slot ($M_K=2$ & Avg-K) Reference Archive (Prior Probe)
 
 Evaluated on **64 identical GSM8K sequences (`27,288` tokens)** across `Ouro-1.4B` (24L) and `Ouro-2.6B` (48L). Full-vs-Full sanity check verifies `KL < 1e-9 nat` and `Top-1 Match = 100.00%` on both models.
 
