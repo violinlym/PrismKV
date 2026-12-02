@@ -102,6 +102,14 @@ Looped Transformers reuse a single weight stack across $R$ recurrent loops ($R=4
   - `32K`: `B_max` `1 → 7` (**`7.0×`**), throughput `33.7 → 171.6 tok/s` (**`5.10×`**), `B=1` latency `29.7 → 16.4 ms` (**`1.81×`**)
   - `64K`: Full KV **OOM** → PrismKV serves `B_max = 3` at **`85.1 tok/s`** (`B=1` latency `20.1 ms`).
 
+### F. Full-Scale Long-Context Validation at 8.0× (`87.5%` KV Saved, Pure BF16 — 12/12 Complete)
+| Model | `RULER-16K Full` ($N=1,300$) | `RULER-32K Full` ($N=1,300$) | `LongBench-v1 Full` ($N=4,709$) | **3-Bench Full Avg** |
+| :--- | :---: | :---: | :---: | :---: |
+| **Ouro-1.4B** (Full vs **PrismKV 8.0×**) | 48.96 vs **47.08** (`-1.88`) | 47.59 vs **45.29** (`-2.30`) | 24.66 vs **25.67** (**`+1.01`**) | 40.40 vs **39.35** (`-1.06`) |
+| **Ouro-2.6B** (Full vs **PrismKV 8.0×**) | 66.78 vs **65.70** (`-1.08`) | 62.11 vs **62.09** (**`-0.02`**) | 33.62 vs **32.58** (`-1.04`) | 54.17 vs **53.46** (`-0.71`) |
+
+*Full per-subtask scores (13 RULER tasks + 21 LongBench tasks) in [`results/P5_FULL_LONGCONTEXT_8X_SUMMARY.json`](results/P5_FULL_LONGCONTEXT_8X_SUMMARY.json).*
+
 ---
 
 ## 4. Citation / Contact

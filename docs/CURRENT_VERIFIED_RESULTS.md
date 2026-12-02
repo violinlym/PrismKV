@@ -1,6 +1,6 @@
 # PrismKV — Current Verified Experimental Results
 
-> Auto-exported from verified production checkpoints (`2026-12-02 16:15 CST`, all 5/5 core models + 133/133 Ouro-1.4B & Ouro-2.6B 19×7 matrices + **ALL 6/6 P5 full long-context 8.0×** + **5/6 Full KV** complete).
+> Auto-exported from verified production checkpoints (`2026-12-02 18:10 CST`, all 5/5 core models + 133/133 Ouro-1.4B & Ouro-2.6B 19×7 matrices + **ALL 12/12 P5 full long-context 8.0× & Full KV** complete).
 > All PrismKV results use the **single frozen, zero-branch, pure-BF16 configuration (`SP_G10_C64`)**:
 > `k_scale=3.5`, `peak_beta=0.15`, `peak_pool_k=15`, `evict_c=0.0`, `evict_c2=2.0`, `evict_pk_support_gamma=1.0`, `evict_pk_c=64.0`, `evict_additive=3` (Harmonic Soft-Min), `k_centroid=False` (On-Manifold Key), `v_centroid=True` (Voronoi Weighted Centroid Value), `restrict_23=False` (unrestricted independent per-head K/V anchors).
 
@@ -298,7 +298,8 @@
 | `longbench` | PrismKV [FlashLoop-match] (`fl_v4_champ`) | 64/64 ✓ | **34.69** | -1.77 | 0.1600 | 25.0% |
 | `longbench` | LoopKV-M (arXiv:2611.04137) (`loopkv_m`) | 64/64 ✓ | **36.33** | -0.13 | 0.2362 | 100.0% |
 | `longbench` | PrismKV [LoopKV-match] (`loopkv_v4_champ`) | 64/64 ✓ | **34.56** | -1.90 | 0.2362 | 31.4% |
-| `longbench_v1_full` | PrismKV (87.5% / 8.0×) (`head_a2kv_v4_875`) | 4709/4709 ✓ | **32.58** | — | 0.1250 | 21.5% |
+| `longbench_v1_full` | Full KV (`full`) | 4709/4709 ✓ | **33.62** | +0.00 | 1.0000 | 100.0% |
+| `longbench_v1_full` | PrismKV (87.5% / 8.0×) (`head_a2kv_v4_875`) | 4709/4709 ✓ | **32.58** | -1.04 | 0.1250 | 21.5% |
 | `math500` | Full KV (`full`) | 500/500 ✓ | **72.20** | +0.00 | 1.0000 | 100.0% |
 | `math500` | H2O (50%) (`h2o`) | 500/500 ✓ | **7.80** | -64.40 | 0.5000 | — |
 | `math500` | SnapKV-D (50%) (`snapkv_d`) | 500/500 ✓ | **5.20** | -67.00 | 0.5000 | — |
