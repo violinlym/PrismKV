@@ -1,5 +1,5 @@
 {
-  "note": "ALL 6/6 PrismKV 8.0x (87.5% KV saved) + 2/6 Full KV completed (100% N) as of 2026-12-02 13:25 CST",
+  "note": "ALL 6/6 PrismKV 8.0x + 3/6 Full KV completed (100% N) as of 2026-12-02 14:05 CST",
   "models": {
     "ouro_1.4b": {
       "ruler16k_full": {
@@ -160,6 +160,30 @@
             "niah_single_3": 73.0,
             "qa_1": 63.0,
             "qa_2": 32.0,
+            "vt": 0.0
+          }
+        },
+        "full": {
+          "done": 1300,
+          "total": 1300,
+          "score": 66.78,
+          "pre_payload": 1.0,
+          "end_payload": 1.0,
+          "end_k_pct": null,
+          "end_live_pct": 100.0,
+          "tasks": {
+            "cwe": 39.7,
+            "fwe": 94.67,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 78.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 98.75,
+            "niah_multivalue": 96.0,
+            "niah_single_1": 72.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 100.0,
+            "qa_1": 62.0,
+            "qa_2": 27.0,
             "vt": 0.0
           }
         }
