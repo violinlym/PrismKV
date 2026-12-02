@@ -1,5 +1,5 @@
 {
-  "note": "ALL 6/6 PrismKV 8.0x + 3/6 Full KV completed (100% N) as of 2026-12-02 14:05 CST",
+  "note": "ALL 6/6 PrismKV 8.0x + 4/6 Full KV (ALL 3/3 Ouro-1.4B + Ouro-2.6B RULER-16K) completed (100% N) as of 2026-12-02 15:41 CST",
   "models": {
     "ouro_1.4b": {
       "ruler16k_full": {
@@ -133,6 +133,38 @@
             "trec": 65.0,
             "triviaqa": 87.77,
             "vcsum": 14.31
+          }
+        },
+        "full": {
+          "done": 4709,
+          "total": 4709,
+          "score": 24.66,
+          "pre_payload": 1.0,
+          "end_payload": 1.0,
+          "end_k_pct": null,
+          "end_live_pct": 100.0,
+          "tasks": {
+            "2wikimqa": 11.47,
+            "dureader": 23.93,
+            "gov_report": 31.58,
+            "hotpotqa": 12.98,
+            "lcc": 18.4,
+            "lsht": 43.62,
+            "multi_news": 22.14,
+            "multifieldqa_en": 15.95,
+            "multifieldqa_zh": 25.37,
+            "musique": 3.13,
+            "narrativeqa": 3.44,
+            "passage_count": 1.0,
+            "passage_retrieval_en": 25.92,
+            "passage_retrieval_zh": 16.42,
+            "qasper": 14.03,
+            "qmsum": 18.4,
+            "repobench-p": 25.51,
+            "samsum": 37.23,
+            "trec": 65.0,
+            "triviaqa": 88.72,
+            "vcsum": 13.62
           }
         }
       }
