@@ -52,7 +52,7 @@
 | **Table 2 (§3.2)** | Unified Single-Slot `Centroid` vs. `Exact` Teacher-Forcing Probe (`1.4B` & `2.6B`, 27,288 tok) | [`results/sec3_probes/table2_single_slot_centroid_vs_exact_64.json`](../results/sec3_probes/table2_single_slot_centroid_vs_exact_64.json) | **100% Done** |
 | **Table 3 (§5.2)** | Main 19-Method × 7-Benchmark Accuracy Matrix (`Ouro-1.4B` & `Ouro-2.6B`, 133/133 each) | [`results/OURO_1.4B_7BENCH_19METHOD_SUMMARY.json`](../results/OURO_1.4B_7BENCH_19METHOD_SUMMARY.json) & [`results/OURO_2.6B_7BENCH_SUMMARY.json`](../results/OURO_2.6B_7BENCH_SUMMARY.json) | **100% Done** |
 | **Table 4 (§5.3)** | Generalization to Long-CoT Thinking & Deep Recurrence (`1.4B-Thinking`, `2.6B-Thinking`, `Huginn-3.5B R=32`) | [`results/OURO_1.4B_THINKING_4BENCH_SUMMARY.json`](../results/OURO_1.4B_THINKING_4BENCH_SUMMARY.json), [`results/OURO_2.6B_THINKING_4BENCH_SUMMARY.json`](../results/OURO_2.6B_THINKING_4BENCH_SUMMARY.json), [`results/HUGINN_3.5B_4BENCH_SUMMARY.json`](../results/HUGINN_3.5B_4BENCH_SUMMARY.json) | **100% Done** |
-| **Table 5 (§5.4)** | Full-Scale Long-Context 8.0× Validation (`RULER-16K/32K N=1,300`, `LongBench-v1 N=4,709`) | [`results/P5_FULL_LONGCONTEXT_8X_SUMMARY.json`](../results/P5_FULL_LONGCONTEXT_8X_SUMMARY.json) | **4/6 8× Done** *(2 8× + 5 Full running)* |
+| **Table 5 (§5.4)** | Full-Scale Long-Context 8.0× Validation (`RULER-16K/32K N=1,300`, `LongBench-v1 N=4,709`) | [`results/P5_FULL_LONGCONTEXT_8X_SUMMARY.json`](../results/P5_FULL_LONGCONTEXT_8X_SUMMARY.json) | **6/6 8× Done ✓** *(2/6 Full done, 4 running)* |
 | **Table 6 / Fig 4 (§5.5)** | Systems Evaluation: Single-A100 `4K→64K` Max Batch, TPOT, Decode Throughput & Pure-GPU TTFT Overhead | [`results/V4_SERVING_BENCHMARK.json`](../results/V4_SERVING_BENCHMARK.json) & [`results/V4_GPU_TTFT_BENCHMARK.json`](../results/V4_GPU_TTFT_BENCHMARK.json) | **100% Done** |
 | **Ablations (§5.6)** | K:V Iso-Memory Sweep, Extreme 8×–10× Frontier, Huginn 32-Loop Online Allocation, $\tau$ Sensitivity | [`results/ablations/`](../results/ablations/) | **100% Done** |
 
@@ -93,11 +93,11 @@
 | Model | Dataset | Sample Count | Full KV | **PrismKV 8.0× (`0.1250`)** | Live% | K% | Status |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Ouro-1.4B** | `RULER-16K Full` | `1,300` | **48.96** | **47.08** (`Δ = -1.88`) | 18.6% | 51.6% | **Both Done ✓** |
-| **Ouro-1.4B** | `RULER-32K Full` | `1,300` | *running* | **45.29** | 16.8% | 51.2% | 8× Done ✓ |
+| **Ouro-1.4B** | `RULER-32K Full` | `1,300` | **47.59** | **45.29** (`Δ = -2.30`) | 16.8% | 51.2% | **Both Done ✓** |
 | **Ouro-1.4B** | `LongBench-v1 Full` | `4,709` | *running* | **25.67** | 22.5% | 52.1% | 8× Done ✓ |
 | **Ouro-2.6B** | `RULER-16K Full` | `1,300` | *running* | **65.70** | 17.9% | 51.4% | 8× Done ✓ |
-| **Ouro-2.6B** | `RULER-32K Full` | `1,300` | *queued* | *running (~65%)* | — | — | In progress |
-| **Ouro-2.6B** | `LongBench-v1 Full` | `4,709` | *queued* | *running (~82%)* | — | — | In progress |
+| **Ouro-2.6B** | `RULER-32K Full` | `1,300` | *running (PP2)* | **62.09** | 16.3% | 51.0% | 8× Done ✓ |
+| **Ouro-2.6B** | `LongBench-v1 Full` | `4,709` | *running* | **32.58** | 21.5% | 51.8% | 8× Done ✓ |
 
 *Also verified on `Ouro-1.4B` core long-context sweep (`0% → 90%`, `docs/CURRENT_VERIFIED_RESULTS.md`): strictly lossless frontier extends all the way to **`82.5%` (`5.71×` pure BF16)** (`Long-3 Avg = 41.42` vs Full `41.38`, `+0.04`)!*
 

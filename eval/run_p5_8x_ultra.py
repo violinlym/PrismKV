@@ -548,11 +548,6 @@ class PrismKVv4UltraEngine(HeadA2KVv4JointEngine):
         mask_g = torch.empty((L, H, 2, S_max), device=device, dtype=torch.uint8)
         mask_g[:, :, :, :N].copy_(chosen)
 
-        off_r = self._bit_off_lut[chosen.long()]
-        own_raw_g = torch.full((L, H, 2, S_max, 4), -1, device=device, dtype=torch.int32)
-        own_raw_g[:, :, :, :N, :] = torch.where(off_r >= 0, (vec_off[..., None] + off_r.to(torch.int64)).to(torch.int32), -1)
-        del off_r, vec_off
-
         cov_g = torch.empty((L, NUM_LOOPS, H, S_max), device=device, dtype=torch.float64)
         cov_g[:, :, :, :N].copy_(cov_lr); del cov_lr
         cov2_g = torch.empty((L, NUM_LOOPS, H, S_max), device=device, dtype=torch.float64)
@@ -561,6 +556,14 @@ class PrismKVv4UltraEngine(HeadA2KVv4JointEngine):
         peak_g[:, :, :, :N].copy_(peak_lr); del peak_lr
         d6_g = torch.empty((L, H, 2, S_max, 6), device=device, dtype=torch.float32)
         d6_g[:, :, :, :N, :].copy_(d6); del d6
+
+        # Layer-by-layer own_raw_g fill: avoids 9.6 GiB temporary int64 peak at 48L x 64K!
+        own_raw_g = torch.full((L, H, 2, S_max, 4), -1, device=device, dtype=torch.int32)
+        for l in range(L):
+            off_rl = self._bit_off_lut[chosen[l].long()].to(torch.int32)
+            vo_l = vec_off[l].to(torch.int32).unsqueeze(-1)
+            own_raw_g[l, :, :, :N, :] = torch.where(off_rl >= 0, vo_l + off_rl, -1)
+        del vec_off
 
         live_pos_g = torch.full((L, H, max(1, max_nl)), -1, device=device, dtype=torch.int32)
         if max_nl > 0:
@@ -704,24 +707,61 @@ class PrismKVv4UltraEngine(HeadA2KVv4JointEngine):
         st['mask'][:, :, :, old_n:new_n].fill_(15)
         avail = st['mask'][:, :, :, :new_n].contiguous()
         eligible = (avail[:, :, 0, :] != 0).to(torch.uint8).contiguous()
-        d6_cur = st['d6'][:, :, :, :new_n, :].contiguous()
-        cov_cur = st['cov_lr'][:, :, :, :new_n].contiguous()
-        cov2_cur = st['cov2_lr'][:, :, :, :new_n].contiguous()
-        peak_cur = st['peak_lr'][:, :, :, :new_n].contiguous()
 
-        wK, wV, evict_cost, peak_lh = build_weights_and_evict_gpu(
-            cov_cur, cov2_cur, peak_cur, new_cov_q,
-            k_weight_mode=self.k_weight_mode,
-            peak_beta=self.peak_beta,
-            peak_pool_k=self.peak_pool_k,
-            sink_tokens=self.sink_tokens,
-            evict_c=self.evict_c,
-            evict_c2=self.evict_c2,
-            evict_pk_support_gamma=self.evict_pk_support_gamma,
-            evict_pk_c=self.evict_pk_c,
-            loop_depth_gamma=self.loop_depth_gamma,
-        )
-        del cov_cur, cov2_cur, peak_cur
+        if L * new_n > 1_500_000:
+            # Layer-chunked weights & eviction energy: saves ~5 GiB peak VRAM at 48L x 64K (bit-exact!)
+            wK = torch.empty((L, H, new_n, NUM_LOOPS), device=device, dtype=torch.float32)
+            wV = torch.empty((L, H, new_n, NUM_LOOPS), device=device, dtype=torch.float32)
+            evict_cost = torch.empty((L, H, new_n), device=device, dtype=torch.float32)
+            peak_lh = torch.empty((L, H, new_n), device=device, dtype=torch.float32)
+            for l0 in range(0, L, 2):
+                l1 = min(L, l0 + 2)
+                wk_c, wv_c, ev_c, pk_c = build_weights_and_evict_gpu(
+                    st['cov_lr'][l0:l1, :, :, :new_n].contiguous(),
+                    st['cov2_lr'][l0:l1, :, :, :new_n].contiguous(),
+                    st['peak_lr'][l0:l1, :, :, :new_n].contiguous(),
+                    new_cov_q,
+                    k_weight_mode=self.k_weight_mode,
+                    peak_beta=self.peak_beta,
+                    peak_pool_k=self.peak_pool_k,
+                    sink_tokens=self.sink_tokens,
+                    evict_c=self.evict_c,
+                    evict_c2=self.evict_c2,
+                    evict_pk_support_gamma=self.evict_pk_support_gamma,
+                    evict_pk_c=self.evict_pk_c,
+                    loop_depth_gamma=self.loop_depth_gamma,
+                )
+                wK[l0:l1].copy_(wk_c)
+                wV[l0:l1].copy_(wv_c)
+                evict_cost[l0:l1].copy_(ev_c)
+                peak_lh[l0:l1].copy_(pk_c)
+                del wk_c, wv_c, ev_c, pk_c
+        else:
+            cov_cur = st['cov_lr'][:, :, :, :new_n].contiguous()
+            cov2_cur = st['cov2_lr'][:, :, :, :new_n].contiguous()
+            peak_cur = st['peak_lr'][:, :, :, :new_n].contiguous()
+            wK, wV, evict_cost, peak_lh = build_weights_and_evict_gpu(
+                cov_cur, cov2_cur, peak_cur, new_cov_q,
+                k_weight_mode=self.k_weight_mode,
+                peak_beta=self.peak_beta,
+                peak_pool_k=self.peak_pool_k,
+                sink_tokens=self.sink_tokens,
+                evict_c=self.evict_c,
+                evict_c2=self.evict_c2,
+                evict_pk_support_gamma=self.evict_pk_support_gamma,
+                evict_pk_c=self.evict_pk_c,
+                loop_depth_gamma=self.loop_depth_gamma,
+            )
+            del cov_cur, cov2_cur, peak_cur
+
+        # At 48L x 64K, temporarily park cov/cov2/peak on host (frees 3.75 GiB during solver + merge!)
+        parked_stats = None
+        if L * new_n > 2_000_000:
+            parked_stats = (st['cov_lr'].cpu(), st['cov2_lr'].cpu(), st['peak_lr'].cpu())
+            st['cov_lr'] = st['cov2_lr'] = st['peak_lr'] = None
+            torch.cuda.empty_cache()
+
+        d6_cur = st['d6'][:, :, :, :new_n, :].contiguous()
 
         sink_end = min(new_n, max(0, int(self.sink_tokens)))
         recent = min(new_n, max(int(self.recent_min), math.ceil(float(self.recent_frac) * new_n)))
@@ -796,6 +836,11 @@ class PrismKVv4UltraEngine(HeadA2KVv4JointEngine):
         st['live_pos'] = live_pos_new
         st['nls'] = nls_new
         del chosen, d6_cur, peak_lh, live_flags, live_idx
+        if parked_stats is not None:
+            st['cov_lr'] = parked_stats[0].to(device, non_blocking=False)
+            st['cov2_lr'] = parked_stats[1].to(device, non_blocking=False)
+            st['peak_lr'] = parked_stats[2].to(device, non_blocking=False)
+            del parked_stats
 
 
 def _bucket_cap(total_need: int) -> int:

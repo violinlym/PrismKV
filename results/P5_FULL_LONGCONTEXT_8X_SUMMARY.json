@@ -1,5 +1,5 @@
 {
-  "note": "Verified completed full-scale long-context runs (100% N) as of 2026-12-02 12:00 CST",
+  "note": "ALL 6/6 PrismKV 8.0x (87.5% KV saved) + 2/6 Full KV completed (100% N) as of 2026-12-02 13:25 CST",
   "models": {
     "ouro_1.4b": {
       "ruler16k_full": {
@@ -53,6 +53,30 @@
         }
       },
       "ruler32k_full": {
+        "full": {
+          "done": 1300,
+          "total": 1300,
+          "score": 47.59,
+          "pre_payload": 1.0,
+          "end_payload": 1.0,
+          "end_k_pct": null,
+          "end_live_pct": 100.0,
+          "tasks": {
+            "cwe": 2.5,
+            "fwe": 1.67,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 39.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 86.0,
+            "niah_multivalue": 85.5,
+            "niah_single_1": 96.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 92.0,
+            "qa_1": 7.0,
+            "qa_2": 9.0,
+            "vt": 0.0
+          }
+        },
         "head_a2kv_v4_875": {
           "done": 1300,
           "total": 1300,
@@ -137,6 +161,66 @@
             "qa_1": 63.0,
             "qa_2": 32.0,
             "vt": 0.0
+          }
+        }
+      },
+      "ruler32k_full": {
+        "head_a2kv_v4_875": {
+          "done": 1300,
+          "total": 1300,
+          "score": 62.09,
+          "pre_payload": 0.125,
+          "end_payload": 0.125,
+          "end_k_pct": 51.03,
+          "end_live_pct": 16.33,
+          "tasks": {
+            "cwe": 14.8,
+            "fwe": 84.67,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 76.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 91.75,
+            "niah_multivalue": 92.0,
+            "niah_single_1": 96.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 86.0,
+            "qa_1": 32.0,
+            "qa_2": 34.0,
+            "vt": 0.0
+          }
+        }
+      },
+      "longbench_v1_full": {
+        "head_a2kv_v4_875": {
+          "done": 4709,
+          "total": 4709,
+          "score": 32.58,
+          "pre_payload": 0.125,
+          "end_payload": 0.125,
+          "end_k_pct": 51.76,
+          "end_live_pct": 21.51,
+          "tasks": {
+            "2wikimqa": 35.11,
+            "dureader": 19.26,
+            "gov_report": 28.17,
+            "hotpotqa": 33.75,
+            "lcc": 37.31,
+            "lsht": 40.16,
+            "multi_news": 23.0,
+            "multifieldqa_en": 26.75,
+            "multifieldqa_zh": 34.81,
+            "musique": 21.51,
+            "narrativeqa": 4.18,
+            "passage_count": 4.0,
+            "passage_retrieval_en": 38.92,
+            "passage_retrieval_zh": 64.17,
+            "qasper": 16.49,
+            "qmsum": 18.03,
+            "repobench-p": 38.36,
+            "samsum": 20.58,
+            "trec": 72.5,
+            "triviaqa": 89.26,
+            "vcsum": 17.89
           }
         }
       }
