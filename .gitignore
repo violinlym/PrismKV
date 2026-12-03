@@ -13,3 +13,4 @@ results_*/
 *.log
 *.tmp
 .DS_Store
+fig_ref/

@@ -141,11 +141,27 @@ class PinnedSpillPool:
             _trim_host()
             self.cap_l = max(need_l, self.cap_l)
             self.cap_n = max(need_n, self.cap_n)
-            self.buf = torch.empty(
-                (self.cap_l, 2, NUM_LOOPS, NUM_HEADS, self.cap_n, HEAD_DIM),
-                dtype=torch.bfloat16,
-                pin_memory=True,
-            )
+            nbytes = self.cap_l * 2 * NUM_LOOPS * NUM_HEADS * self.cap_n * HEAD_DIM * 2
+            use_pin = (nbytes <= 8 * 1024 ** 3)
+            if use_pin:
+                try:
+                    self.buf = torch.empty(
+                        (self.cap_l, 2, NUM_LOOPS, NUM_HEADS, self.cap_n, HEAD_DIM),
+                        dtype=torch.bfloat16,
+                        pin_memory=True,
+                    )
+                except RuntimeError:
+                    self.buf = torch.empty(
+                        (self.cap_l, 2, NUM_LOOPS, NUM_HEADS, self.cap_n, HEAD_DIM),
+                        dtype=torch.bfloat16,
+                        pin_memory=False,
+                    )
+            else:
+                self.buf = torch.empty(
+                    (self.cap_l, 2, NUM_LOOPS, NUM_HEADS, self.cap_n, HEAD_DIM),
+                    dtype=torch.bfloat16,
+                    pin_memory=False,
+                )
         return self.buf
 
     def clear(self):

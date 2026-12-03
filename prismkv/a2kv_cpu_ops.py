@@ -101,6 +101,14 @@ def get_pinned_kv_buffers(N: int, num_bufs: int = 1, num_layers: int = 24) -> li
     return [b[:elems_n].view(L, 2, 4, 16, N, 128) for b in _PINNED_KV_POOL[:num_bufs]]
 
 
+def clear_pinned_kv_buffers():
+    """Release reusable host KV buffers back to OS (prevents 50-100 GB residency across datasets)."""
+    global _PINNED_KV_POOL, _PINNED_KV_CAP_N, _PINNED_KV_LAYERS
+    _PINNED_KV_POOL = []
+    _PINNED_KV_CAP_N = 0
+    _PINNED_KV_LAYERS = 0
+
+
 def get_pinned_scatter_buffers(chunk_slots: int = SCATTER_CHUNK_SLOTS):
     """Return 2 reusable pinned CPU gather buffers ([16, chunk_slots, 128] bf16 + [chunk_slots] int32)."""
     if chunk_slots not in _PINNED_SCATTER_CACHE:

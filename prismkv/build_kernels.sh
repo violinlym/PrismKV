@@ -10,7 +10,7 @@ CUDA_ARCH="${CUDA_ARCH:-sm_80}"
 NVCC="${NVCC:-$(command -v nvcc || echo /usr/local/cuda-12.4/bin/nvcc)}"
 
 echo "[PrismKV] Building CUDA kernels (arch=${CUDA_ARCH}, nvcc=${NVCC})..."
-for name in a2kv_bf16_cuda a2kv_head_cuda prismkv_gpu_solver; do
+for name in a2kv_bf16_cuda a2kv_head_cuda a2kv_huginn_cuda prismkv_gpu_solver; do
   echo "  -> lib${name}.so"
   "$NVCC" -O3 "-arch=${CUDA_ARCH}" --shared -Xcompiler -fPIC \
     -o "${DIR}/lib${name}.so" "${DIR}/${name}.cu"
@@ -23,5 +23,5 @@ for name in a2kv_cpu_ops a2kv_centroid_ops a2kv_v4_ops a2kv_v4_k0_ops; do
     -o "${DIR}/lib${name}.so" "${DIR}/${name}.cpp"
 done
 
-echo "[PrismKV] All 7 native shared libraries built successfully."
+echo "[PrismKV] All 8 native shared libraries built successfully."
 ls -lh "${DIR}"/lib*.so

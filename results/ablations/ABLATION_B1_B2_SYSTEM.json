@@ -1,0 +1,799 @@
+{
+  "B1_component_breakdown": {
+    "8192": {
+      "step0_full_kv": {
+        "b_max": 5,
+        "best_b": 5,
+        "peak_tok_s": 144.94,
+        "peak_tpot_ms": 34.497,
+        "b1_tpot_ms": 16.167,
+        "b1_tok_s": 61.86,
+        "b1_kv_mb": 6483.3
+      },
+      "br_0.25": {
+        "step1_decoupled_pytorch_gather": {
+          "b_max": 20,
+          "best_b": 20,
+          "peak_tok_s": 38.62,
+          "peak_tpot_ms": 517.828,
+          "b1_tpot_ms": 44.583,
+          "b1_tok_s": 22.43,
+          "b1_kv_mb": 1610.6,
+          "b1_meta_mb": 163.9,
+          "speedup_peak_vs_full": 0.27,
+          "speedup_b1_vs_full": 0.36
+        },
+        "step2_custom_cuda_eager": {
+          "b_max": 21,
+          "best_b": 21,
+          "peak_tok_s": 434.77,
+          "peak_tpot_ms": 48.301,
+          "b1_tpot_ms": 37.265,
+          "b1_tok_s": 26.84,
+          "b1_kv_mb": 1610.6,
+          "b1_meta_mb": 164.6,
+          "speedup_peak_vs_full": 3.0,
+          "speedup_b1_vs_full": 0.43
+        },
+        "step3_custom_cuda_graph": {
+          "b_max": 21,
+          "best_b": 21,
+          "peak_tok_s": 450.04,
+          "peak_tpot_ms": 46.663,
+          "b1_tpot_ms": 14.229,
+          "b1_tok_s": 70.28,
+          "b1_kv_mb": 1610.6,
+          "b1_meta_mb": 164.6,
+          "speedup_peak_vs_full": 3.11,
+          "speedup_b1_vs_full": 1.14
+        }
+      },
+      "br_0.175": {
+        "step1_decoupled_pytorch_gather": {
+          "b_max": 27,
+          "best_b": 27,
+          "peak_tok_s": 39.98,
+          "peak_tpot_ms": 675.313,
+          "b1_tpot_ms": 44.597,
+          "b1_tok_s": 22.42,
+          "b1_kv_mb": 1127.4,
+          "b1_meta_mb": 163.7,
+          "speedup_peak_vs_full": 0.28,
+          "speedup_b1_vs_full": 0.36
+        },
+        "step2_custom_cuda_eager": {
+          "b_max": 29,
+          "best_b": 29,
+          "peak_tok_s": 560.22,
+          "peak_tpot_ms": 51.765,
+          "b1_tpot_ms": 33.012,
+          "b1_tok_s": 30.29,
+          "b1_kv_mb": 1127.4,
+          "b1_meta_mb": 164.4,
+          "speedup_peak_vs_full": 3.87,
+          "speedup_b1_vs_full": 0.49
+        },
+        "step3_custom_cuda_graph": {
+          "b_max": 28,
+          "best_b": 28,
+          "peak_tok_s": 575.91,
+          "peak_tpot_ms": 48.618,
+          "b1_tpot_ms": 13.832,
+          "b1_tok_s": 72.3,
+          "b1_kv_mb": 1127.4,
+          "b1_meta_mb": 164.4,
+          "speedup_peak_vs_full": 3.97,
+          "speedup_b1_vs_full": 1.17
+        }
+      }
+    },
+    "16384": {
+      "step0_full_kv": {
+        "b_max": 2,
+        "best_b": 2,
+        "peak_tok_s": 66.97,
+        "peak_tpot_ms": 29.862,
+        "b1_tpot_ms": 20.883,
+        "b1_tok_s": 47.89,
+        "b1_kv_mb": 12925.8
+      },
+      "br_0.25": {
+        "step1_decoupled_pytorch_gather": {
+          "b_max": 10,
+          "best_b": 10,
+          "peak_tok_s": 18.95,
+          "peak_tpot_ms": 527.749,
+          "b1_tpot_ms": 67.657,
+          "b1_tok_s": 14.78,
+          "b1_kv_mb": 3221.2,
+          "b1_meta_mb": 327.3,
+          "speedup_peak_vs_full": 0.28,
+          "speedup_b1_vs_full": 0.31
+        },
+        "step2_custom_cuda_eager": {
+          "b_max": 10,
+          "best_b": 10,
+          "peak_tok_s": 227.24,
+          "peak_tpot_ms": 44.007,
+          "b1_tpot_ms": 33.426,
+          "b1_tok_s": 29.92,
+          "b1_kv_mb": 3221.2,
+          "b1_meta_mb": 328.0,
+          "speedup_peak_vs_full": 3.39,
+          "speedup_b1_vs_full": 0.62
+        },
+        "step3_custom_cuda_graph": {
+          "b_max": 10,
+          "best_b": 10,
+          "peak_tok_s": 237.5,
+          "peak_tpot_ms": 42.105,
+          "b1_tpot_ms": 15.246,
+          "b1_tok_s": 65.59,
+          "b1_kv_mb": 3221.2,
+          "b1_meta_mb": 328.0,
+          "speedup_peak_vs_full": 3.55,
+          "speedup_b1_vs_full": 1.37
+        }
+      },
+      "br_0.175": {
+        "step1_decoupled_pytorch_gather": {
+          "b_max": 13,
+          "best_b": 13,
+          "peak_tok_s": 19.91,
+          "peak_tpot_ms": 652.831,
+          "b1_tpot_ms": 66.815,
+          "b1_tok_s": 14.97,
+          "b1_kv_mb": 2254.9,
+          "b1_meta_mb": 327.3,
+          "speedup_peak_vs_full": 0.3,
+          "speedup_b1_vs_full": 0.31
+        },
+        "step2_custom_cuda_eager": {
+          "b_max": 14,
+          "best_b": 14,
+          "peak_tok_s": 299.39,
+          "peak_tpot_ms": 46.762,
+          "b1_tpot_ms": 33.918,
+          "b1_tok_s": 29.48,
+          "b1_kv_mb": 2254.9,
+          "b1_meta_mb": 328.0,
+          "speedup_peak_vs_full": 4.47,
+          "speedup_b1_vs_full": 0.62
+        },
+        "step3_custom_cuda_graph": {
+          "b_max": 14,
+          "best_b": 14,
+          "peak_tok_s": 311.84,
+          "peak_tpot_ms": 44.894,
+          "b1_tpot_ms": 14.667,
+          "b1_tok_s": 68.18,
+          "b1_kv_mb": 2254.9,
+          "b1_meta_mb": 328.0,
+          "speedup_peak_vs_full": 4.66,
+          "speedup_b1_vs_full": 1.42
+        }
+      }
+    },
+    "32768": {
+      "step0_full_kv": {
+        "b_max": 1,
+        "best_b": 1,
+        "peak_tok_s": 34.18,
+        "peak_tpot_ms": 29.256,
+        "b1_tpot_ms": 29.256,
+        "b1_tok_s": 34.18,
+        "b1_kv_mb": 25203.6
+      },
+      "br_0.25": {
+        "step1_decoupled_pytorch_gather": {
+          "b_max": 5,
+          "best_b": 5,
+          "peak_tok_s": 9.99,
+          "peak_tpot_ms": 500.318,
+          "b1_tpot_ms": 113.971,
+          "b1_tok_s": 8.77,
+          "b1_kv_mb": 6290.7,
+          "b1_meta_mb": 634.3,
+          "speedup_peak_vs_full": 0.29,
+          "speedup_b1_vs_full": 0.26
+        },
+        "step2_custom_cuda_eager": {
+          "b_max": 5,
+          "best_b": 5,
+          "peak_tok_s": 123.41,
+          "peak_tpot_ms": 40.514,
+          "b1_tpot_ms": 33.706,
+          "b1_tok_s": 29.67,
+          "b1_kv_mb": 6290.7,
+          "b1_meta_mb": 635.0,
+          "speedup_peak_vs_full": 3.61,
+          "speedup_b1_vs_full": 0.87
+        },
+        "step3_custom_cuda_graph": {
+          "b_max": 5,
+          "best_b": 5,
+          "peak_tok_s": 129.24,
+          "peak_tpot_ms": 38.687,
+          "b1_tpot_ms": 17.876,
+          "b1_tok_s": 55.94,
+          "b1_kv_mb": 6290.7,
+          "b1_meta_mb": 635.0,
+          "speedup_peak_vs_full": 3.78,
+          "speedup_b1_vs_full": 1.64
+        }
+      },
+      "br_0.175": {
+        "step1_decoupled_pytorch_gather": {
+          "b_max": 7,
+          "best_b": 5,
+          "peak_tok_s": 10.68,
+          "peak_tpot_ms": 468.061,
+          "b1_tpot_ms": 107.864,
+          "b1_tok_s": 9.27,
+          "b1_kv_mb": 4403.5,
+          "b1_meta_mb": 602.2,
+          "speedup_peak_vs_full": 0.31,
+          "speedup_b1_vs_full": 0.27
+        },
+        "step2_custom_cuda_eager": {
+          "b_max": 7,
+          "best_b": 7,
+          "peak_tok_s": 164.84,
+          "peak_tpot_ms": 42.466,
+          "b1_tpot_ms": 33.957,
+          "b1_tok_s": 29.45,
+          "b1_kv_mb": 4403.5,
+          "b1_meta_mb": 602.9,
+          "speedup_peak_vs_full": 4.82,
+          "speedup_b1_vs_full": 0.86
+        },
+        "step3_custom_cuda_graph": {
+          "b_max": 7,
+          "best_b": 7,
+          "peak_tok_s": 172.21,
+          "peak_tpot_ms": 40.648,
+          "b1_tpot_ms": 16.599,
+          "b1_tok_s": 60.25,
+          "b1_kv_mb": 4403.5,
+          "b1_meta_mb": 602.9,
+          "speedup_peak_vs_full": 5.04,
+          "speedup_b1_vs_full": 1.76
+        }
+      }
+    }
+  },
+  "B2_overhead_breakdown": {
+    "4096": {
+      "N": 4096,
+      "full_prefill_ms": 301.45,
+      "full_kv_mb": 3221.23,
+      "tiers": {
+        "br_0.25": {
+          "budget_ratio": 0.25,
+          "live_pct": 38.26,
+          "full_prefill_ms": 301.45,
+          "gpu_total_ttft_ms": 329.29,
+          "post_prefill_compress_ms": 8.07,
+          "post_prefill_compress_pct_of_prefill": 2.68,
+          "total_ttft_overhead_pct": 9.24,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 321.23,
+            "d6_ms": 2.7,
+            "weights_anc_ms": 1.52,
+            "solve_ms": 1.33,
+            "scan_ms": 0.17,
+            "materialize_ms": 2.29,
+            "total_compress_post_prefill_ms": 8.07,
+            "total_ttft_ms": 329.29,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 19.26,
+          "route_compact_pct_of_full_kv": 0.598,
+          "route_padded_mb": 50.33,
+          "route_padded_pct_of_full_kv": 1.562,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 0.919,
+              "amortized_ms_per_tok": 0.0574
+            },
+            "32": {
+              "one_recomp_ms": 0.924,
+              "amortized_ms_per_tok": 0.0289
+            },
+            "64": {
+              "one_recomp_ms": 0.934,
+              "amortized_ms_per_tok": 0.0146
+            },
+            "128": {
+              "one_recomp_ms": 1.005,
+              "amortized_ms_per_tok": 0.0078
+            }
+          }
+        },
+        "br_0.175": {
+          "budget_ratio": 0.175,
+          "live_pct": 31.48,
+          "full_prefill_ms": 301.45,
+          "gpu_total_ttft_ms": 329.91,
+          "post_prefill_compress_ms": 7.61,
+          "post_prefill_compress_pct_of_prefill": 2.52,
+          "total_ttft_overhead_pct": 9.44,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 322.15,
+            "d6_ms": 2.7,
+            "weights_anc_ms": 1.52,
+            "solve_ms": 1.33,
+            "scan_ms": 0.15,
+            "materialize_ms": 1.9,
+            "total_compress_post_prefill_ms": 7.61,
+            "total_ttft_ms": 329.91,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 15.84,
+          "route_compact_pct_of_full_kv": 0.492,
+          "route_padded_mb": 50.28,
+          "route_padded_pct_of_full_kv": 1.561,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 0.836,
+              "amortized_ms_per_tok": 0.0523
+            },
+            "32": {
+              "one_recomp_ms": 0.821,
+              "amortized_ms_per_tok": 0.0256
+            },
+            "64": {
+              "one_recomp_ms": 0.88,
+              "amortized_ms_per_tok": 0.0137
+            },
+            "128": {
+              "one_recomp_ms": 0.892,
+              "amortized_ms_per_tok": 0.007
+            }
+          }
+        },
+        "br_0.125": {
+          "budget_ratio": 0.125,
+          "live_pct": 25.85,
+          "full_prefill_ms": 301.45,
+          "gpu_total_ttft_ms": 329.58,
+          "post_prefill_compress_ms": 7.27,
+          "post_prefill_compress_pct_of_prefill": 2.41,
+          "total_ttft_overhead_pct": 9.33,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 322.31,
+            "d6_ms": 2.71,
+            "weights_anc_ms": 1.52,
+            "solve_ms": 1.28,
+            "scan_ms": 0.15,
+            "materialize_ms": 1.61,
+            "total_compress_post_prefill_ms": 7.27,
+            "total_ttft_ms": 329.58,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 13.01,
+          "route_compact_pct_of_full_kv": 0.404,
+          "route_padded_mb": 49.29,
+          "route_padded_pct_of_full_kv": 1.53,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 0.734,
+              "amortized_ms_per_tok": 0.0459
+            },
+            "32": {
+              "one_recomp_ms": 0.752,
+              "amortized_ms_per_tok": 0.0235
+            },
+            "64": {
+              "one_recomp_ms": 0.753,
+              "amortized_ms_per_tok": 0.0118
+            },
+            "128": {
+              "one_recomp_ms": 0.815,
+              "amortized_ms_per_tok": 0.0064
+            }
+          }
+        }
+      }
+    },
+    "8192": {
+      "N": 8192,
+      "full_prefill_ms": 644.97,
+      "full_kv_mb": 6442.45,
+      "tiers": {
+        "br_0.25": {
+          "budget_ratio": 0.25,
+          "live_pct": 32.8,
+          "full_prefill_ms": 644.97,
+          "gpu_total_ttft_ms": 686.7,
+          "post_prefill_compress_ms": 14.99,
+          "post_prefill_compress_pct_of_prefill": 2.32,
+          "total_ttft_overhead_pct": 6.47,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 671.78,
+            "d6_ms": 5.03,
+            "weights_anc_ms": 2.9,
+            "solve_ms": 2.62,
+            "scan_ms": 0.26,
+            "materialize_ms": 4.12,
+            "total_compress_post_prefill_ms": 14.99,
+            "total_ttft_ms": 686.7,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 33.02,
+          "route_compact_pct_of_full_kv": 0.513,
+          "route_padded_mb": 100.66,
+          "route_padded_pct_of_full_kv": 1.562,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 1.391,
+              "amortized_ms_per_tok": 0.0869
+            },
+            "32": {
+              "one_recomp_ms": 1.41,
+              "amortized_ms_per_tok": 0.0441
+            },
+            "64": {
+              "one_recomp_ms": 1.425,
+              "amortized_ms_per_tok": 0.0223
+            },
+            "128": {
+              "one_recomp_ms": 1.493,
+              "amortized_ms_per_tok": 0.0117
+            }
+          }
+        },
+        "br_0.175": {
+          "budget_ratio": 0.175,
+          "live_pct": 25.83,
+          "full_prefill_ms": 644.97,
+          "gpu_total_ttft_ms": 688.11,
+          "post_prefill_compress_ms": 14.07,
+          "post_prefill_compress_pct_of_prefill": 2.18,
+          "total_ttft_overhead_pct": 6.69,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 674.04,
+            "d6_ms": 5.04,
+            "weights_anc_ms": 2.89,
+            "solve_ms": 2.62,
+            "scan_ms": 0.25,
+            "materialize_ms": 3.26,
+            "total_compress_post_prefill_ms": 14.07,
+            "total_ttft_ms": 688.11,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 26.0,
+          "route_compact_pct_of_full_kv": 0.404,
+          "route_padded_mb": 100.52,
+          "route_padded_pct_of_full_kv": 1.56,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 1.123,
+              "amortized_ms_per_tok": 0.0702
+            },
+            "32": {
+              "one_recomp_ms": 1.137,
+              "amortized_ms_per_tok": 0.0355
+            },
+            "64": {
+              "one_recomp_ms": 1.159,
+              "amortized_ms_per_tok": 0.0181
+            },
+            "128": {
+              "one_recomp_ms": 1.197,
+              "amortized_ms_per_tok": 0.0093
+            }
+          }
+        },
+        "br_0.125": {
+          "budget_ratio": 0.125,
+          "live_pct": 20.25,
+          "full_prefill_ms": 644.97,
+          "gpu_total_ttft_ms": 687.69,
+          "post_prefill_compress_ms": 13.58,
+          "post_prefill_compress_pct_of_prefill": 2.11,
+          "total_ttft_overhead_pct": 6.62,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 674.11,
+            "d6_ms": 5.04,
+            "weights_anc_ms": 2.91,
+            "solve_ms": 2.58,
+            "scan_ms": 0.25,
+            "materialize_ms": 2.79,
+            "total_compress_post_prefill_ms": 13.58,
+            "total_ttft_ms": 687.69,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 20.38,
+          "route_compact_pct_of_full_kv": 0.316,
+          "route_padded_mb": 98.14,
+          "route_padded_pct_of_full_kv": 1.523,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 0.974,
+              "amortized_ms_per_tok": 0.0609
+            },
+            "32": {
+              "one_recomp_ms": 0.963,
+              "amortized_ms_per_tok": 0.0301
+            },
+            "64": {
+              "one_recomp_ms": 0.977,
+              "amortized_ms_per_tok": 0.0153
+            },
+            "128": {
+              "one_recomp_ms": 1.031,
+              "amortized_ms_per_tok": 0.0081
+            }
+          }
+        }
+      }
+    },
+    "16384": {
+      "N": 16384,
+      "full_prefill_ms": 1534.9,
+      "full_kv_mb": 12884.9,
+      "tiers": {
+        "br_0.25": {
+          "budget_ratio": 0.25,
+          "live_pct": 29.74,
+          "full_prefill_ms": 1534.9,
+          "gpu_total_ttft_ms": 1634.34,
+          "post_prefill_compress_ms": 28.23,
+          "post_prefill_compress_pct_of_prefill": 1.84,
+          "total_ttft_overhead_pct": 6.48,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 1606.04,
+            "d6_ms": 9.67,
+            "weights_anc_ms": 5.89,
+            "solve_ms": 4.98,
+            "scan_ms": 0.47,
+            "materialize_ms": 7.2,
+            "total_compress_post_prefill_ms": 28.23,
+            "total_ttft_ms": 1634.34,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 59.87,
+          "route_compact_pct_of_full_kv": 0.465,
+          "route_padded_mb": 201.19,
+          "route_padded_pct_of_full_kv": 1.561,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 2.226,
+              "amortized_ms_per_tok": 0.1391
+            },
+            "32": {
+              "one_recomp_ms": 2.202,
+              "amortized_ms_per_tok": 0.0688
+            },
+            "64": {
+              "one_recomp_ms": 2.226,
+              "amortized_ms_per_tok": 0.0348
+            },
+            "128": {
+              "one_recomp_ms": 2.278,
+              "amortized_ms_per_tok": 0.0178
+            }
+          }
+        },
+        "br_0.175": {
+          "budget_ratio": 0.175,
+          "live_pct": 23.27,
+          "full_prefill_ms": 1534.9,
+          "gpu_total_ttft_ms": 1635.4,
+          "post_prefill_compress_ms": 26.82,
+          "post_prefill_compress_pct_of_prefill": 1.75,
+          "total_ttft_overhead_pct": 6.55,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 1608.59,
+            "d6_ms": 9.68,
+            "weights_anc_ms": 5.91,
+            "solve_ms": 4.91,
+            "scan_ms": 0.46,
+            "materialize_ms": 5.86,
+            "total_compress_post_prefill_ms": 26.82,
+            "total_ttft_ms": 1635.4,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 46.84,
+          "route_compact_pct_of_full_kv": 0.364,
+          "route_padded_mb": 201.19,
+          "route_padded_pct_of_full_kv": 1.561,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 1.792,
+              "amortized_ms_per_tok": 0.112
+            },
+            "32": {
+              "one_recomp_ms": 1.795,
+              "amortized_ms_per_tok": 0.0561
+            },
+            "64": {
+              "one_recomp_ms": 1.798,
+              "amortized_ms_per_tok": 0.0281
+            },
+            "128": {
+              "one_recomp_ms": 1.863,
+              "amortized_ms_per_tok": 0.0146
+            }
+          }
+        },
+        "br_0.125": {
+          "budget_ratio": 0.125,
+          "live_pct": 18.38,
+          "full_prefill_ms": 1534.9,
+          "gpu_total_ttft_ms": 1634.4,
+          "post_prefill_compress_ms": 25.92,
+          "post_prefill_compress_pct_of_prefill": 1.69,
+          "total_ttft_overhead_pct": 6.48,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 1607.89,
+            "d6_ms": 9.67,
+            "weights_anc_ms": 5.89,
+            "solve_ms": 4.88,
+            "scan_ms": 0.47,
+            "materialize_ms": 4.98,
+            "total_compress_post_prefill_ms": 25.92,
+            "total_ttft_ms": 1634.4,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 37.01,
+          "route_compact_pct_of_full_kv": 0.287,
+          "route_padded_mb": 201.14,
+          "route_padded_pct_of_full_kv": 1.561,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 1.522,
+              "amortized_ms_per_tok": 0.0951
+            },
+            "32": {
+              "one_recomp_ms": 1.502,
+              "amortized_ms_per_tok": 0.0469
+            },
+            "64": {
+              "one_recomp_ms": 1.518,
+              "amortized_ms_per_tok": 0.0237
+            },
+            "128": {
+              "one_recomp_ms": 1.541,
+              "amortized_ms_per_tok": 0.012
+            }
+          }
+        }
+      }
+    },
+    "32768": {
+      "N": 31996,
+      "full_prefill_ms": 3966.81,
+      "full_kv_mb": 25162.68,
+      "tiers": {
+        "br_0.25": {
+          "budget_ratio": 0.25,
+          "live_pct": 27.41,
+          "full_prefill_ms": 3966.81,
+          "gpu_total_ttft_ms": 4235.24,
+          "post_prefill_compress_ms": 52.98,
+          "post_prefill_compress_pct_of_prefill": 1.34,
+          "total_ttft_overhead_pct": 6.77,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 4182.17,
+            "d6_ms": 18.76,
+            "weights_anc_ms": 11.01,
+            "solve_ms": 8.95,
+            "scan_ms": 0.99,
+            "materialize_ms": 13.31,
+            "total_compress_post_prefill_ms": 52.98,
+            "total_ttft_ms": 4235.24,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 107.78,
+          "route_compact_pct_of_full_kv": 0.428,
+          "route_padded_mb": 390.13,
+          "route_padded_pct_of_full_kv": 1.55,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 3.61,
+              "amortized_ms_per_tok": 0.2256
+            },
+            "32": {
+              "one_recomp_ms": 3.607,
+              "amortized_ms_per_tok": 0.1127
+            },
+            "64": {
+              "one_recomp_ms": 3.624,
+              "amortized_ms_per_tok": 0.0566
+            },
+            "128": {
+              "one_recomp_ms": 3.686,
+              "amortized_ms_per_tok": 0.0288
+            }
+          }
+        },
+        "br_0.175": {
+          "budget_ratio": 0.175,
+          "live_pct": 20.91,
+          "full_prefill_ms": 3966.81,
+          "gpu_total_ttft_ms": 4232.8,
+          "post_prefill_compress_ms": 50.19,
+          "post_prefill_compress_pct_of_prefill": 1.27,
+          "total_ttft_overhead_pct": 6.71,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 4182.61,
+            "d6_ms": 18.73,
+            "weights_anc_ms": 10.99,
+            "solve_ms": 8.8,
+            "scan_ms": 0.87,
+            "materialize_ms": 10.83,
+            "total_compress_post_prefill_ms": 50.19,
+            "total_ttft_ms": 4232.8,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 82.23,
+          "route_compact_pct_of_full_kv": 0.327,
+          "route_padded_mb": 370.4,
+          "route_padded_pct_of_full_kv": 1.472,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 2.858,
+              "amortized_ms_per_tok": 0.1786
+            },
+            "32": {
+              "one_recomp_ms": 2.851,
+              "amortized_ms_per_tok": 0.0891
+            },
+            "64": {
+              "one_recomp_ms": 2.858,
+              "amortized_ms_per_tok": 0.0447
+            },
+            "128": {
+              "one_recomp_ms": 2.944,
+              "amortized_ms_per_tok": 0.023
+            }
+          }
+        },
+        "br_0.125": {
+          "budget_ratio": 0.125,
+          "live_pct": 16.45,
+          "full_prefill_ms": 3966.81,
+          "gpu_total_ttft_ms": 4238.91,
+          "post_prefill_compress_ms": 48.71,
+          "post_prefill_compress_pct_of_prefill": 1.23,
+          "total_ttft_overhead_pct": 6.86,
+          "gpu_timings": {
+            "prefill_with_obs_ms": 4190.18,
+            "d6_ms": 18.74,
+            "weights_anc_ms": 11.0,
+            "solve_ms": 8.75,
+            "scan_ms": 0.94,
+            "materialize_ms": 9.25,
+            "total_compress_post_prefill_ms": 48.71,
+            "total_ttft_ms": 4238.91,
+            "used_pinned": 0.0
+          },
+          "route_compact_mb": 64.68,
+          "route_compact_pct_of_full_kv": 0.257,
+          "route_padded_mb": 328.1,
+          "route_padded_pct_of_full_kv": 1.304,
+          "decode_recomp_by_delta": {
+            "16": {
+              "one_recomp_ms": 2.296,
+              "amortized_ms_per_tok": 0.1435
+            },
+            "32": {
+              "one_recomp_ms": 2.306,
+              "amortized_ms_per_tok": 0.0721
+            },
+            "64": {
+              "one_recomp_ms": 2.365,
+              "amortized_ms_per_tok": 0.037
+            },
+            "128": {
+              "one_recomp_ms": 2.43,
+              "amortized_ms_per_tok": 0.019
+            }
+          }
+        }
+      }
+    }
+  }
+}
