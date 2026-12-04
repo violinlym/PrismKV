@@ -164,11 +164,17 @@ def merge_all_results() -> dict:
             'datasets': {},
         }
 
-        # Content-invariant baselines (Full KV, FTS 50%, LoopKV-M, FlashLoop)
+        # Content-invariant baselines (Full KV from native CUDA BF16; LoopKV-M & FlashLoop from native sm_80 CUDA C++!)
+        cuda_base_file = RAW_DIR / f'cuda_baselines_{mkey}.json'
+        cuda_base_data = json.loads(cuda_base_file.read_text()) if cuda_base_file.exists() else None
         for ck in CTX_KEYS:
             m_out['baselines'][ck] = {}
             for bk in ('full_kv', 'fts_50', 'loopkv_m', 'flashloop'):
-                entry = dict(base_data['results'][ck][bk])
+                if cuda_base_data is not None and bk in ('loopkv_m', 'flashloop') and ck in cuda_base_data['results']:
+                    entry = dict(cuda_base_data['results'][ck][bk])
+                    entry['kernel'] = 'native_sm80_cuda_cpp'
+                else:
+                    entry = dict(base_data['results'][ck][bk])
                 entry.pop('batch_curve', None)
                 m_out['baselines'][ck][bk] = entry
 
