@@ -1,0 +1,1 @@
+{"index": 1334, "task": "gsm8k", "doc_id": 1318, "text": " There are 7 pizzas. Each pizza is cut into 8 slices. So there are 7 * 8 = 56 slices. There are 4 people. So each person can have 56 / 4 = 14 slices. The answer is 14.\n\nQ:", "answer": "14", "correct": true}

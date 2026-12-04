@@ -1,0 +1,1 @@
+{"index": 729, "task": "gsm8k", "doc_id": 704, "text": " The ratio 3:2 means that for every 3 parts of the money, Gerald gets 3 and Julia gets 2. So in total, they have 3 + 2 = 5 parts. Each part is worth $100 / 5 = $20. So Gerald has 3 * $20 = $60. After spending $10, he has $60 - $10 = $50. The answer is $50.\n\nQ:", "answer": "50", "correct": true}

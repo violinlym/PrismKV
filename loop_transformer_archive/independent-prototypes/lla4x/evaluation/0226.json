@@ -1,0 +1,1 @@
+{"index": 226, "task": "gsm8k", "doc_id": 196, "text": " 200 pounds of carrots are to be distributed to 40 restaurants. Each restaurant is to receive 2 pounds of carrots. So 40 * 2 = 80. 200 - 80 = 120. The answer is 120.\n\nQ:", "answer": "120", "correct": true}

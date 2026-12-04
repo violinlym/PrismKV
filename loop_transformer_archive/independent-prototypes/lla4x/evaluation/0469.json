@@ -1,0 +1,1 @@
+{"index": 469, "task": "gsm8k", "doc_id": 440, "text": " The area of the room is 360 square feet. The length of the room is 3 yards. 3 yards = 9 feet. So the width of the room is 360 / 9 = 40 feet. The perimeter of the room is 2 * (9 + 40) = 2 * 49 = 98 feet. The answer is 98.\n\nQ:", "answer": "98", "correct": true}

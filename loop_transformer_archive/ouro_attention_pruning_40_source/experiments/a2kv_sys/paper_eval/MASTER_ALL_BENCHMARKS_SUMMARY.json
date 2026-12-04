@@ -1,0 +1,313 @@
+{
+  "gsm8k": {
+    "total": 1319,
+    "arms": {
+      "head_a2kv_v3_50": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 78.54,
+        "avg_pre_pld": 0.5,
+        "avg_end_pld": 0.5182
+      },
+      "first_loop": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 19.41,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "last_loop": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 0.0,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "averaged": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 11.98,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "head_a2kv_v3hc_75": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 78.09,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.2765
+      },
+      "fl_v3_champ": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 79.08,
+        "avg_pre_pld": 0.4109,
+        "avg_end_pld": 0.3698
+      },
+      "loopkv_m": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 80.21,
+        "avg_pre_pld": 0.9527,
+        "avg_end_pld": 0.7723
+      },
+      "loopkv_v3_champ": {
+        "done": 1319,
+        "total": 1319,
+        "complete": true,
+        "score": 79.61,
+        "avg_pre_pld": 0.9527,
+        "avg_end_pld": 0.7806
+      }
+    }
+  },
+  "math500": {
+    "total": 500,
+    "arms": {
+      "head_a2kv_v3_50": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 71.6,
+        "avg_pre_pld": 0.5,
+        "avg_end_pld": 0.5122
+      },
+      "first_loop": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 6.0,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "last_loop": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 0.2,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "averaged": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 4.6,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "h2o_75": {
+        "done": 16,
+        "total": 500,
+        "complete": false,
+        "score": 0.0,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "snapkv_d_75": {
+        "done": 16,
+        "total": 500,
+        "complete": false,
+        "score": 0.0,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "rkv_75": {
+        "done": 16,
+        "total": 500,
+        "complete": false,
+        "score": 6.25,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "triattention_75": {
+        "done": 16,
+        "total": 500,
+        "complete": false,
+        "score": 12.5,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "head_a2kv_v3hc_75": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 69.0,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.2681
+      },
+      "fl_v3_champ": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 73.0,
+        "avg_pre_pld": 0.4927,
+        "avg_end_pld": 0.3639
+      },
+      "loopkv_m": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 72.4,
+        "avg_pre_pld": 0.9933,
+        "avg_end_pld": 0.5919
+      },
+      "loopkv_v3_champ": {
+        "done": 500,
+        "total": 500,
+        "complete": true,
+        "score": 74.8,
+        "avg_pre_pld": 0.9933,
+        "avg_end_pld": 0.5996
+      }
+    }
+  },
+  "mbpp_plus": {
+    "total": 378,
+    "arms": {
+      "h2o": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 15.34,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "snapkv_d": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 8.99,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "rkv": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 29.63,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "triattention": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 50.26,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "head_a2kv_v3_50": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 58.99,
+        "avg_pre_pld": 0.5,
+        "avg_end_pld": 0.5382
+      },
+      "first_loop": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 0.0,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "last_loop": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 0.0,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "averaged": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 3.17,
+        "avg_pre_pld": null,
+        "avg_end_pld": null
+      },
+      "h2o_75": {
+        "done": 124,
+        "total": 378,
+        "complete": false,
+        "score": null,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "snapkv_d_75": {
+        "done": 124,
+        "total": 378,
+        "complete": false,
+        "score": null,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "rkv_75": {
+        "done": 124,
+        "total": 378,
+        "complete": false,
+        "score": null,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "triattention_75": {
+        "done": 124,
+        "total": 378,
+        "complete": false,
+        "score": null,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.25
+      },
+      "head_a2kv_v3hc_75": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 53.7,
+        "avg_pre_pld": 0.25,
+        "avg_end_pld": 0.3017
+      },
+      "flashloop": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 55.29,
+        "avg_pre_pld": 0.9911,
+        "avg_end_pld": 0.5345
+      },
+      "fl_v3_champ": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 56.88,
+        "avg_pre_pld": 0.5,
+        "avg_end_pld": 0.4673
+      },
+      "loopkv_m": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 54.76,
+        "avg_pre_pld": 1.0,
+        "avg_end_pld": 0.8251
+      },
+      "loopkv_v3_champ": {
+        "done": 378,
+        "total": 378,
+        "complete": true,
+        "score": 54.62,
+        "avg_pre_pld": 1.0,
+        "avg_end_pld": 0.8319
+      }
+    }
+  }
+}

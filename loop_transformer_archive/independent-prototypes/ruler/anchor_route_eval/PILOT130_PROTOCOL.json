@@ -1,0 +1,27 @@
+{
+  "model": "Ouro-1.4B, fixed 4 loops, BF16 greedy eager",
+  "benchmark": "official RULER synthetic 13 tasks x 10 items per length",
+  "lengths": [
+    16384,
+    32768
+  ],
+  "items_per_length": 130,
+  "selection_policy": "First 10 official generated items per each of the 13 tasks; fixed before scoring; same doc IDs at 16K and 32K",
+  "selection_manifest": "SELECTION_130.json",
+  "methods": [
+    "Full KV",
+    "FTS exact (50% compression)",
+    "Anchor Route 50%",
+    "Anchor Route 75%"
+  ],
+  "anchor_budget": "KV payload plus metadata charged; 50% and 25% of Full KV respectively",
+  "scoring": "official per-task RULER metric; equal-task macro over 13 tasks",
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "execution": "accuracy-only; identical chunked prefill; compiled exact route-gain allocator for Anchor",
+  "reuse": "Completed records with matching full manifest indices; old 1300-item jobs stopped"
+}

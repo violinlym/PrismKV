@@ -1,0 +1,1 @@
+{"index": 1158, "task": "gsm8k", "doc_id": 1139, "text": " Each pack of bagels costs $10.00. 4 packs cost 4 * $10.00 = $40.00. 10% of $40.00 is $4.00. So the total cost after the discount is $40.00 - $4.00 = $36.00. 4 packs have 4 * 9 = 36 bagels. So each single bagel costs $36.00 / 36 = $1.00. The answer is $1.00.\n\nQ:", "answer": "1.00", "correct": true}

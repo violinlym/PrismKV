@@ -1,0 +1,1 @@
+{"index": 293, "task": "gsm8k", "doc_id": 263, "text": " There are 6 trees in Chris's yard. Ferdinand has half the number of trees that Chris has. So Ferdinand has 6 / 2 = 3. Harry has 5 more than twice the number of trees that Ferdinand has. So Harry has 2 * 3 + 5 = 11. Harry has 11 - 3 = 8 more trees than Ferdinand. The answer is 8.\n\nQ:", "answer": "8", "correct": true}

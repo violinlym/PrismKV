@@ -1,0 +1,16 @@
+{
+  "created": 1794638252.9178138,
+  "files": {
+    "manifest32.json": "2c3644e7a1a6e55d3c19fa9c165a41a4532ea46b3fbb6a27041b87db601df198",
+    "slot_cache.py": "9b91c9c570216dcca347aca65a77002a45fbe36261dffe92a456ed2cdaececd8",
+    "slot_cache_exact.py": "1563d98b7d10272577d62339b5b4a48fc12cd4ef50084129abab5577e646852a",
+    "slot_cache_fast.py": "b1b56b1b6b9fb97830dd436cd8d52b49ae32589fd0e9b667047f9c59932bcafe",
+    "run_slots.py": "189de71400c1c48df4afe81e985fe43a3e5586f12635e405725505cdb5c71310",
+    "run_slots_fast.py": "e9abde4ae7a04991796682dd1556584c13502a5955827f1b95fcd993a5b90f45",
+    "calibration/codec_trained.pt": "5a7fa3d30d287f7b3d572b02fe173cf03fe5d033e83299a8f7ebd7d33fddd439",
+    "calibration/axis_weights_exact.json": "eb7ca7904627a7b1e9c717f06f0eab2e579899c6a8e342770db164d5d816b7eb"
+  },
+  "samples_per_dataset": 32,
+  "cache_cap_with_directory": 0.25,
+  "control_source": "../kv_slot_v1"
+}

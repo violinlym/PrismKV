@@ -1,0 +1,1 @@
+{"index": 366, "task": "gsm8k", "doc_id": 337, "text": " Luke ate 2 hot dogs. Thomas ate 3 times more than Luke. So Thomas ate 2 * 3 = 6. John ate half the amount Thomas ate. So John ate 6 / 2 = 3. John ate 3 - 2 = 1 more hot dog than Luke. The answer is 1.\n\nQ:", "answer": "1", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 900, "task": "gsm8k", "doc_id": 876, "text": " Amy correctly answers 80% of the multiple-choice questions. 80% of 10 is 8. Amy correctly answers 90% of the true/false questions. 90% of 20 is 18. Amy correctly answers 60% of the long-answer questions. 60% of 5 is 3. Amy scores 8 + 18 + 3 = 29 points. The answer is 29.\n\nQ:", "answer": "29", "correct": false}

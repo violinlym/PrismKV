@@ -1,0 +1,1 @@
+{"index": 631, "task": "gsm8k", "doc_id": 606, "text": " Every 2 miles the tires rotate 725 times. So in 400 miles the tires rotate 725 * 200 = 145,000 times. Each tire can undergo 10,440,000 rotations. So the tires will last 10,440,000 / 145,000 = 72 months. 72 months is 6 years. The answer is 6.\n\nQ:", "answer": "6", "correct": true}

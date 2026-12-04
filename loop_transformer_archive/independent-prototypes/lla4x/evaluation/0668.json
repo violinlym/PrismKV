@@ -1,0 +1,1 @@
+{"index": 668, "task": "gsm8k", "doc_id": 643, "text": " The first website publishes 20 articles every day. So in 28 days, it publishes 20 * 28 = 560. The second website publishes 10 articles every day. So in 28 days, it publishes 10 * 28 = 280. Together, they publish 560 + 280 = 840. The answer is 840.\n\nQ:", "answer": "840", "correct": true}

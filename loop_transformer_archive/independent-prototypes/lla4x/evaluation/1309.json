@@ -1,0 +1,1 @@
+{"index": 1309, "task": "gsm8k", "doc_id": 1292, "text": " Albert is 36\" tall. Anne is twice the size of Albert, so Anne is 2 * 36 = 72\". Jackie is 2\" shorter than Anne, so Jackie is 72 - 2 = 70\". Since Jackie grew 3\" over the summer, she was 70 - 3 = 67\" tall before summer. The answer is 67.\n\nQ:", "answer": "67", "correct": true}

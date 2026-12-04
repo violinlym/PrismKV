@@ -1,0 +1,13 @@
+{
+  "repo": "https://github.com/violinlym/When-to-Share-When-to-Prune",
+  "commit": "1fd70bc3f381e47f5e8a8acdbce72e5c79ed731a",
+  "source_path": "experiments/ouro_attention_pruning_40",
+  "file_sha256": {
+    "h2o_reference.py": "2d26b79ebbe101b13d99063571540757bedb1c8bf895c425e1e85aa6f0d8a0e2",
+    "run_ouro.py": "24635535ee7875b6a00b1a572bd06d179f585018eff2afc4f5162250bd842d19",
+    "cache.py": "a25cddff749516b61f9af6dc47632ee975bf9490b375a6115e9efa24b073a61a",
+    "engine.py": "f3c66a15adb6091d69bd2203d8d55400460f83bbe0478b261c68b832dfb5d5d5",
+    "calibrate_ouro.py": "73ec5557af1bd4517331eae3390b573282ef5cb059daf39e6e542f1eb87ac358",
+    "policies.py": "da1877e68ba1edc7ec7ce8bdcbef84faae3c931b936a111b89ab208ceb3033c8"
+  }
+}

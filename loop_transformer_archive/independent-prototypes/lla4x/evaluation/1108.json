@@ -1,0 +1,1 @@
+{"index": 1108, "task": "gsm8k", "doc_id": 1089, "text": " The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes to 72 * 2/3 = 48 feet. On the second bounce, it goes to 48 * 2/3 = 32 feet. The answer is 32 feet.\n\nQ:", "answer": "32", "correct": true}

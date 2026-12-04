@@ -1,0 +1,1 @@
+{"index": 309, "task": "gsm8k", "doc_id": 279, "text": " Let's denote Sam's age as x. Ruby's age is 6x. In 9 years, Ruby's age will be 6x + 9, and Sam's age will be x + 9. According to the problem, 6x + 9 = 3(x + 9). Solving for x, we get 6x + 9 = 3x + 27, 3x = 18, x = 6. The answer is 6.\n\nQ:", "answer": "6", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 318, "task": "gsm8k", "doc_id": 288, "text": " Each flagstone weighs 75 pounds. 80 flagstones weigh 80 * 75 = 6000 pounds. The delivery trucks can carry 2000 pounds. 6000 / 2000 = 3. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

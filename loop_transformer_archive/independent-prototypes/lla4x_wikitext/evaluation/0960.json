@@ -1,0 +1,1 @@
+{"index": 960, "task": "gsm8k", "doc_id": 937, "text": " Each goat needs 5 pounds. There are 15 goats. So 15 * 5 = 75. Each sheep needs 3 pounds less than twice the amount each goat needs. So 2 * 5 = 10. 10 - 3 = 7. There are 12 sheep. So 12 * 7 = 84. 75 + 84 = 159. The answer is 159.\n\nQ:", "answer": "159", "correct": true}

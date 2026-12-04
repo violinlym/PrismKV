@@ -1,0 +1,1 @@
+{"index": 1022, "task": "gsm8k", "doc_id": 999, "text": " Let's assume the size of each kid's slice is x. Then each adult's slice is 2x. The total size of the watermelon is 2x + 2x + x + x + x + x = 6x. Each adult gets 2x, which is 2x / 6x = 1/3 of the watermelon. The answer is 1/3 or 33.33%.\n\nQ:", "answer": "1", "correct": false}

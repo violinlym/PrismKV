@@ -1,0 +1,19 @@
+{
+  "state": "complete",
+  "counts": {
+    "full": 2361,
+    "fts_exact": 2361,
+    "attention_kv_plain": 256,
+    "attention_kv_window20": 256
+  },
+  "expected": {
+    "full": 2361,
+    "fts_exact": 2361,
+    "attention_kv_plain": 256,
+    "attention_kv_window20": 256
+  },
+  "started": 1794658557.2112854,
+  "updated": 1794667979.9736145,
+  "errors": [],
+  "workers": []
+}

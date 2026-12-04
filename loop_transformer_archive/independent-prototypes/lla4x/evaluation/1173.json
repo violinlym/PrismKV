@@ -1,0 +1,1 @@
+{"index": 1173, "task": "gsm8k", "doc_id": 1154, "text": " There are 5 weekdays. He eats 4 carrots each on weekdays. So he eats 4 * 5 = 20 carrots on weekdays. He eats 5 carrots each on Saturday and Sunday. So he eats 5 * 2 = 10 carrots on Saturday and Sunday. In total, he eats 20 + 10 = 30 carrots a week. The answer is 30.\n\nQ:", "answer": "30", "correct": true}

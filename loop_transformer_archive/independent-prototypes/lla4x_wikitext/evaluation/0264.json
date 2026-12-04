@@ -1,0 +1,1 @@
+{"index": 264, "task": "gsm8k", "doc_id": 234, "text": " Steve eats 6 tomatoes per day. His girlfriend eats 6 / 2 = 3. So in total they eat 6 + 3 = 9 per day. In a week, they eat 9 * 7 = 63. Since a vine can produce 3 tomatoes per week, Steve needs 63 / 3 = 21 vines. The answer is 21.\n\nQ:", "answer": "21", "correct": true}

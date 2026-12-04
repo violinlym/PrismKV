@@ -1,0 +1,1 @@
+{"index": 870, "task": "gsm8k", "doc_id": 846, "text": " The show will be 2 hours. There will be 10 minutes of intermission. So the total time for the show is 2 * 60 - 10 = 110 minutes. Each group will have 2 + 6 + 2 = 10 minutes. So the number of groups that can perform is 110 / 10 = 11. The answer is 11.\n\nQ:", "answer": "11", "correct": true}

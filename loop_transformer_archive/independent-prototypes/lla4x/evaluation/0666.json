@@ -1,0 +1,1 @@
+{"index": 666, "task": "gsm8k", "doc_id": 641, "text": " Tim's salary is $20000. His raise is 5% of $20000, which is $1000. His bonus is half a month's salary, which is $1000. So his total salary is $20000 + $1000 + $1000 = $22000. In a year, he will make $22000 * 12 = $264000. The answer is $264000.\n\nQ:", "answer": "264000", "correct": false}

@@ -1,0 +1,1 @@
+{"index": 1027, "task": "gsm8k", "doc_id": 1004, "text": " Peter has 64 chocolate bars in 4 boxes. So each box has 64 / 4 = 16 chocolate bars. Martha has 56 chocolate bars in 7 boxes. So each box has 56 / 7 = 8 chocolate bars. Peter has 16 - 8 = 8 more chocolate bars in each box than Martha. The answer is 8.\n\nQ:", "answer": "8", "correct": true}

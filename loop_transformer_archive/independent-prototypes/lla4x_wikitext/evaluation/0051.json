@@ -1,0 +1,1 @@
+{"index": 51, "task": "gsm8k", "doc_id": 19, "text": " Marissa walked 4 miles in 1 hour. Then she walked 2 miles in 1 hour. So she has walked 4 + 2 = 6 miles in 2 hours. She has 12 - 6 = 6 miles left. She wants to average 4 miles per hour. So she needs to walk 6 miles in 2 hours. 6 / 2 = 3. The answer is 3.\n\nQ:", "answer": "3", "correct": false}

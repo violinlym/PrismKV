@@ -1,0 +1,69 @@
+{
+  "state": "running",
+  "started": 1794798618.9319263,
+  "gpu_limit": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "items_per_task": 10,
+  "tasks_per_band": 13,
+  "items_per_band": 130,
+  "bands": [
+    "16k",
+    "32k"
+  ],
+  "methods": [
+    "full",
+    "fts_exact",
+    "anchor50",
+    "anchor75"
+  ],
+  "selection_sha256": "aa8152bd0430fe583bf29f65533c172a4dbaa698f2cbde53d25f742fe6fdd7ee",
+  "jobs": [
+    {
+      "gpu": 0,
+      "method": "full",
+      "band": "both",
+      "pid": 854476,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/pilot130_gpu0_full_both.log"
+    },
+    {
+      "gpu": 1,
+      "method": "fts_exact",
+      "band": "both",
+      "pid": 854477,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/pilot130_gpu1_fts_exact_both.log"
+    },
+    {
+      "gpu": 2,
+      "method": "anchor50",
+      "band": "16k",
+      "pid": 854478,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/pilot130_gpu2_anchor50_16k.log"
+    },
+    {
+      "gpu": 2,
+      "method": "anchor50",
+      "band": "32k",
+      "pid": 854479,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/pilot130_gpu2_anchor50_32k.log"
+    },
+    {
+      "gpu": 3,
+      "method": "anchor75",
+      "band": "16k",
+      "pid": 854480,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/pilot130_gpu3_anchor75_16k.log"
+    },
+    {
+      "gpu": 3,
+      "method": "anchor75",
+      "band": "32k",
+      "pid": 854481,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/pilot130_gpu3_anchor75_32k.log"
+    }
+  ],
+  "reuse": "existing full-manifest result records at selected indices only"
+}

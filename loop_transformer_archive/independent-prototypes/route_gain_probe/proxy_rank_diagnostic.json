@@ -1,0 +1,33 @@
+{
+  "scope": "Isolated replacement local error only; not joint gain, generation quality or significance. Eight prompts, two per short benchmark.",
+  "summary": [
+    {
+      "kind": "K",
+      "mean_fraction_of_local_oracle_error_selected_at_25pct_candidates": 0.8788876029496284,
+      "per_prompt": [
+        0.9582104839471712,
+        0.9232625542821681,
+        0.6997339444985009,
+        0.6822775883895028,
+        0.9461871036983213,
+        0.9501242007181109,
+        0.9208002194422322,
+        0.9505047286210204
+      ]
+    },
+    {
+      "kind": "V",
+      "mean_fraction_of_local_oracle_error_selected_at_25pct_candidates": 0.5492483661779194,
+      "per_prompt": [
+        0.3793766547170407,
+        0.5237426653953995,
+        0.6441310901964542,
+        0.5773607168019831,
+        0.36184443615802053,
+        0.48787363003618633,
+        0.7244243177968959,
+        0.695233418321375
+      ]
+    }
+  ]
+}

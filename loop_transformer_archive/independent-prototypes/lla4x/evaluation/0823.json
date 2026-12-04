@@ -1,0 +1,1 @@
+{"index": 823, "task": "gsm8k", "doc_id": 799, "text": " A loaf of bread costs $2. 3 loaves cost 3 * $2 = $6. A bagel costs $1. 2 bagels cost 2 * $1 = $2. The difference is $6 - $2 = $4. The answer is $4.\n\nQ:", "answer": "4", "correct": true}

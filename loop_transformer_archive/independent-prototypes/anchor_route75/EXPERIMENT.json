@@ -1,0 +1,23 @@
+{
+  "state": "queued conditionally after unsuccessful mean-root pilot",
+  "purpose": "A2 route-aware allocation ablation against failed Max-root anchor75",
+  "changed": [
+    "Actual-route marginal relative-residual gain replaces independent root-residual score",
+    "Six directed pair costs per K/V group; compact offset+mask routing offsets their extra metadata cost. Total metadata remains66 bytes per layer/token."
+  ],
+  "unchanged": [
+    "peak root ranking",
+    "75% root retention",
+    "20% recent ROOT protection",
+    "native BF16 values",
+    "same 256-case cohort and scoring"
+  ],
+  "limitations": [
+    "Greedy one-slot gain can miss multi-slot synergy",
+    "Relative residual is not propagated generation error",
+    "CPU heap is accuracy reference, not performance implementation"
+  ],
+  "budget": "KV plus ALL persistent directory/statistics <=25% Full",
+  "directory_formula": "address(l,X,i,r)=base_offset(l,X,i)+popcount(mask(l,X,i) & ((1<<r)-1)); root bit absent -> masked tombstone",
+  "scheduling": "GPUs0,1,4,5, one worker each; skip if mean-root already promising"
+}

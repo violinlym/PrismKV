@@ -1,0 +1,1 @@
+{"index": 534, "task": "gsm8k", "doc_id": 505, "text": " Frederick has $24 to spend. A 2 x 4 costs $4. A 2 x 8 costs $6. He can buy 6 2 x 4s for $24. Each 2 x 4 gives 200 sticks. So he can get 6 * 200 = 1200 sticks. The answer is 1200.\n\nQ:", "answer": "1200", "correct": false}

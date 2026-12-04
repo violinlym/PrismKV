@@ -1,0 +1,1 @@
+{"index": 37, "task": "gsm8k", "doc_id": 5, "text": " The first glass costs $5. The second glass costs 60% of $5, which is $3. The third glass costs $5, the fourth glass costs $3, and so on. The total cost is $5 + $3 + $5 + $3 + $5 + $3 + $5 + $3 + $5 + $3 + $5 + $3 + $5 + $3 + $5 + $3 = $30 + $15 = $45. The answer is $45.\n\nQ:", "answer": "45", "correct": false}

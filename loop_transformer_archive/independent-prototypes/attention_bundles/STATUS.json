@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "counts": {
+    "attention_global64": 256,
+    "attention_local64": 256
+  },
+  "expected_per_method": 256,
+  "errors": [],
+  "updated": 1794651947.9654918,
+  "workers": []
+}

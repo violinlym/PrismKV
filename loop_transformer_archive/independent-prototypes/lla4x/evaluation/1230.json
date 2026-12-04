@@ -1,0 +1,1 @@
+{"index": 1230, "task": "gsm8k", "doc_id": 1212, "text": " Ali has 1 class with 120 students. John has 2 classes. Each class has 1/8 the capacity of Ali\u2019s class. So each class has 120 / 8 = 15 students. John has 2 classes, so he has 2 * 15 = 30 students. The combined capacity of both schools is 120 + 30 = 150. The answer is 150.\n\nQ:", "answer": "150", "correct": true}

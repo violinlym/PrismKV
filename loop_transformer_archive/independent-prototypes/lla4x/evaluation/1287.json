@@ -1,0 +1,1 @@
+{"index": 1287, "task": "gsm8k", "doc_id": 1269, "text": " Elvis drove 5 hours at 18mph. So he traveled 5 * 18 = 90 miles. Then he drove 8 hours at 18mph. So he traveled 8 * 18 = 144 miles. The total distance he traveled is 90 + 144 = 234 miles. Since he turned around, he is now 234 - 90 = 144 miles from his house. The answer is 144.\n\nQ:", "answer": "144", "correct": false}

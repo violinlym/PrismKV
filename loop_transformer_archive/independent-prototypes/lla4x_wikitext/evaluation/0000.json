@@ -1,0 +1,1 @@
+{"index": 0, "task": "gsm8k", "doc_id": 575, "text": " There are 3 boxes of 64 crayons. So there are 3 * 64 = 192 crayons. She melts 8 crayons together to make a crayon muffin. So she can make 192 / 8 = 24 crayon muffins. She sells them for $1.50 each. So she can make 24 * 1.50 = $36. The answer is $36.\n\nQ:", "answer": "36", "correct": true}

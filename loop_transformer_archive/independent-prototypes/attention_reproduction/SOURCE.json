@@ -1,0 +1,12 @@
+{
+  "cache.py": {
+    "upstream": "Project/Loop transformer/upstream/experiments/streaming_hierarchy_band_guard60_dev64/implementations/cache.py",
+    "sha256": "7a0f781c4225d21dd0e71cd0627d563ffe42175f195f2042ff3898b29a82feb5",
+    "copy_identical": true
+  },
+  "streaming_cache.py": {
+    "upstream": "Project/Loop transformer/upstream/experiments/streaming_hierarchy_band_guard60_dev64/implementations/streaming_cache.py",
+    "sha256": "42b9877288431b29e305dcb9486ccd5883857ff7f604045fafa35922323ececb",
+    "copy_identical": true
+  }
+}

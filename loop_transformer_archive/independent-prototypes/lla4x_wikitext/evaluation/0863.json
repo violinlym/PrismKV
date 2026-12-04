@@ -1,0 +1,1 @@
+{"index": 863, "task": "gsm8k", "doc_id": 839, "text": " The farmer has 3 cows. Each cow produces 5 liters of milk. So in total, he has 3 * 5 = 15 liters of milk. He needs 25 liters of milk. So he needs 25 - 15 = 10 more liters. Since each cow produces 5 liters, he needs 10 / 5 = 2 more cows. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

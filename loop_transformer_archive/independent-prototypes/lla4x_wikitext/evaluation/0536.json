@@ -1,0 +1,1 @@
+{"index": 536, "task": "gsm8k", "doc_id": 507, "text": " Janet takes 2 bus trips a day. So she takes 2 * 5 = 10 bus trips a week. Each bus trip costs $2.20. So she spends 10 * $2.20 = $22.00 a week. If she buys a weekly bus pass for $20, she saves $22.00 - $20 = $2.00. The answer is $2.00.\n\nQ:", "answer": "2.00", "correct": true}

@@ -1,0 +1,599 @@
+{
+  "16k": {
+    "full": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 49.51307692307693,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 2.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 6.67
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 95.0
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 10.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    },
+    "fts_exact": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 51.166923076923084,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 1.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 6.67
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 20.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 97.5
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 90.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 20.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    },
+    "anchor50": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 38.23076923076923,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 2.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 95.0
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 50.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 20.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    },
+    "anchor75": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 31.243846153846157,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 2.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 26.67
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 70.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 10.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 72.5
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 65.0
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 50.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 40.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 40.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    }
+  },
+  "32k": {
+    "full": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 48.61538461538461,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 2.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 70.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 87.5
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 92.5
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 80.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 80.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 10.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 10.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    },
+    "fts_exact": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 50.46153846153846,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 1.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 20.0
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 50.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 85.0
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 90.0
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 90.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 60.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    },
+    "anchor50": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 41.88461538461539,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 2.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 90.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 87.5
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 85.0
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 80.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 100.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 40.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 10.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 20.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    },
+    "anchor75": {
+      "done": 130,
+      "planned": 130,
+      "complete": true,
+      "macro_score": 30.846153846153847,
+      "tasks": {
+        "cwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 1.0
+        },
+        "fwe": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "niah_multikey_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 60.0
+        },
+        "niah_multikey_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 10.0
+        },
+        "niah_multikey_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "niah_multiquery": {
+          "done": 10,
+          "planned": 10,
+          "score": 57.5
+        },
+        "niah_multivalue": {
+          "done": 10,
+          "planned": 10,
+          "score": 52.5
+        },
+        "niah_single_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 80.0
+        },
+        "niah_single_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 40.0
+        },
+        "niah_single_3": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        },
+        "qa_1": {
+          "done": 10,
+          "planned": 10,
+          "score": 40.0
+        },
+        "qa_2": {
+          "done": 10,
+          "planned": 10,
+          "score": 30.0
+        },
+        "vt": {
+          "done": 10,
+          "planned": 10,
+          "score": 0.0
+        }
+      },
+      "errors": []
+    }
+  },
+  "metric": "official RULER task metric, equal task macro average on 13 x 10 items"
+}

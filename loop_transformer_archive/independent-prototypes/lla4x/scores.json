@@ -1,0 +1,10 @@
+{
+  "gsm8k": {
+    "correct": 1036,
+    "total": 1319
+  },
+  "math500": {
+    "correct": 360,
+    "total": 500
+  }
+}

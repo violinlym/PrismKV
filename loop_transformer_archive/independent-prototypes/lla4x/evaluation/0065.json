@@ -1,0 +1,1 @@
+{"index": 65, "task": "gsm8k", "doc_id": 33, "text": " Let's say there are x silver coins. Then there are x + 30 gold coins. So x + (x + 30) = 110. 2x + 30 = 110. 2x = 80. x = 40. So there are 40 silver coins and 40 + 30 = 70 gold coins. The answer is 70.\n\nQ:", "answer": "70", "correct": true}

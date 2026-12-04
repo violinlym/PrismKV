@@ -1,0 +1,1 @@
+{"index": 1135, "task": "gsm8k", "doc_id": 1116, "text": " There were 50 students enrolled last year. There was a 20% increase in enrollment. 20% of 50 is 50 * 0.2 = 10. So there were 50 + 10 = 60 students enrolled this year. The answer is 60.\n\nQ:", "answer": "60", "correct": true}

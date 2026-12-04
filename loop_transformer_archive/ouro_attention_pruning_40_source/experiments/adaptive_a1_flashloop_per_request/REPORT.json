@@ -1,0 +1,32 @@
+{
+  "gsm8k": {
+    "total": 1319,
+    "anchor_correct": 976,
+    "flashloop_correct": 996,
+    "prefill_exact": 1319,
+    "decode_steps": 146995,
+    "decode_within_one_slot": 143513,
+    "end_within_one_slot": 1312,
+    "no_cache_decode_steps": 0,
+    "mean_prefill_anchor": 0.41087757940324177,
+    "mean_prefill_flashloop": 0.41087757940324177,
+    "mean_final_anchor": 0.34606792427870225,
+    "mean_final_anchor_cap": 0.3461270920676699,
+    "mean_final_flashloop": 0.34612709333646585
+  },
+  "math500": {
+    "total": 500,
+    "anchor_correct": 320,
+    "flashloop_correct": 346,
+    "prefill_exact": 500,
+    "decode_steps": 392590,
+    "decode_within_one_slot": 392560,
+    "end_within_one_slot": 500,
+    "no_cache_decode_steps": 0,
+    "mean_prefill_anchor": 0.920086728022241,
+    "mean_prefill_flashloop": 0.920086728022241,
+    "mean_final_anchor": 0.35152992322098564,
+    "mean_final_anchor_cap": 0.351534070384519,
+    "mean_final_flashloop": 0.3515340713758128
+  }
+}

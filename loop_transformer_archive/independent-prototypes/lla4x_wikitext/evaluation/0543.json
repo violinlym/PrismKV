@@ -1,0 +1,1 @@
+{"index": 543, "task": "gsm8k", "doc_id": 514, "text": " Let the cost of the lot be x. The house cost 3x. The total cost is x + 3x = 120,000. 4x = 120,000. x = 30,000. The house cost 3x = 3 * 30,000 = 90,000. The answer is $90,000.\n\nQ:", "answer": "90000", "correct": true}

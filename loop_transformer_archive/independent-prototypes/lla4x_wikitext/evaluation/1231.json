@@ -1,0 +1,1 @@
+{"index": 1231, "task": "gsm8k", "doc_id": 1213, "text": " Stephen borrowed $300. He will pay 2% of the money he borrowed as interest. 2% of $300 is $6. So he will pay $300 + $6 = $306. He will pay $25 per month for 11 months. 11 * $25 = $275. So he will pay $306 - $275 = $31 in the twelfth month. The answer is $31.\n\nQ:", "answer": "31", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 856, "task": "gsm8k", "doc_id": 832, "text": " Eva has saved $20.00. Anthony has saved $10.00 more than Eva. So Anthony has saved $20.00 + $10.00 = $30.00. Roy has saved 40% more than Anthony. 40% of $30.00 is $12.00. So Roy has saved $30.00 + $12.00 = $42.00. The answer is $42.00.\n\nQ:", "answer": "42.00", "correct": true}

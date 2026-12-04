@@ -1,0 +1,1 @@
+{"index": 317, "task": "gsm8k", "doc_id": 287, "text": " There are 3 rows of 8 stars. 3 * 8 = 24. There are 2 rows of 6 stars. 2 * 6 = 12. So far, there are 24 + 12 = 36 stars. There are 76 stars in total. 76 - 36 = 40. 40 / 5 = 8. The answer is 8.\n\nQ:", "answer": "8", "correct": true}

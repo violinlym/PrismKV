@@ -1,0 +1,1 @@
+{"index": 1021, "task": "gsm8k", "doc_id": 998, "text": " There were 100 guests. Each guest brought 15 cookies. So in total there were 100 * 15 = 1500 cookies. The bride gave 1/2 of the cookies to the church. So 1500 / 2 = 750 cookies were given to the church. Each person in the church got 15 cookies. So 750 / 15 = 50. The answer is 50.\n\nQ:", "answer": "50", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 878, "task": "gsm8k", "doc_id": 854, "text": " In the first year, they will build 12 homes. In the second year, they will build 3 * 12 = 36 homes. In the third year, they will build 12 + 36 = 48 homes and then double the amount, so 48 * 2 = 96. The answer is 96.\n\nQ:", "answer": "96", "correct": false}

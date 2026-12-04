@@ -1,0 +1,1 @@
+{"index": 231, "task": "gsm8k", "doc_id": 201, "text": " John makes 2000 a week. So in a year he makes 2000 * 52 = 104000. He also gets a 5% raise. 5% of 104000 is 5200. So he makes 104000 + 5200 = 109200. He also gets a 1 time monetary reward of $5000. So he makes 109200 + 5000 = 114200. The answer is 114200.\n\nQ:", "answer": "114200", "correct": true}

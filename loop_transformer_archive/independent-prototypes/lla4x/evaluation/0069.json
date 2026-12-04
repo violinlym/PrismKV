@@ -1,0 +1,1 @@
+{"index": 69, "task": "gsm8k", "doc_id": 37, "text": " John has 13 lego sets. He sells them for $15 each. So he gets 13 * 15 = 195. He buys 8 video games for $20 each. So he spends 8 * 20 = 160. He has 195 - 160 = 35. He has $5 left. So he sold 35 - 5 = 30. The answer is 30.\n\nQ:", "answer": "30", "correct": false}

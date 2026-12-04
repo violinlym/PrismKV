@@ -1,0 +1,42 @@
+{
+  "source_commit": "1fd70bc3f381e47f5e8a8acdbce72e5c79ed731a",
+  "source_repo": "https://github.com/violinlym/When-to-Share-When-to-Prune",
+  "model_path": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/model",
+  "model_weights_sha256": "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af",
+  "model_code_sha256": "c5c68fbb368ce2909c257ae2afc50719be8c91539333d3295e19312c4316f413",
+  "manifest_sha256": "02fe555ba90a4fe2caeef35848fc063293140400c8735ddd81863e77cb095c40",
+  "tri_calibration_sha256": "14d1a6151b434daf080467abd00c8829da1159816100a3c7f91b1b0ac268dbbc",
+  "tri_calibration_text_sha256": "bab6441a8a16824d514b39a5a0e0619db36cc93d7cf25494f4e4832f7ef30d82",
+  "tasks": {
+    "gsm8k": 1319,
+    "math500": 500
+  },
+  "methods": [
+    "h2o",
+    "snapkv_d",
+    "rkv",
+    "triattention"
+  ],
+  "loop_policies": [
+    "bound",
+    "loop"
+  ],
+  "compression_fractions": [
+    0.4,
+    0.5
+  ],
+  "budget": "At every resident-cache step, KV payload equals Full KV bytes per token times floor(retention_fraction * current logical token count). This is one-token stricter than old 40% source ceil rounding.",
+  "generation": "BF16 greedy eager; Ouro 4 loops; frozen manifest prompt, max tokens, stop strings; output text decoded like full_baselines_v2 strict scorer",
+  "score_protocol": "GSM8K manifest strict extraction; MATH500 scorer_v2; paired against full_baselines_v2 by task and doc_id",
+  "calibration": "32 fit split texts from independent training manifest, 8 each GSM8K train, WizardMath train, code feedback train, general train; no benchmark inputs or labels",
+  "smoke": "32/32 CUDA cases passed, two prompts per method-policy-compression",
+  "active_full_evaluation": {
+    "policies": [
+      "bound"
+    ],
+    "groups": 8,
+    "items_per_group": 1819,
+    "loop_wise": "deferred at user request; smoke only",
+    "launch_status_file": "LAUNCH_STATUS.json"
+  }
+}

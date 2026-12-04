@@ -1,0 +1,1 @@
+{"index": 1257, "task": "gsm8k", "doc_id": 1239, "text": " There are 80 classrooms. It takes 15 minutes per classroom. So in total, it takes 80 * 15 = 1200 minutes. An 8 hour day is 8 * 60 = 480 minutes. So the percentage of the day spent cleaning classrooms is 1200 / 480 = 2.5. The answer is 2.5.\n\nQ:", "answer": "2.5", "correct": false}

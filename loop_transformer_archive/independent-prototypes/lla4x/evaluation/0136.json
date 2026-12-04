@@ -1,0 +1,1 @@
+{"index": 136, "task": "gsm8k", "doc_id": 105, "text": " Amir eats 5 cookies. Cody eats 3 times as many cookies as Amir. So Cody eats 3 * 5 = 15. Together they eat 5 + 15 = 20. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

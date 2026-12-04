@@ -1,0 +1,11 @@
+{
+  "completed": 31,
+  "planned": 32,
+  "missing_local_indices": [
+    28
+  ],
+  "missing_source_indices": [
+    1755
+  ],
+  "reason": "remaining long-generation profiler stopped to prioritize full benchmark; completed records retained"
+}

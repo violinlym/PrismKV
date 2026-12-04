@@ -1,0 +1,1 @@
+{"index": 639, "task": "gsm8k", "doc_id": 614, "text": " Gary does laundry twice a week. So in a year, he does laundry 2 * 52 = 104 times. Each load of laundry uses 20 gallons of water. So in a year, he uses 104 * 20 = 2080 gallons of water. A gallon of water costs $0.15. So in a year, he spends 2080 * 0.15 = $312. The answer is $312.\n\nQ:", "answer": "312", "correct": true}

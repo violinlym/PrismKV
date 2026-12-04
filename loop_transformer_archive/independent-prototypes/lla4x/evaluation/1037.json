@@ -1,0 +1,1 @@
+{"index": 1037, "task": "gsm8k", "doc_id": 1014, "text": " The total cost of the fruits he has already purchased is 3 * 0.5 + 4 * 0.5 + 2 * 1 + 5 * 0.75 = 1.5 + 2 + 2 + 3.75 = 9.25. The amount of money he has left is 10 - 9.25 = 0.75. The number of plums he can buy is 0.75 / 0.25 = 3. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

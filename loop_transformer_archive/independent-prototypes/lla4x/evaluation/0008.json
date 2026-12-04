@@ -1,0 +1,1 @@
+{"index": 8, "task": "gsm8k", "doc_id": 1050, "text": " It is approximately 1955 kilometers from San Diego, California to New York City, New York. Bernice drove 325 kilometers for 4 days. So she drove 325 * 4 = 1300 kilometers. She still needs to drive 1955 - 1300 = 655 kilometers. The answer is 655.\n\nQ:", "answer": "655", "correct": true}

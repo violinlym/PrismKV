@@ -1,0 +1,1 @@
+{"index": 552, "task": "gsm8k", "doc_id": 523, "text": " The bakers baked 200 loaves of bread. They sold 93 + 39 = 132 loaves. A grocery store returned 6 loaves. So they had 200 - 132 + 6 = 74 loaves left. The answer is 74.\n\nQ:", "answer": "74", "correct": true}

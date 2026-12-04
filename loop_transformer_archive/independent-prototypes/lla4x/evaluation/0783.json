@@ -1,0 +1,1 @@
+{"index": 783, "task": "gsm8k", "doc_id": 759, "text": " There are 300 songs in a playlist. John has 20 such playlists. So in total, there are 300 * 20 = 6000 songs. Each song is 10 hours long. So in total, the 20 playlists will last 6000 * 10 = 60000 hours. The answer is 60000.\n\nQ:", "answer": "60000", "correct": true}

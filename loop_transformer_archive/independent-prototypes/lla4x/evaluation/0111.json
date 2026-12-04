@@ -1,0 +1,1 @@
+{"index": 111, "task": "gsm8k", "doc_id": 79, "text": " The groomer charges $100. The discount is 30% of $100. 30% of $100 is $100 * 0.3 = $30. The discount is $30. The cost after the discount is $100 - $30 = $70. The answer is $70.\n\nQ:", "answer": "70", "correct": true}

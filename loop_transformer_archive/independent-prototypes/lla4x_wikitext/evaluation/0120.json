@@ -1,0 +1,1 @@
+{"index": 120, "task": "gsm8k", "doc_id": 88, "text": " Marilyn's record sold 10 times as many copies as Harald's. So if Harald sold x copies, Marilyn sold 10x copies. Together they sold x + 10x = 11x copies. We know that 11x = 88,000. So x = 88,000 / 11 = 8,000. The answer is 8,000.\n\nQ:", "answer": "8000", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 937, "task": "gsm8k", "doc_id": 914, "text": " Jon drives 100 miles a day. In 30 days, he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

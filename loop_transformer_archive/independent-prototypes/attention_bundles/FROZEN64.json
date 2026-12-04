@@ -1,0 +1,15 @@
+{
+  "files": {
+    "bundle_cache.py": "43f5005e734824880740cfbd34dfcc62961848a05d087ce937ed500a08b0c85c",
+    "run_attention.py": "a4efb32e43a496c01df53d5ae10b3f3e7e29046936c3e73017f5168ef9bc4b9e",
+    "manifest64.json": "f86a62c59efc43de86b00a3b53e56867f5a96c9e62af3beb65a43a3a02002141"
+  },
+  "rule": "low {4}; high {1,2,4}; token/layer decision tied across K/V and heads",
+  "variants": [
+    "global ranking",
+    "per-layer ranking"
+  ],
+  "attention": "full prefill sum and cumulative decode sum; mean across heads and loops",
+  "budget": "payload plus float32 attention mass and boolean high flags <=50% Full",
+  "samples_per_dataset": 64
+}

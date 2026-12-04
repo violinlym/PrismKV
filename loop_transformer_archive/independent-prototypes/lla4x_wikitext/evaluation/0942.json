@@ -1,0 +1,1 @@
+{"index": 942, "task": "gsm8k", "doc_id": 919, "text": " There are 30 students. Each sold 10 lollipops. So in total they sold 30 * 10 = 300 lollipops. The cost of buying the lollipops was 300 * 0.5 = $150. The selling price was 300 * 0.8 = $240. The profit was 240 - 150 = $90. The answer is $90.\n\nQ:", "answer": "90", "correct": true}

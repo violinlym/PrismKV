@@ -1,0 +1,1 @@
+{"index": 799, "task": "gsm8k", "doc_id": 775, "text": " Henry needs 57 cars and 73 motorcycles. Each car needs 4 wheels. So 57 * 4 = 228 wheels. Each motorcycle needs 2 wheels. So 73 * 2 = 146 wheels. So in total he needs 228 + 146 = 374 wheels. He has 650 wheels. So 650 - 374 = 276 wheels. The answer is 276.\n\nQ:", "answer": "276", "correct": true}

@@ -1,0 +1,25 @@
+{
+  "files": {
+    "nonlinear_set_cache.py": "17afd202127d6dbd44fb1e64b7a5e5f3556a11b1a0f161f7b9bad297dd2e23ce",
+    "version_cache_shared.py": "1e2b61db8c8037612609979685431b61c8f8ba3e4b4205791bb871ac95fe38ee",
+    "native_cache.py": "333ce58ed0f375d0a26d315762df4489e595ebb8dbceb79a38051b589af5f057",
+    "run_native.py": "20bd103ccd1cbce12076e7c35824cbfb6c2cefc6000b4c3fa8bfcb04abffe169",
+    "manifest32.json": "2c3644e7a1a6e55d3c19fa9c165a41a4532ea46b3fbb6a27041b87db601df198",
+    "calibration/propagation_0.pt": "231b86eae9ddcdd949e000824ce839d2de44a10de891a5d2352ad8badd553875",
+    "calibration/propagation_1.pt": "69fa08b878571b83d1e668e321a3ca967c153c4d070396cc85cdd06f41e959c8",
+    "calibration/propagation_2.pt": "4a9d7f69a2ae423eb26c8dd71f3a5ed6e4863ff4ff68c2d6bf3ef51bcdb5cb4e",
+    "calibration/propagation_3.pt": "4ee4af981b00b0a3750688420d3fd31ed6510e09219ff6ea05efd33212ca2a79",
+    "calibration/propagation_4.pt": "c7b491d1073ba1fafbb0d7fa4e013cbcf0b48792af33d2bb5cf3c5e3066c642e",
+    "calibration/propagation_5.pt": "10c7e2c8ad9c0b46f8e0aea71417b907a11b08f06240eebb58da5185c4e02678",
+    "calibration/propagation_6.pt": "15997d7dc699dd180698c6c91c6051f89bf102b3b7b05845acb223f8bd373af7",
+    "calibration/propagation_7.pt": "f2e2fa15db7049ca012674a1a8659beb66467ad404762b557b087dc422b00fd9"
+  },
+  "compression": 0.5,
+  "includes_bitmap": true,
+  "lowrank": false,
+  "quantization": false,
+  "recent_window": false,
+  "candidate": "native_set50",
+  "samples_per_dataset": 32,
+  "diagnostic_gate": "Direct accuracy experiment despite weak KL evidence; no success assumed"
+}

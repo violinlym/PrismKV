@@ -1,0 +1,1 @@
+{"index": 228, "task": "gsm8k", "doc_id": 198, "text": " Initially, Elaine had 20 Pokemon cards. After a month, she collected 3 * 20 = 60. In the second month, she collected 60 - 20 = 40. In the third month, she collected 2 * (60 + 40) = 200. The total number of Pokemon cards she has now is 20 + 60 + 40 + 200 = 320. The answer is 320.\n\nQ:", "answer": "320", "correct": true}

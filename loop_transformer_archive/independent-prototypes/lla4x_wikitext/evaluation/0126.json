@@ -1,0 +1,1 @@
+{"index": 126, "task": "gsm8k", "doc_id": 94, "text": " There are 60 dogs. There are 2 cats for every dog. So there are 2 * 60 = 120 cats. The number of rabbits is 12 less than the combined number of dogs and cats. So there are 120 + 60 - 12 = 168 rabbits. The total number of pets is 120 + 60 + 168 = 348. The answer is 348.\n\nQ:", "answer": "348", "correct": true}

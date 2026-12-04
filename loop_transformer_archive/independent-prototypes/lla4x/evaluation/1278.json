@@ -1,0 +1,1 @@
+{"index": 1278, "task": "gsm8k", "doc_id": 1260, "text": " Jade has 210 photos. She uploads 7 photos in one batch. She uploads 6 batches each day. So she uploads 7 * 6 = 42 photos each day. She will need 210 / 42 = 5 days to upload all of her photos. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

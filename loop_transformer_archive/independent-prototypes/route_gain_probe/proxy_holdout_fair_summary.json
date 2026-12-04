@@ -1,0 +1,108 @@
+{
+  "scope": "All compared proxies use the SAME first four query probes, predicting final four probes, on tokens causally visible to all training probes. Eight new prompts. Local prefill error only; no final-logit or generation claims. Full-prompt legacy score is intentionally excluded to prevent unequal-information comparison.",
+  "source_sha256": "ca6b3b794885cab482d298df1ab9a058b41aa73b84f2bde2c94c1eaf12c96c10",
+  "summary": [
+    {
+      "kind": "K",
+      "proxy": "sampled_residual_proxy",
+      "n": 4752,
+      "spearman": 0.8506374437243499,
+      "mean_top_quarter_error_capture_vs_oracle": 0.9187247180098488,
+      "per_prompt": [
+        0.999909377546789,
+        0.749703059579704,
+        0.982636331298092,
+        0.9172082557911285,
+        0.9985034184252386,
+        0.8714215735901583,
+        0.8325122474920114,
+        0.9979034803556681
+      ]
+    },
+    {
+      "kind": "K",
+      "proxy": "sampled_headaware_proxy",
+      "n": 4752,
+      "spearman": 0.8481049041274481,
+      "mean_top_quarter_error_capture_vs_oracle": 0.9846825655668555,
+      "per_prompt": [
+        0.9999085078249577,
+        0.9950959391803885,
+        0.9807161616208142,
+        0.9097109804488047,
+        0.9986865376162882,
+        0.9989596392032603,
+        0.9963304434832333,
+        0.9980523151570976
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "sampled_residual_proxy",
+      "n": 4752,
+      "spearman": 0.8548368232122895,
+      "mean_top_quarter_error_capture_vs_oracle": 0.959958429288392,
+      "per_prompt": [
+        0.9972489188141771,
+        0.9298904368876942,
+        0.9886355466590859,
+        0.9135996091852024,
+        0.9727293478844949,
+        0.9800768343724918,
+        0.9255334534939418,
+        0.9719532870100481
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "sampled_headaware_proxy",
+      "n": 4752,
+      "spearman": 0.858159219959805,
+      "mean_top_quarter_error_capture_vs_oracle": 0.9560772294636137,
+      "per_prompt": [
+        0.997439499245626,
+        0.9705352976464535,
+        0.9816595129353869,
+        0.905781982742383,
+        0.9750273627556197,
+        0.9729931309177624,
+        0.8986955644244449,
+        0.9464854850412334
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "sampled_scalar_squared_proxy",
+      "n": 4752,
+      "spearman": 0.8552009898177156,
+      "mean_top_quarter_error_capture_vs_oracle": 0.952908807149593,
+      "per_prompt": [
+        0.9974471161911741,
+        0.972762223073039,
+        0.9820110067900131,
+        0.9061276005750435,
+        0.9745650282688502,
+        0.9725725769926995,
+        0.8990214372653041,
+        0.918763468040621
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "sampled_scalar_linear_proxy",
+      "n": 4752,
+      "spearman": 0.7997826627609707,
+      "mean_top_quarter_error_capture_vs_oracle": 0.803761037434092,
+      "per_prompt": [
+        0.9971405555001029,
+        0.9250924764545037,
+        0.8311352423432317,
+        0.7880335070293911,
+        0.8679577828651636,
+        0.7662272543171765,
+        0.6437405981492705,
+        0.6107608828138958
+      ]
+    }
+  ]
+}

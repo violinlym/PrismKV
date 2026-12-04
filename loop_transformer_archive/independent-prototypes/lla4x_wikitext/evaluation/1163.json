@@ -1,0 +1,1 @@
+{"index": 1163, "task": "gsm8k", "doc_id": 1144, "text": " The ratio of men to women is 5:9. The total number of passengers is 84. So the number of men is 5/14 * 84 = 30. The number of women is 9/14 * 84 = 54. After 20 women alight, the number of women remaining is 54 - 20 = 34. The answer is 34.\n\nQ:", "answer": "34", "correct": true}

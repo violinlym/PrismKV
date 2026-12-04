@@ -1,0 +1,1 @@
+{"index": 658, "task": "gsm8k", "doc_id": 633, "text": " Bob is 75 miles ahead. Tom is driving 70 miles per hour. Bob is driving 55 miles per hour. The difference in their speeds is 70 - 55 = 15 miles per hour. To catch up 75 miles, it will take 75 / 15 = 5 hours. The answer is 5 hours.\n\nQ:", "answer": "5", "correct": true}

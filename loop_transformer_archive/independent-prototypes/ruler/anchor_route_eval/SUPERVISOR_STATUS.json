@@ -1,0 +1,92 @@
+{
+  "state": "running",
+  "updated": 1794798367.5432804,
+  "gpu_limit": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "counts": {
+    "('16k', 'full')": 144,
+    "('16k', 'fts_exact')": 83,
+    "('16k', 'anchor50')": 10,
+    "('16k', 'anchor75')": 8,
+    "('32k', 'full')": 0,
+    "('32k', 'fts_exact')": 0,
+    "('32k', 'anchor50')": 0,
+    "('32k', 'anchor75')": 2
+  },
+  "jobs": [
+    {
+      "band": "16k",
+      "method": "full",
+      "gpu": 1,
+      "pid": 795715
+    },
+    {
+      "band": "16k",
+      "method": "full",
+      "gpu": 3,
+      "pid": 795716
+    },
+    {
+      "band": "16k",
+      "method": "anchor50",
+      "gpu": 0,
+      "pid": 814152
+    },
+    {
+      "band": "16k",
+      "method": "anchor75",
+      "gpu": 1,
+      "pid": 814153
+    },
+    {
+      "band": "16k",
+      "method": "anchor50",
+      "gpu": 2,
+      "pid": 814154
+    },
+    {
+      "band": "16k",
+      "method": "anchor75",
+      "gpu": 3,
+      "pid": 814155
+    },
+    {
+      "band": "16k",
+      "method": "fts_exact",
+      "gpu": 2,
+      "pid": 823073
+    },
+    {
+      "band": "32k",
+      "method": "anchor75",
+      "gpu": 1,
+      "pid": 823074
+    },
+    {
+      "band": "32k",
+      "method": "anchor75",
+      "gpu": 3,
+      "pid": 823075
+    },
+    {
+      "band": "32k",
+      "method": "anchor50",
+      "gpu": 0,
+      "pid": 840071
+    }
+  ],
+  "retries": {
+    "('16k', 'full')": 0,
+    "('16k', 'fts_exact')": 0,
+    "('16k', 'anchor50')": 0,
+    "('16k', 'anchor75')": 0,
+    "('32k', 'full')": 0,
+    "('32k', 'fts_exact')": 0,
+    "('32k', 'anchor50')": 0,
+    "('32k', 'anchor75')": 0
+  }
+}

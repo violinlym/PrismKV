@@ -1,0 +1,15 @@
+{
+  "seed": 20261115,
+  "tasks_per_dataset": 16,
+  "old_development_per_dataset": 4,
+  "new_frozen_confirmation_per_dataset": 12,
+  "methods": [
+    "full",
+    "fts_exact",
+    "latent_fts",
+    "conservative"
+  ],
+  "algorithm": "Frozen conservative_latent_v1; no new calibration or tuning",
+  "reuse": "First 16 manifest entries and completed results copied unchanged",
+  "fts_budget": "Original FTS is ~50%; latent_fts is the matched 25% control"
+}

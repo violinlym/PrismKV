@@ -1,0 +1,1 @@
+{"index": 560, "task": "gsm8k", "doc_id": 531, "text": " 48 people are riding the bus. 8 passengers get off. 5 times as many people as the number who got off from the bus get into the bus. 5 * 8 = 40. 21 passengers get off. 3 times fewer passengers get on. 21 / 3 = 7. 48 - 8 + 40 - 21 + 7 = 68. The answer is 68.\n\nQ:", "answer": "68", "correct": false}

@@ -1,0 +1,77 @@
+{
+  "status": "literature-backed proposal; not accuracy-validated; does not alter running frozen experiments",
+  "sources": [
+    {
+      "title": "LoopKV",
+      "local_pdf": "/home/manager/A_liyanmin/Project/Loop transformer/paper/system/LoopKV.pdf",
+      "url": "https://arxiv.org/html/2611.04137v1",
+      "relevant_sections": [
+        "2.3",
+        "3.1",
+        "Appendix D"
+      ],
+      "finding": "single (loop,layer) interventions, final-output forward KL on 16 own long generations, FP32 profiling; reported additivity must not be assumed for our token/version decisions"
+    },
+    {
+      "title": "VATP",
+      "url": "https://aclanthology.org/2024.emnlp-main.1178.pdf",
+      "finding": "attention plus value norm for token pruning; use residual norm instead of raw value norm when estimating version replacement"
+    },
+    {
+      "title": "MiniCache",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/fd0705710bf01b88a60a3d479ea341d9-Abstract-Conference.html",
+      "finding": "cross-depth similarity supports sharing; similarity alone does not measure downstream loss"
+    },
+    {
+      "title": "KV Cache Compression Through the Lens of Transform Coding",
+      "url": "https://arxiv.org/html/2608.14191v1",
+      "finding": "K query/routing sensitivity and V output sensitivity differ; independent zero-mean noise assumptions do not hold automatically for correlated cross-loop replacement"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "relative_residual",
+      "formula": "R_X(r,s)=||X_r-X_s||^2/(||X_r||^2+epsilon_layer_kind)",
+      "role": "cheap baseline and coarse screen; evaluate norm-floor robustness"
+    },
+    {
+      "name": "attention_relative_residual",
+      "formula": "E_q[a_r,i(q)^2] * R_X(r,s)",
+      "role": "simple first candidate with distinct K/V residuals; compare cumulative a weighting as prespecified ablation only if needed"
+    },
+    {
+      "name": "asymmetric_local_response",
+      "K": "E_q[a_i^2*(q dot delta_k)^2/d * ||v_i-o||^2] (first-order, single head, pre-output-projection)",
+      "V": "E_q[a_i^2*||delta_v||^2] (exact single-value replacement with fixed attention, pre-output-projection)",
+      "role": "fine proxy, not new contribution by itself; current gain_cache already uses nonlinear single-key response and weighted value error"
+    }
+  ],
+  "calibration": {
+    "unit": [
+      "layer",
+      "reading_loop",
+      "K_or_V"
+    ],
+    "target": "KL(p_full || p_policy) difference before/after restoring a sampled native version; verify both full-cache isolated interventions and current-policy interventions",
+    "fit": "nonnegative regularized calibration from local proxy to measured damage; do not multiply raw whole-cell KL by residual without removing perturbation magnitude",
+    "split": "held-out calibration documents; no benchmark gold or test-derived fit",
+    "numerics": "paired no-op numerical floor; FP32 on sampled interventions; quantify BF16 ranking agreement before using BF16 profiling",
+    "multi_loop": "measure joint version restorations and current allocation, since cross-loop correlated errors are not generally additive",
+    "metrics": [
+      "held-out Spearman",
+      "top-budget regret versus sampled intervention oracle",
+      "same-budget measured joint KL",
+      "short free-generation agreement",
+      "64/task task accuracy"
+    ]
+  },
+  "framework": {
+    "root": "native last-loop K/V for every token",
+    "recent": "20% tokens receive four versions within budget; collect attention/proxy statistics before demotion",
+    "allocator": "calibrated reduction in predicted damage per additional byte, recomputed relative to currently available version set; K/V/layer/token independent",
+    "coarse_fine": "residual and access screen before query-aware fine scoring; validate recall of high-benefit candidates",
+    "lifecycle": "compute full-version statistics while versions are in recent window; evicted historical versions cannot be resurrected without charged storage or recomputation"
+  },
+  "scope_note": "50% compression first; 20% four-version window plus one native version everywhere already costs 40% Full before metadata, so cannot satisfy 75% compression unchanged",
+  "novelty_note": "LoopKV already discusses cell heterogeneity and cross-loop compounding; claim scope must emphasize dynamic independent K/V token-version budgeting and system realization, with explicit related-work comparison"
+}

@@ -1,0 +1,1 @@
+{"index": 1285, "task": "gsm8k", "doc_id": 1267, "text": " There are 10 2-legged animals. So there are 10 * 2 = 20 legs. There are 15 4-legged animals. So there are 15 * 4 = 60 legs. In total, there are 20 + 60 = 80 legs. Since there are 2 legs in a pair, there are 80 / 2 = 40 pairs of legs. The answer is 40.\n\nQ:", "answer": "40", "correct": true}

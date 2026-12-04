@@ -1,0 +1,1 @@
+{"index": 300, "task": "gsm8k", "doc_id": 270, "text": " The first bag has 300 M&Ms. The second bag has 12 more M&Ms than the first, so it has 300 + 12 = 312. The third bag has half the number of M&Ms that the first bag had, so it has 300 / 2 = 150. The total number of M&Ms is 300 + 312 + 150 = 762. The answer is 762.\n\nQ:", "answer": "762", "correct": true}

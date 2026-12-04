@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "started": 1794629879.1541011,
+  "updated": 1794632744.631666,
+  "total_per_method": 400,
+  "completed": {
+    "full": 400,
+    "fts_exact": 400,
+    "latent_fts": 400,
+    "conservative": 400
+  },
+  "total_completed": 1600,
+  "total_expected": 1600,
+  "workers": [],
+  "errors": []
+}

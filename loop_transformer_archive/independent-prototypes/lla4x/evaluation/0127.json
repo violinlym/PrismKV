@@ -1,0 +1,1 @@
+{"index": 127, "task": "gsm8k", "doc_id": 95, "text": " There are 200 students. 2/5 of them are boys. So 2/5 * 200 = 80. 200 - 80 = 120. So there are 120 girls. 2/3 of the girls are in the girl scout. So 2/3 * 120 = 80. 120 - 80 = 40. The answer is 40.\n\nQ:", "answer": "40", "correct": true}

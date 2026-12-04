@@ -1,0 +1,1 @@
+{"index": 327, "task": "gsm8k", "doc_id": 298, "text": " The opening bid is $200. The bids on the desk rise by $50 each time. 3 other people each bid once. Carmen bids after each of the 3 other people. So the total amount of money she spent is $200 + 3 * $50 = $200 + $150 = $350. The answer is $350.\n\nQ:", "answer": "350", "correct": false}

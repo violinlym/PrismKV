@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "80bb33d75f4f2007f785c394e4046f0c16310187",
+  "source_paths": [
+    "experiments/ouro_attention_pruning_40/implementations/cache.py",
+    "experiments/ouro_attention_pruning_40/implementations/window_policy.py"
+  ],
+  "run_full_adaptation": "local full benchmark runner adds budget-aware SnapKV-D condition and source hashes",
+  "prior_invalid_results": "excluded; separate directory"
+}

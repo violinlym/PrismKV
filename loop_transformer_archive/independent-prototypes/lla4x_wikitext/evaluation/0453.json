@@ -1,0 +1,1 @@
+{"index": 453, "task": "gsm8k", "doc_id": 424, "text": " 4 buses can hold 60 employees each. So 4 * 60 = 240. 6 minibusses can hold 30 employees each. So 6 * 30 = 180. 10 minivans can hold 15 employees each. So 10 * 15 = 150. In total, 240 + 180 + 150 = 570. The answer is 570.\n\nQ:", "answer": "570", "correct": true}

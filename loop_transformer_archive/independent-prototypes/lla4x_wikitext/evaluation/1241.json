@@ -1,0 +1,1 @@
+{"index": 1241, "task": "gsm8k", "doc_id": 1223, "text": " The first 16 minutes cost $0.25 each. So the first 16 minutes cost 16 * $0.25 = $4. The remaining 20 minutes cost $0.2 each. So the remaining 20 minutes cost 20 * $0.2 = $4. The total cost is $4 + $4 = $8. The answer is $8.\n\nQ:", "answer": "8", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 849, "task": "gsm8k", "doc_id": 825, "text": " Let's say PJ has x cards. Smendrick has 3x cards. Becca has 3x + 12 cards. The total number of cards is x + 3x + 3x + 12 = 341. 7x + 12 = 341. 7x = 329. x = 47. Smendrick has 3 * 47 = 141 cards. Becca has 141 + 12 = 153 cards. The answer is 153.\n\nQ:", "answer": "153", "correct": true}

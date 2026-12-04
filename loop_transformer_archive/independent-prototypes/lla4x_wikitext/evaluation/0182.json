@@ -1,0 +1,1 @@
+{"index": 182, "task": "gsm8k", "doc_id": 152, "text": " There are 10 packs of cookies. Each pack has 6 cookies. So there are 10 * 6 = 60 cookies. Each cookie costs $0.10. So the total cost is 60 * $0.10 = $6. If Carl pays with a $10 bill, he will receive $10 - $6 = $4 in change. The answer is $4.\n\nQ:", "answer": "4", "correct": true}

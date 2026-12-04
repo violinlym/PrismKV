@@ -1,0 +1,1 @@
+{"index": 413, "task": "gsm8k", "doc_id": 384, "text": " Let's assume he had x hectares at first. He sold 3/5 of it, so he had 2/5 of it left. 2/5 * x = 12.8. Solving for x, we get x = 12.8 * 5/2 = 32. The answer is 32.\n\nQ:", "answer": "32", "correct": true}

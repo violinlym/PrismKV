@@ -1,0 +1,1 @@
+{"index": 674, "task": "gsm8k", "doc_id": 649, "text": " Initially, she received 2000 likes. After 3 weeks, she received 70 * 2000 = 140000. After receiving 20000 more likes, she had 140000 + 20000 = 160000. The answer is 160000.\n\nQ:", "answer": "160000", "correct": false}

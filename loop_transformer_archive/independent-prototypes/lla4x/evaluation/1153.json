@@ -1,0 +1,1 @@
+{"index": 1153, "task": "gsm8k", "doc_id": 1134, "text": " Jane has saved $4 every week for 8 weeks. So she has saved 4 * 8 = 32. She needs to save 60 - 32 = 28 more. Since she saves $4 each week, it will take 28 / 4 = 7 more weeks. The answer is 7.\n\nQ:", "answer": "7", "correct": true}

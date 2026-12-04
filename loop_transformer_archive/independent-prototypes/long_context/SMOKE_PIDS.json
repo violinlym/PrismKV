@@ -1,0 +1,14 @@
+[
+  {
+    "method": "full",
+    "pid": 2128489
+  },
+  {
+    "method": "fts_exact",
+    "pid": 2128490
+  },
+  {
+    "method": "anchor75",
+    "pid": 2128491
+  }
+]

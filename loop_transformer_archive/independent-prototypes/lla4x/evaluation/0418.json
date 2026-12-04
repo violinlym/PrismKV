@@ -1,0 +1,1 @@
+{"index": 418, "task": "gsm8k", "doc_id": 389, "text": " David buys a ride bracelet for $30. Dasha buys tickets for 9 rides. Each ride costs 2 tickets at $2 per ticket. So each ride costs 2 * 2 = $4. 9 rides cost 9 * 4 = $36. David saves $36 - $30 = $6. The answer is $6.\n\nQ:", "answer": "6", "correct": true}

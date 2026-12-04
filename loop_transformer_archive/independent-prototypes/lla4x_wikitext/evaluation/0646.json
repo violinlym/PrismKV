@@ -1,0 +1,1 @@
+{"index": 646, "task": "gsm8k", "doc_id": 621, "text": " John went to physical therapy for 6 weeks. Each week he went twice for 2 hours at a time. So in total he went 6 * 2 * 2 = 24 hours. The sessions cost $125 per hour. So the total cost is 24 * 125 = 3000. The answer is $3000.\n\nQ:", "answer": "3000", "correct": true}

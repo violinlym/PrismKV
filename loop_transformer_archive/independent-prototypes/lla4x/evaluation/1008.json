@@ -1,0 +1,1 @@
+{"index": 1008, "task": "gsm8k", "doc_id": 985, "text": " Edgar eats 18 pretzels a day. His brother eats 1/2 as many. So his brother eats 18 * 1/2 = 9. In a week, his brother eats 9 * 7 = 63. The answer is 63.\n\nQ:", "answer": "63", "correct": true}

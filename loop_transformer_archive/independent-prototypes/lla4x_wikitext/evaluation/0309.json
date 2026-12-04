@@ -1,0 +1,1 @@
+{"index": 309, "task": "gsm8k", "doc_id": 279, "text": " Let's say Sam is x years old. Ruby is 6x years old. In 9 years, Sam will be x + 9 years old. Ruby will be 6x + 9 years old. The equation is 6x + 9 = 3(x + 9). Solving for x, we get 6x + 9 = 3x + 27. 3x = 18. x = 6. The answer is 6.\n\nQ:", "answer": "6", "correct": true}

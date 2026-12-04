@@ -1,0 +1,1 @@
+{"index": 465, "task": "gsm8k", "doc_id": 436, "text": " The cake weighs 20 ounces. Rory cuts it into 8 pieces. So each piece weighs 20 / 8 = 2.5 ounces. Rory and her mom each have a piece. So they have 2 * 2.5 = 5 ounces. The remaining cake weighs 20 - 5 = 15 ounces. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

@@ -1,0 +1,9 @@
+{
+  "purpose": "Controlled A2 route-marginal ablation at strict 50% storage; all token roots retained, independent K/V and layer/token allocations.",
+  "comparison": "anchor_compete50 changes fixed-root residual ranking to actual-route marginal replacement cost; compact offsets pay for six pair costs at unchanged 66 metadata bytes per layer/token.",
+  "context_coverage": 1.0,
+  "resident_limit": 0.5,
+  "manifest_sha256": "f86a62c59efc43de86b00a3b53e56867f5a96c9e62af3beb65a43a3a02002141",
+  "hardware": "GPUs 2,3,6,7 after anchor_compete50 terminal, alongside existing long-context jobs.",
+  "promotion": "No automatic full promotion for this 50% diagnostic; 75% remains final target."
+}

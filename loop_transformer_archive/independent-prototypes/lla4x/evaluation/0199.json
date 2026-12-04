@@ -1,0 +1,1 @@
+{"index": 199, "task": "gsm8k", "doc_id": 169, "text": " Pancho walks 20 miles a day. Except on weekends when he walks 10 miles. So in a week, he walks 20 * 5 + 10 * 2 = 100 + 20 = 120. The answer is 120.\n\nQ:", "answer": "120", "correct": true}

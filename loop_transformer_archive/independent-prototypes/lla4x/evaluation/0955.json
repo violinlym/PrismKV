@@ -1,0 +1,1 @@
+{"index": 955, "task": "gsm8k", "doc_id": 932, "text": " Initially, each of the 4 friends had 2 balloons. So in total, they had 4 * 2 = 8. Maria had 1 balloon. So in total, they had 8 + 1 = 9. Then, each person got 3 more balloons. So in total, they had 9 + (4 * 3) = 9 + 12 = 21. The answer is 21.\n\nQ:", "answer": "21", "correct": false}

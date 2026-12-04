@@ -1,0 +1,1 @@
+{"index": 689, "task": "gsm8k", "doc_id": 664, "text": " The class meets 4 times a week for 2 hours each time. So in one week, he spends 4 * 2 = 8 hours in class. For 6 weeks, he spends 8 * 6 = 48 hours in class. He learns a new recipe for every 1.5 hours of class time. So in 48 hours, he learns 48 / 1.5 = 32 recipes. The answer is 32.\n\nQ:", "answer": "32", "correct": true}

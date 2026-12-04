@@ -1,0 +1,1 @@
+{"index": 447, "task": "gsm8k", "doc_id": 418, "text": " Peter's locker is 1/4 as big as Zack's locker. So Zack's locker is 4 * 5 = 20. Zack's locker is half as big as Timothy's locker. So Timothy's locker is 20 * 2 = 40. The answer is 40.\n\nQ:", "answer": "40", "correct": true}

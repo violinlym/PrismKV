@@ -1,0 +1,1 @@
+{"index": 736, "task": "gsm8k", "doc_id": 712, "text": " Ginger eats 4 pieces a day. So in 2 weeks, she eats 4 * 14 = 56. Amy eats 3 pieces a day. So in 2 weeks, she eats 3 * 14 = 42. After 2 weeks, Ginger has 100 - 56 = 44. Amy has 100 - 42 = 58. Amy has 58 - 44 = 14 more pieces of candy. The answer is 14.\n\nQ:", "answer": "14", "correct": true}

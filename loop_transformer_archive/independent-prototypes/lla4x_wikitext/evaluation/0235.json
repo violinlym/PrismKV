@@ -1,0 +1,1 @@
+{"index": 235, "task": "gsm8k", "doc_id": 205, "text": " The average is 93. So the total score is 93 * 6 = 558. The total score of the first five tests is 89 + 71 + 92 + 100 + 86 = 438. So the sixth test must be 558 - 438 = 120. The answer is 120.\n\nQ:", "answer": "120", "correct": false}

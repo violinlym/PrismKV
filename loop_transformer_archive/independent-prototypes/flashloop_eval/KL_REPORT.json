@@ -1,0 +1,72 @@
+{
+  "gsm8k": {
+    "prompts": 96,
+    "positions": 3072,
+    "mean_kl": {
+      "flashloop": 0.01663598539328104,
+      "quest_eviction": 0.028745027289425715,
+      "fts": 0.009143614716509837,
+      "anchor_route50": 0.0056933423818395085
+    },
+    "flashloop_top1_agreement": 0.96875,
+    "flashloop_mean_history_payload": 0.386806047332608,
+    "flashloop_mean_max_payload_fraction": 0.44429145576171,
+    "anchor_prompts_available": 96,
+    "flashloop_minus_quest_eviction": {
+      "mean": -0.012109041896144679,
+      "ci95": [
+        -0.016128770290346237,
+        -0.00821551781503565
+      ]
+    },
+    "flashloop_minus_fts": {
+      "mean": 0.007492370676771202,
+      "ci95": [
+        0.005000609893489382,
+        0.009554140701677
+      ]
+    },
+    "flashloop_minus_anchor_route50": {
+      "mean": 0.01094264301144153,
+      "ci95": [
+        0.009635790883800593,
+        0.01240711767751424
+      ]
+    }
+  },
+  "math500": {
+    "prompts": 96,
+    "positions": 3072,
+    "mean_kl": {
+      "flashloop": 0.02135489726876837,
+      "quest_eviction": 0.5194364887417365,
+      "fts": 0.010731761253811036,
+      "anchor_route50": 0.009179775317090938
+    },
+    "flashloop_top1_agreement": 0.9671223958333334,
+    "flashloop_mean_history_payload": 0.870034463436689,
+    "flashloop_mean_max_payload_fraction": 0.908797452494076,
+    "anchor_prompts_available": 96,
+    "flashloop_minus_quest_eviction": {
+      "mean": -0.4980815914729681,
+      "ci95": [
+        -0.5627358117673099,
+        -0.43441930292153125
+      ]
+    },
+    "flashloop_minus_fts": {
+      "mean": 0.010623136014957334,
+      "ci95": [
+        0.00807033437904897,
+        0.013350322209028218
+      ]
+    },
+    "flashloop_minus_anchor_route50": {
+      "mean": 0.012175121951677434,
+      "ci95": [
+        0.009254974392185117,
+        0.015333502295131725
+      ]
+    }
+  }
+}

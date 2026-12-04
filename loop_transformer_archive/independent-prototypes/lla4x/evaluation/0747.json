@@ -1,0 +1,1 @@
+{"index": 747, "task": "gsm8k", "doc_id": 723, "text": " The restaurant has 170 normal chairs and 23 baby chairs. So in total they have 170 + 23 = 193 chairs. After sending 20 of the normal chairs and 13 of the baby chairs to the carpenter for repair, they have 193 - 20 - 13 = 160 chairs. The answer is 160.\n\nQ:", "answer": "160", "correct": true}

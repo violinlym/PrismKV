@@ -1,0 +1,19 @@
+{
+  "files": {
+    "gain_cache.py": "d3abc0830391bec0dad9d7f72c1d1f2da2fe7e8e1907c22bc4b54927af232fe8",
+    "run_gain.py": "d541d8ca1627b41d009140e5f579dc8b36a2c1d717b7193f18b4ea128d5650f1",
+    "manifest64.json": "f86a62c59efc43de86b00a3b53e56867f5a96c9e62af3beb65a43a3a02002141",
+    "calibration/propagation_0.pt": "231b86eae9ddcdd949e000824ce839d2de44a10de891a5d2352ad8badd553875",
+    "calibration/propagation_1.pt": "69fa08b878571b83d1e668e321a3ca967c153c4d070396cc85cdd06f41e959c8",
+    "calibration/propagation_2.pt": "4a9d7f69a2ae423eb26c8dd71f3a5ed6e4863ff4ff68c2d6bf3ef51bcdb5cb4e",
+    "calibration/propagation_3.pt": "4ee4af981b00b0a3750688420d3fd31ed6510e09219ff6ea05efd33212ca2a79",
+    "calibration/propagation_4.pt": "c7b491d1073ba1fafbb0d7fa4e013cbcf0b48792af33d2bb5cf3c5e3066c642e",
+    "calibration/propagation_5.pt": "10c7e2c8ad9c0b46f8e0aea71417b907a11b08f06240eebb58da5185c4e02678",
+    "calibration/propagation_6.pt": "15997d7dc699dd180698c6c91c6051f89bf102b3b7b05845acb223f8bd373af7",
+    "calibration/propagation_7.pt": "f2e2fa15db7049ca012674a1a8659beb66467ad404762b557b087dc422b00fd9"
+  },
+  "method": "independent_gain50",
+  "samples_per_dataset": 64,
+  "budget": "<=50% Full including all allocation metadata and propagation weights",
+  "selection_evidence": "16 training-profile sequences, eight steps, mean KL .0095986; 16/16 lower than simple global bundle; not task accuracy"
+}

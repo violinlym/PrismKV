@@ -1,0 +1,1 @@
+{"index": 1038, "task": "gsm8k", "doc_id": 1015, "text": " There are 15 packs of sweets. Each pack has 60 pieces. So there are 15 * 60 = 900 pieces. Anne kept 2 packs. So she gave 15 - 2 = 13 packs to her friends. Each friend received 13 * 60 / 10 = 78 pieces. The answer is 78.\n\nQ:", "answer": "78", "correct": true}

@@ -1,0 +1,216 @@
+{
+  "state": "stopped_by_user_snapkv_d_invalid_setup",
+  "started": 1794745763.455773,
+  "policies": [
+    "bound"
+  ],
+  "methods": [
+    "h2o",
+    "snapkv_d",
+    "triattention",
+    "rkv"
+  ],
+  "compressions": [
+    40,
+    50
+  ],
+  "workers": [
+    {
+      "gpu": 0,
+      "lane": 0,
+      "pid": 3837717,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu0_lane0.log"
+    },
+    {
+      "gpu": 0,
+      "lane": 1,
+      "pid": 3837718,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu0_lane1.log"
+    },
+    {
+      "gpu": 0,
+      "lane": 2,
+      "pid": 3837735,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu0_lane2.log"
+    },
+    {
+      "gpu": 0,
+      "lane": 3,
+      "pid": 3837738,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu0_lane3.log"
+    },
+    {
+      "gpu": 1,
+      "lane": 0,
+      "pid": 3837740,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu1_lane0.log"
+    },
+    {
+      "gpu": 1,
+      "lane": 1,
+      "pid": 3837744,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu1_lane1.log"
+    },
+    {
+      "gpu": 1,
+      "lane": 2,
+      "pid": 3837757,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu1_lane2.log"
+    },
+    {
+      "gpu": 1,
+      "lane": 3,
+      "pid": 3837762,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu1_lane3.log"
+    },
+    {
+      "gpu": 2,
+      "lane": 0,
+      "pid": 3837768,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu2_lane0.log"
+    },
+    {
+      "gpu": 2,
+      "lane": 1,
+      "pid": 3837772,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu2_lane1.log"
+    },
+    {
+      "gpu": 2,
+      "lane": 2,
+      "pid": 3837788,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu2_lane2.log"
+    },
+    {
+      "gpu": 2,
+      "lane": 3,
+      "pid": 3837795,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu2_lane3.log"
+    },
+    {
+      "gpu": 3,
+      "lane": 0,
+      "pid": 3837800,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu3_lane0.log"
+    },
+    {
+      "gpu": 3,
+      "lane": 1,
+      "pid": 3837804,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu3_lane1.log"
+    },
+    {
+      "gpu": 3,
+      "lane": 2,
+      "pid": 3837810,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu3_lane2.log"
+    },
+    {
+      "gpu": 3,
+      "lane": 3,
+      "pid": 3837950,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu3_lane3.log"
+    },
+    {
+      "gpu": 4,
+      "lane": 0,
+      "pid": 3838019,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu4_lane0.log"
+    },
+    {
+      "gpu": 4,
+      "lane": 1,
+      "pid": 3838156,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu4_lane1.log"
+    },
+    {
+      "gpu": 4,
+      "lane": 2,
+      "pid": 3838240,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu4_lane2.log"
+    },
+    {
+      "gpu": 4,
+      "lane": 3,
+      "pid": 3838313,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu4_lane3.log"
+    },
+    {
+      "gpu": 5,
+      "lane": 0,
+      "pid": 3838379,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu5_lane0.log"
+    },
+    {
+      "gpu": 5,
+      "lane": 1,
+      "pid": 3838455,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu5_lane1.log"
+    },
+    {
+      "gpu": 5,
+      "lane": 2,
+      "pid": 3838476,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu5_lane2.log"
+    },
+    {
+      "gpu": 5,
+      "lane": 3,
+      "pid": 3838548,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu5_lane3.log"
+    },
+    {
+      "gpu": 6,
+      "lane": 0,
+      "pid": 3838559,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu6_lane0.log"
+    },
+    {
+      "gpu": 6,
+      "lane": 1,
+      "pid": 3838572,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu6_lane1.log"
+    },
+    {
+      "gpu": 6,
+      "lane": 2,
+      "pid": 3838792,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu6_lane2.log"
+    },
+    {
+      "gpu": 6,
+      "lane": 3,
+      "pid": 3838812,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu6_lane3.log"
+    },
+    {
+      "gpu": 7,
+      "lane": 0,
+      "pid": 3838831,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu7_lane0.log"
+    },
+    {
+      "gpu": 7,
+      "lane": 1,
+      "pid": 3839034,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu7_lane1.log"
+    },
+    {
+      "gpu": 7,
+      "lane": 2,
+      "pid": 3839061,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu7_lane2.log"
+    },
+    {
+      "gpu": 7,
+      "lane": 3,
+      "pid": 3839130,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_pruning_40_50/logs/bound_gpu7_lane3.log"
+    }
+  ],
+  "expected_groups": 8,
+  "expected_per_group": 1819,
+  "total_expected": 14552,
+  "reused_records_from_initial_launch": 79,
+  "stopped": 1794755610.5145798
+}

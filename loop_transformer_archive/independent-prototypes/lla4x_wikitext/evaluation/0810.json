@@ -1,0 +1,1 @@
+{"index": 810, "task": "gsm8k", "doc_id": 786, "text": " Each tomato plant yields 22 tomatoes. So 5 tomato plants yield 22 * 5 = 110 tomatoes. Each eggplant plant yields 4 eggplants. So 8 eggplant plants yield 4 * 8 = 32 eggplants. So in total, Ricardo can get 110 + 32 = 142 fruits. The answer is 142.\n\nQ:", "answer": "142", "correct": true}

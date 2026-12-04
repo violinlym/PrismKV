@@ -1,0 +1,17 @@
+{
+  "purpose": "KV-payload-only 50% Full KV capacity; metadata measured separately",
+  "derived_from": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/anchor_route50",
+  "budget_fraction": 0.5,
+  "metadata_charged_to_budget": false,
+  "source_sha256": {
+    "base_cache.py": "cc66fdad42d5494f098338ab05c97209063a0a22717b2a87436997ab670c4f31",
+    "sparse_cache.py": "c70cd8447ac85c28d64ded87c13cdfd9ace3dbe778f846fac6580ebb9d53bd74",
+    "route_gain.py": "d1916dbe8eea3ec661fbc61d66c2cb8fc01756759db7ffecc7658c232056fbda",
+    "run_sparse.py": "e84744c1724a5163cb24b9f71506eba2ffd68450b5eb2b0bbc353fa3df0c3fe6",
+    "manifest64.json": "f86a62c59efc43de86b00a3b53e56867f5a96c9e62af3beb65a43a3a02002141",
+    "summarize_candidates.py": "3fe00200cb5d02a40ba3d87f6f5a17be90aef3d7f528c3d35fbf51ee0a478820",
+    "score_candidates.py": "dbb559de8a601c372061f5085882794c8c8dd45d9c458edcceffcf5ea62ce68c",
+    "scorer_v2.py": "68b0598e4e65d74427fd3d695dbfbab78f28b4251b429339874e737b29342479",
+    "test_sparse.py": "244cc85df4cb141e537dddeeb448b4daec9b297569b11ef89381ed7e339dee2a"
+  }
+}

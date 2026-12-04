@@ -1,0 +1,1559 @@
+[
+  {
+    "method": "fts_exact",
+    "index": 4,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/004_fts_exact.json",
+    "answer": "6",
+    "gold": "7",
+    "full_parse": "[6]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 4,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/004_full.json",
+    "answer": "11",
+    "gold": "7",
+    "full_parse": "[11]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 7,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/007_fts_exact.json",
+    "answer": "24",
+    "gold": "8",
+    "full_parse": "[24]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 7,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/007_full.json",
+    "answer": "16",
+    "gold": "8",
+    "full_parse": "[16]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 30,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/030_fts_exact.json",
+    "answer": null,
+    "gold": "406",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 30,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/030_full.json",
+    "answer": "451",
+    "gold": "406",
+    "full_parse": "[451]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 32,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/032_fts_exact.json",
+    "answer": "72",
+    "gold": "120",
+    "full_parse": "[72]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 32,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/032_full.json",
+    "answer": "150",
+    "gold": "120",
+    "full_parse": "[150]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 34,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/034_full.json",
+    "answer": "6",
+    "gold": "3",
+    "full_parse": "[6]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 35,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/035_fts_exact.json",
+    "answer": null,
+    "gold": "15",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 64,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/064_fts_exact.json",
+    "answer": null,
+    "gold": "6",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 97,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/097_fts_exact.json",
+    "answer": "0",
+    "gold": "501",
+    "full_parse": "[0]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 97,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/097_full.json",
+    "answer": "0",
+    "gold": "501",
+    "full_parse": "[0]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 102,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/102_fts_exact.json",
+    "answer": "3",
+    "gold": "17",
+    "full_parse": "[3]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 102,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/102_full.json",
+    "answer": null,
+    "gold": "17",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 148,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/148_full.json",
+    "answer": null,
+    "gold": "2",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 166,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/166_fts_exact.json",
+    "answer": "-1024",
+    "gold": "1736",
+    "full_parse": "[-1024]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 167,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/167_fts_exact.json",
+    "answer": "\\dfrac{1}{9}",
+    "gold": "\\frac{3}{56}",
+    "full_parse": "[1/9]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 167,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/167_full.json",
+    "answer": null,
+    "gold": "\\frac{3}{56}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 169,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/169_fts_exact.json",
+    "answer": null,
+    "gold": "13535",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 169,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/169_full.json",
+    "answer": null,
+    "gold": "13535",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 171,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/171_full.json",
+    "answer": "108",
+    "gold": "36^\\circ",
+    "full_parse": "[108]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 174,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/174_fts_exact.json",
+    "answer": "35",
+    "gold": "75^\\circ",
+    "full_parse": "[35]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 174,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/174_full.json",
+    "answer": "145",
+    "gold": "75^\\circ",
+    "full_parse": "[145]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 181,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/181_fts_exact.json",
+    "answer": "5234_{8}",
+    "gold": "2516_8",
+    "full_parse": "[5234]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 181,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/181_full.json",
+    "answer": "532",
+    "gold": "2516_8",
+    "full_parse": "[532]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 182,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/182_fts_exact.json",
+    "answer": null,
+    "gold": "40",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 182,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/182_full.json",
+    "answer": "14",
+    "gold": "40",
+    "full_parse": "[14]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 193,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/193_fts_exact.json",
+    "answer": "-7x + 6",
+    "gold": "-13x+3",
+    "full_parse": "[-1*7*x + 6]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 197,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/197_fts_exact.json",
+    "answer": "189",
+    "gold": "21",
+    "full_parse": "[189]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 197,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/197_full.json",
+    "answer": "189",
+    "gold": "21",
+    "full_parse": "[189]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 198,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/198_fts_exact.json",
+    "answer": "\\dfrac{8}{97}",
+    "gold": "\\frac{1}{4}",
+    "full_parse": "[8/97]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 198,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/198_full.json",
+    "answer": null,
+    "gold": "\\frac{1}{4}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 199,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/199_full.json",
+    "answer": "1500",
+    "gold": "1600",
+    "full_parse": "[1500]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 201,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/201_fts_exact.json",
+    "answer": null,
+    "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 201,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/201_full.json",
+    "answer": "\\begin{pmatrix} \\dfrac{590}{7} \\\\ \\dfrac{190}{7} \\\\ -\\dfrac{160}{7} \\end{pmatrix}",
+    "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "full_parse": "[Matrix([\n[ 590/7],\n[ 190/7],\n[-160/7]])]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "fts_exact",
+    "index": 204,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/204_fts_exact.json",
+    "answer": "\\dfrac{1}{30}",
+    "gold": "\\frac{1}{3}",
+    "full_parse": "[1/30]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "full",
+    "index": 204,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/native_pilot/204_full.json",
+    "answer": "\\dfrac{1}{30}",
+    "gold": "\\frac{1}{3}",
+    "full_parse": "[1/30]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 4,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/004_native_anchor50.json",
+    "answer": null,
+    "gold": "7",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 7,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/007_native_anchor50.json",
+    "answer": null,
+    "gold": "8",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 30,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/030_native_anchor50.json",
+    "answer": null,
+    "gold": "406",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 34,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/034_native_anchor50.json",
+    "answer": null,
+    "gold": "3",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 35,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/035_native_anchor50.json",
+    "answer": "0",
+    "gold": "15",
+    "full_parse": "[0]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 36,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/036_native_anchor50.json",
+    "answer": null,
+    "gold": "\\frac{20000}{\\pi}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 64,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/064_native_anchor50.json",
+    "answer": "240",
+    "gold": "6",
+    "full_parse": "[240]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 76,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/076_native_anchor50.json",
+    "answer": "7",
+    "gold": "3",
+    "full_parse": "[7]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 83,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/083_native_anchor50.json",
+    "answer": null,
+    "gold": "28",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 88,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/088_native_anchor50.json",
+    "answer": "(3, 4)",
+    "gold": "(2,4)",
+    "full_parse": "[Interval.open(3, 4)]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 93,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/093_native_anchor50.json",
+    "answer": "8000",
+    "gold": "1250",
+    "full_parse": "[8000]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 95,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/095_native_anchor50.json",
+    "answer": null,
+    "gold": "90^\\circ",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 97,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/097_native_anchor50.json",
+    "answer": null,
+    "gold": "501",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 98,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/098_native_anchor50.json",
+    "answer": "26",
+    "gold": "202",
+    "full_parse": "[26]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 101,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/101_native_anchor50.json",
+    "answer": "143",
+    "gold": "23",
+    "full_parse": "[143]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 102,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/102_native_anchor50.json",
+    "answer": "4",
+    "gold": "17",
+    "full_parse": "[4]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 145,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/145_native_anchor50.json",
+    "answer": null,
+    "gold": "x \\in [-2,7]",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 154,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/154_native_anchor50.json",
+    "answer": "\\frac{7}{20}",
+    "gold": "\\dfrac{17}{50}",
+    "full_parse": "[7/20]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 157,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/157_native_anchor50.json",
+    "answer": "-2",
+    "gold": "-1",
+    "full_parse": "[-2]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 166,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/166_native_anchor50.json",
+    "answer": null,
+    "gold": "1736",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 167,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/167_native_anchor50.json",
+    "answer": "\\frac{2}{63}",
+    "gold": "\\frac{3}{56}",
+    "full_parse": "[2/63]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 169,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/169_native_anchor50.json",
+    "answer": null,
+    "gold": "13535",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 171,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/171_native_anchor50.json",
+    "answer": "120",
+    "gold": "36^\\circ",
+    "full_parse": "[120]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 173,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/173_native_anchor50.json",
+    "answer": "10",
+    "gold": "3 \\sqrt{5}",
+    "full_parse": "[10]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 174,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/174_native_anchor50.json",
+    "answer": null,
+    "gold": "75^\\circ",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 181,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/181_native_anchor50.json",
+    "answer": "25234_8",
+    "gold": "2516_8",
+    "full_parse": "[25234]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 182,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/182_native_anchor50.json",
+    "answer": null,
+    "gold": "40",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 184,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/184_native_anchor50.json",
+    "answer": null,
+    "gold": "\\text{(C)}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 193,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/193_native_anchor50.json",
+    "answer": "-10",
+    "gold": "-13x+3",
+    "full_parse": "[-10]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 197,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/197_native_anchor50.json",
+    "answer": "162",
+    "gold": "21",
+    "full_parse": "[162]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 198,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/198_native_anchor50.json",
+    "answer": "\\frac{1}{2}",
+    "gold": "\\frac{1}{4}",
+    "full_parse": "[1/2]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 201,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/201_native_anchor50.json",
+    "answer": null,
+    "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 204,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/204_native_anchor50.json",
+    "answer": null,
+    "gold": "\\frac{1}{3}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "native_anchor50",
+    "index": 205,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/slots_pilot/205_native_anchor50.json",
+    "answer": null,
+    "gold": "28800",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 4,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/004_attention_global64.json",
+    "answer": null,
+    "gold": "7",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 4,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/004_attention_local64.json",
+    "answer": "",
+    "gold": "7",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 5,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/005_attention_local64.json",
+    "answer": null,
+    "gold": "350",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 30,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/030_attention_global64.json",
+    "answer": "371",
+    "gold": "406",
+    "full_parse": "[371]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 30,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/030_attention_local64.json",
+    "answer": null,
+    "gold": "406",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 32,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/032_attention_global64.json",
+    "answer": "100",
+    "gold": "120",
+    "full_parse": "[100]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 36,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/036_attention_local64.json",
+    "answer": "\\dfrac{40000}{1 + \\pi}",
+    "gold": "\\frac{20000}{\\pi}",
+    "full_parse": "[40000/(1 + pi)]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 64,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/064_attention_local64.json",
+    "answer": "2",
+    "gold": "6",
+    "full_parse": "[2]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 83,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/083_attention_local64.json",
+    "answer": "1",
+    "gold": "28",
+    "full_parse": "[1]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 93,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/093_attention_global64.json",
+    "answer": "12500",
+    "gold": "1250",
+    "full_parse": "[12500]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 95,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/095_attention_local64.json",
+    "answer": "81.8",
+    "gold": "90^\\circ",
+    "full_parse": "[81.8000000000000]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 97,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/097_attention_global64.json",
+    "answer": "504",
+    "gold": "501",
+    "full_parse": "[504]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 97,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/097_attention_local64.json",
+    "answer": "500",
+    "gold": "501",
+    "full_parse": "[500]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 101,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/101_attention_global64.json",
+    "answer": "47",
+    "gold": "23",
+    "full_parse": "[47]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 102,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/102_attention_global64.json",
+    "answer": "3",
+    "gold": "17",
+    "full_parse": "[3]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 102,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/102_attention_local64.json",
+    "answer": "3",
+    "gold": "17",
+    "full_parse": "[3]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 152,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/152_attention_local64.json",
+    "answer": null,
+    "gold": "\\begin{pmatrix} -1/3 \\\\ 2/3 \\\\ 5/3 \\end{pmatrix}",
+    "full_parse": "[Eq(v, Matrix([\n[-1/3],\n[ 2/3],\n[ 5/3]]))]",
+    "full_parse_correct": true
+  },
+  {
+    "method": "attention_global64",
+    "index": 166,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/166_attention_global64.json",
+    "answer": null,
+    "gold": "1736",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 166,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/166_attention_local64.json",
+    "answer": null,
+    "gold": "1736",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 167,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/167_attention_global64.json",
+    "answer": "52362",
+    "gold": "\\frac{3}{56}",
+    "full_parse": "[52362]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 167,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/167_attention_local64.json",
+    "answer": null,
+    "gold": "\\frac{3}{56}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 169,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/169_attention_global64.json",
+    "answer": "114",
+    "gold": "13535",
+    "full_parse": "[114]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 169,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/169_attention_local64.json",
+    "answer": "1235",
+    "gold": "13535",
+    "full_parse": "[1235]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 171,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/171_attention_global64.json",
+    "answer": "144",
+    "gold": "36^\\circ",
+    "full_parse": "[144]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 171,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/171_attention_local64.json",
+    "answer": null,
+    "gold": "36^\\circ",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 174,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/174_attention_global64.json",
+    "answer": "35",
+    "gold": "75^\\circ",
+    "full_parse": "[35]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 174,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/174_attention_local64.json",
+    "answer": "35",
+    "gold": "75^\\circ",
+    "full_parse": "[35]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 178,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/178_attention_local64.json",
+    "answer": null,
+    "gold": "137 \\frac{1}{2}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 181,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/181_attention_global64.json",
+    "answer": "5234_{8}",
+    "gold": "2516_8",
+    "full_parse": "[5234]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 181,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/181_attention_local64.json",
+    "answer": "5216_{8}",
+    "gold": "2516_8",
+    "full_parse": "[5216]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 182,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/182_attention_global64.json",
+    "answer": null,
+    "gold": "40",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 182,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/182_attention_local64.json",
+    "answer": "18\\pi",
+    "gold": "40",
+    "full_parse": "[18*pi]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 193,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/193_attention_global64.json",
+    "answer": "-\\dfrac{11}{2}x + \\dfrac{9}{2}",
+    "gold": "-13x+3",
+    "full_parse": "[-1*11/2*x + 9/2]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 193,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/193_attention_local64.json",
+    "answer": "-10x + 10",
+    "gold": "-13x+3",
+    "full_parse": "[-1*10*x + 10]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 197,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/197_attention_global64.json",
+    "answer": "189",
+    "gold": "21",
+    "full_parse": "[189]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 197,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/197_attention_local64.json",
+    "answer": "189",
+    "gold": "21",
+    "full_parse": "[189]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 198,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/198_attention_local64.json",
+    "answer": "\\dfrac{8}{49}",
+    "gold": "\\frac{1}{4}",
+    "full_parse": "[8/49]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 201,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/201_attention_global64.json",
+    "answer": "\\begin{pmatrix} -90 \\\\ -30 \\\\ -30 \\end{pmatrix}",
+    "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "full_parse": "[Matrix([\n[-90],\n[-30],\n[-30]])]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 201,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/201_attention_local64.json",
+    "answer": "\\begin{pmatrix} 0 \\\\ 0 \\\\ 0 \\end{pmatrix}",
+    "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "full_parse": "[Matrix([\n[0],\n[0],\n[0]])]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 204,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/204_attention_global64.json",
+    "answer": "\\dfrac{1}{6}",
+    "gold": "\\frac{1}{3}",
+    "full_parse": "[1/6]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_local64",
+    "index": 204,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/204_attention_local64.json",
+    "answer": "\\dfrac{2}{5}",
+    "gold": "\\frac{1}{3}",
+    "full_parse": "[2/5]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "attention_global64",
+    "index": 205,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/slots_pilot/205_attention_global64.json",
+    "answer": "24000",
+    "gold": "28800",
+    "full_parse": "[24000]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 4,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/004_independent_gain50.json",
+    "answer": null,
+    "gold": "7",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 5,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/005_independent_gain50.json",
+    "answer": null,
+    "gold": "350",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 7,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/007_independent_gain50.json",
+    "answer": null,
+    "gold": "8",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 30,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/030_independent_gain50.json",
+    "answer": null,
+    "gold": "406",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 31,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/031_independent_gain50.json",
+    "answer": null,
+    "gold": "34",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 32,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/032_independent_gain50.json",
+    "answer": "100",
+    "gold": "120",
+    "full_parse": "[100]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 34,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/034_independent_gain50.json",
+    "answer": null,
+    "gold": "3",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 35,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/035_independent_gain50.json",
+    "answer": null,
+    "gold": "15",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 36,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/036_independent_gain50.json",
+    "answer": "\\dfrac{40000}{\\pi}",
+    "gold": "\\frac{20000}{\\pi}",
+    "full_parse": "[40000/pi]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 38,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/038_independent_gain50.json",
+    "answer": null,
+    "gold": "143",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 39,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/039_independent_gain50.json",
+    "answer": null,
+    "gold": "x=5",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 64,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/064_independent_gain50.json",
+    "answer": null,
+    "gold": "6",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 76,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/076_independent_gain50.json",
+    "answer": null,
+    "gold": "3",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 95,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/095_independent_gain50.json",
+    "answer": null,
+    "gold": "90^\\circ",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 97,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/097_independent_gain50.json",
+    "answer": null,
+    "gold": "501",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 98,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/098_independent_gain50.json",
+    "answer": null,
+    "gold": "202",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 101,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/101_independent_gain50.json",
+    "answer": "143",
+    "gold": "23",
+    "full_parse": "[143]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 102,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/102_independent_gain50.json",
+    "answer": null,
+    "gold": "17",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 148,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/148_independent_gain50.json",
+    "answer": null,
+    "gold": "2",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 160,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/160_independent_gain50.json",
+    "answer": null,
+    "gold": "\\begin{pmatrix} 16/49 \\\\ 48/49 \\\\ 24/49 \\end{pmatrix}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 166,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/166_independent_gain50.json",
+    "answer": null,
+    "gold": "1736",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 167,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/167_independent_gain50.json",
+    "answer": null,
+    "gold": "\\frac{3}{56}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 169,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/169_independent_gain50.json",
+    "answer": null,
+    "gold": "13535",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 170,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/170_independent_gain50.json",
+    "answer": null,
+    "gold": "30",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 171,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/171_independent_gain50.json",
+    "answer": "108",
+    "gold": "36^\\circ",
+    "full_parse": "[108]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 174,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/174_independent_gain50.json",
+    "answer": "35",
+    "gold": "75^\\circ",
+    "full_parse": "[35]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 181,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/181_independent_gain50.json",
+    "answer": "1625_8",
+    "gold": "2516_8",
+    "full_parse": "[1625]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 182,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/182_independent_gain50.json",
+    "answer": null,
+    "gold": "40",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 191,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/191_independent_gain50.json",
+    "answer": null,
+    "gold": "10",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 193,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/193_independent_gain50.json",
+    "answer": "-x",
+    "gold": "-13x+3",
+    "full_parse": "[-x]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 197,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/197_independent_gain50.json",
+    "answer": "189",
+    "gold": "21",
+    "full_parse": "[189]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 198,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/198_independent_gain50.json",
+    "answer": null,
+    "gold": "\\frac{1}{4}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 199,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/199_independent_gain50.json",
+    "answer": null,
+    "gold": "1600",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 201,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/201_independent_gain50.json",
+    "answer": null,
+    "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "independent_gain50",
+    "index": 204,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/slots_pilot/204_independent_gain50.json",
+    "answer": "1",
+    "gold": "\\frac{1}{3}",
+    "full_parse": "[1]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 4,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/004_marginal_gain50.json",
+    "answer": "6",
+    "gold": "7",
+    "full_parse": "[6]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 7,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/007_marginal_gain50.json",
+    "answer": "24",
+    "gold": "8",
+    "full_parse": "[24]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 30,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/030_marginal_gain50.json",
+    "answer": "351",
+    "gold": "406",
+    "full_parse": "[351]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 31,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/031_marginal_gain50.json",
+    "answer": "44",
+    "gold": "34",
+    "full_parse": "[44]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 32,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/032_marginal_gain50.json",
+    "answer": null,
+    "gold": "120",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 35,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/035_marginal_gain50.json",
+    "answer": "-p",
+    "gold": "15",
+    "full_parse": "[-p]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 39,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/039_marginal_gain50.json",
+    "answer": null,
+    "gold": "x=5",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 76,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/076_marginal_gain50.json",
+    "answer": "4",
+    "gold": "3",
+    "full_parse": "[4]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 78,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/078_marginal_gain50.json",
+    "answer": null,
+    "gold": "\\frac{\\sqrt{3}}{3}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 97,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/097_marginal_gain50.json",
+    "answer": "1",
+    "gold": "501",
+    "full_parse": "[1]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 102,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/102_marginal_gain50.json",
+    "answer": "3",
+    "gold": "17",
+    "full_parse": "[3]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 148,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/148_marginal_gain50.json",
+    "answer": "4",
+    "gold": "2",
+    "full_parse": "[4]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 166,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/166_marginal_gain50.json",
+    "answer": "235369696",
+    "gold": "1736",
+    "full_parse": "[235369696]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 167,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/167_marginal_gain50.json",
+    "answer": null,
+    "gold": "\\frac{3}{56}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 169,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/169_marginal_gain50.json",
+    "answer": null,
+    "gold": "13535",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 171,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/171_marginal_gain50.json",
+    "answer": "72",
+    "gold": "36^\\circ",
+    "full_parse": "[72]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 174,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/174_marginal_gain50.json",
+    "answer": "105",
+    "gold": "75^\\circ",
+    "full_parse": "[105]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 181,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/181_marginal_gain50.json",
+    "answer": "30266_8",
+    "gold": "2516_8",
+    "full_parse": "[30266]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 182,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/182_marginal_gain50.json",
+    "answer": null,
+    "gold": "40",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 193,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/193_marginal_gain50.json",
+    "answer": "-6x + 5",
+    "gold": "-13x+3",
+    "full_parse": "[-1*6*x + 5]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 197,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/197_marginal_gain50.json",
+    "answer": "189",
+    "gold": "21",
+    "full_parse": "[189]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 201,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/201_marginal_gain50.json",
+    "answer": null,
+    "gold": "\\begin{pmatrix} -7 \\\\ 16 \\\\ 5 \\end{pmatrix}",
+    "full_parse": "[]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 204,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/204_marginal_gain50.json",
+    "answer": "\\dfrac{1}{60}",
+    "gold": "\\frac{1}{3}",
+    "full_parse": "[1/60]",
+    "full_parse_correct": false
+  },
+  {
+    "method": "marginal_gain50",
+    "index": 205,
+    "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/slots_pilot/205_marginal_gain50.json",
+    "answer": "800",
+    "gold": "28800",
+    "full_parse": "[800]",
+    "full_parse_correct": false
+  }
+]

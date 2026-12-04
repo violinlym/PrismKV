@@ -1,0 +1,1 @@
+{"index": 904, "task": "gsm8k", "doc_id": 880, "text": " The rope is 20 meters long. She sells it for $2 a meter. So she gets 20 * 2 = $40. The new rope costs $1.5 a meter. So she spends 20 * 1.5 = $30. She has $40 - $30 = $10 left over. The answer is $10.\n\nQ:", "answer": "10", "correct": true}

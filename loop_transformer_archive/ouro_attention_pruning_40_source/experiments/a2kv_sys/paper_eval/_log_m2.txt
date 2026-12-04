@@ -1,0 +1,4 @@
+
+================ PROBE M2: Iso-Memory K:V Split Curve (FIXED Total Bytes!) ================
+
+  --- M2 Iso-Memory Sweep on GSM8K (n=80) ---

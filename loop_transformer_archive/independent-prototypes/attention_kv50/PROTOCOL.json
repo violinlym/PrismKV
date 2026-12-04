@@ -1,0 +1,28 @@
+{
+  "baseline_counts": {
+    "gsm8k": 1319,
+    "math500": 500,
+    "mbpp_plus": 378,
+    "humaneval": 164
+  },
+  "candidate_cases_per_task": 64,
+  "candidates": [
+    "attention_kv_plain",
+    "attention_kv_window20"
+  ],
+  "capacity_ratio": 0.5,
+  "recent_fraction": 0.2,
+  "recent_keeps_all_4_loops": true,
+  "window_charged": true,
+  "metadata_charged": true,
+  "score_K": "cumulative mean attention across 4 loops, heads and sampled queries",
+  "score_V": "cumulative RMS attention across same axes",
+  "normalization": "each kind globally normalized to mean one for ranking; layer differences preserved",
+  "prefill_queries": "8 uniformly sampled from last 128 prompt queries",
+  "decode": "all 4 loops, all heads, current query; evicted versions never resurrected",
+  "representation": "native BF16 K/V only; low {4}, high {1,2,4}, window {1,2,3,4}",
+  "workers": 32,
+  "gpu_count": 8,
+  "scoring": "GSM manifest strict and separate diagnostic; MATH scorer_v2; MBPP+ base+plus; HumanEval base; shared frozen oracle per code task",
+  "caveat": "independent K/V attention aggregation is a heuristic, not an exact reproduction of the earlier unspecified scoring rule; transient prefill uses full cache"
+}

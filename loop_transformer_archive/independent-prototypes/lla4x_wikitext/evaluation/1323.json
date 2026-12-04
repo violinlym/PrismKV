@@ -1,0 +1,1 @@
+{"index": 1323, "task": "gsm8k", "doc_id": 1307, "text": " There are 4 tables. Each table has 4 legs. So there are 4 * 4 = 16 legs. Each leg needs 2 screws. So there are 16 * 2 = 32 screws. James has 40 screws. So he will have 40 - 32 = 8 screws left over. The answer is 8.\n\nQ:", "answer": "8", "correct": true}

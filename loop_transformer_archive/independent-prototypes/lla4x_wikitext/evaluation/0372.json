@@ -1,0 +1,1 @@
+{"index": 372, "task": "gsm8k", "doc_id": 343, "text": " Tyson runs 5000 meters every day. His coach wants him to run 1/5 times more. 1/5 times more is 5000 + 5000 * 1/5 = 5000 + 1000 = 6000. In a month, there are 30 days. So in June, he ran 6000 * 30 = 180000 meters. The answer is 180000.\n\nQ:", "answer": "180000", "correct": true}

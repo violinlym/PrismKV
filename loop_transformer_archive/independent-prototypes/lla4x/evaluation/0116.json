@@ -1,0 +1,1 @@
+{"index": 116, "task": "gsm8k", "doc_id": 84, "text": " Let's assume they lost x games. Then they won x + 8 games. Since they played 22 games, x + (x + 8) = 22. Solving for x, we get 2x + 8 = 22, 2x = 14, x = 7. So they lost 7 games and won 7 + 8 = 15 games. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

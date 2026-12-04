@@ -1,0 +1,1 @@
+{"index": 477, "task": "gsm8k", "doc_id": 448, "text": " The salesman bought 48 sneakers for $576. He sold 17 of them for $20. So he made 17 * $20 = $340. The rest of the sneakers were sold for $25 each. There were 48 - 17 = 31 sneakers left. So he made 31 * $25 = $775. His total profit was $775 - $576 = $199. The answer is $199.\n\nQ:", "answer": "199", "correct": false}

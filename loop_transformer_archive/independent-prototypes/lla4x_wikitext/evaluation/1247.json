@@ -1,0 +1,1 @@
+{"index": 1247, "task": "gsm8k", "doc_id": 1229, "text": " The toy was $40 in November. In December, the price increased by 80%. So the price in December was 40 + 40 * 80 / 100 = 40 + 32 = 72. In January, the price decreased by 50%. So the price in January was 72 - 72 * 50 / 100 = 72 - 36 = 36. The answer is 36.\n\nQ:", "answer": "36", "correct": true}

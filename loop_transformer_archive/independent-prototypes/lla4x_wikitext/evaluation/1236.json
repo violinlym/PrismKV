@@ -1,0 +1,1 @@
+{"index": 1236, "task": "gsm8k", "doc_id": 1218, "text": " There are 4 grades. There are 10 students in each grade. So there are 4 * 10 = 40 students. There are 8 students in each group. So there are 40 / 8 = 5 groups. Each group takes 45 minutes. So the total time is 5 * 45 = 225 minutes. The answer is 225 minutes.\n\nQ:", "answer": "225", "correct": true}

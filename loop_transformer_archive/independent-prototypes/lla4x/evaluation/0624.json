@@ -1,0 +1,1 @@
+{"index": 624, "task": "gsm8k", "doc_id": 599, "text": " There are 5 dogs, 2 cats, and 10 birds. Dogs have 4 legs each, cats have 4 legs each, and birds have 2 legs each. So the total number of legs is (5 * 4) + (2 * 4) + (10 * 2) = 20 + 8 + 20 = 48. The answer is 48.\n\nQ:", "answer": "48", "correct": true}

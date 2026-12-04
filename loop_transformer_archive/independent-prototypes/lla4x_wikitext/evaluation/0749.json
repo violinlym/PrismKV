@@ -1,0 +1,1 @@
+{"index": 749, "task": "gsm8k", "doc_id": 725, "text": " The cat takes 30 minutes. The dog takes 2/3 of 30 minutes, which is 20 minutes. The average time is (30 + 20) / 2 = 25 minutes. The answer is 25.\n\nQ:", "answer": "25", "correct": true}

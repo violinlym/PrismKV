@@ -1,0 +1,1 @@
+{"index": 221, "task": "gsm8k", "doc_id": 191, "text": " There are 10 ducks. Each duck needs 3.5 pounds of insects per week. So in total, they need 10 * 3.5 = 35 pounds of insects per week. There are 7 days in a week. So in total, they need 35 / 7 = 5 pounds of insects per day. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 335, "task": "gsm8k", "doc_id": 306, "text": " The bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning. 2/3 * 60 = 40. So 60 - 40 = 20 loaves are left. Half of what is left is sold equally in the afternoon and evening. 20 / 2 = 10. The answer is 10.\n\nQ:", "answer": "10", "correct": true}

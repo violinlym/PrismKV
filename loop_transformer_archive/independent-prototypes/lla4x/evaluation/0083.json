@@ -1,0 +1,1 @@
+{"index": 83, "task": "gsm8k", "doc_id": 51, "text": " Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  The time it takes to get back is 10 * 3 = 30. The answer is 30.\n\nQ:", "answer": "30", "correct": false}

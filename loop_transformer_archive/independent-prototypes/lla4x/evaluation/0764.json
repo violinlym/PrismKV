@@ -1,0 +1,1 @@
+{"index": 764, "task": "gsm8k", "doc_id": 740, "text": " There are 50 students in the class. 10 like to bake. 5 like to play basketball. So 50 - 10 - 5 = 35 like to play video games or music. The number that like to play music is twice the number that prefer playing basketball. So 5 * 2 = 10. 35 - 10 = 25. The answer is 25.\n\nQ:", "answer": "25", "correct": true}

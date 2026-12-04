@@ -1,0 +1,1 @@
+{"index": 1292, "task": "gsm8k", "doc_id": 1274, "text": " The cost of an adult ticket is $12. The cost of a child ticket is $8. So the cost of 2 adult tickets and 1 child ticket is 2 * 12 + 8 = 24 + 8 = 32. They bought 2 popcorns for $3 each. So the cost of 2 popcorns is 2 * 3 = 6. The total cost is 32 + 6 = 38. The answer is 38.\n\nQ:", "answer": "38", "correct": true}

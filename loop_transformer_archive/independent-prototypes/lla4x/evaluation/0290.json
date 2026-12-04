@@ -1,0 +1,1 @@
+{"index": 290, "task": "gsm8k", "doc_id": 260, "text": " Two cups of flour are needed to make a dozen cookies. Carla is making 36 cookies today and 30 cookies tomorrow. So she needs 36 + 30 = 66 cookies. 66 cookies need 66 / 12 = 5.5 dozen cookies. 5.5 dozen cookies need 5.5 * 2 = 11 cups of flour. The answer is 11.\n\nQ:", "answer": "11", "correct": true}

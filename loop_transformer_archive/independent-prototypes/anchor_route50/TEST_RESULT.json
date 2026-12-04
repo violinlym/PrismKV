@@ -1,0 +1,6 @@
+{
+  "command": "../.venv-gpu/bin/python test_sparse.py",
+  "exit_code": 0,
+  "result": "PASS independent native-history route checks, masking, strict half budget, coverage 1.0 across 5 decode updates.",
+  "test_sha256": "244cc85df4cb141e537dddeeb448b4daec9b297569b11ef89381ed7e339dee2a"
+}

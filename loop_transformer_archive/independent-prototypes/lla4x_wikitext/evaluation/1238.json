@@ -1,0 +1,1 @@
+{"index": 1238, "task": "gsm8k", "doc_id": 1220, "text": " The longer piece is 4 times longer than the shorter piece. So the longer piece is 4 times the shorter piece. The total length is 40. So the shorter piece is 40 / 5 = 8. The longer piece is 4 * 8 = 32. The answer is 32.\n\nQ:", "answer": "32", "correct": true}

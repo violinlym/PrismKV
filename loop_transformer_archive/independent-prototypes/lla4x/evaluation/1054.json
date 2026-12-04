@@ -1,0 +1,1 @@
+{"index": 1054, "task": "gsm8k", "doc_id": 1032, "text": " It takes 75 large jelly beans to fill Grandpa up. He can eat twice as many medium-sized beans as large beans. So he can eat 2 * 75 = 150 medium-sized beans. Eating 3 small beans is the same as eating 1 medium-sized bean. So he can eat 150 / 3 = 50 small beans. The answer is 50.\n\nQ:", "answer": "50", "correct": false}

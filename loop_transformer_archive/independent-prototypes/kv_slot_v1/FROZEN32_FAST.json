@@ -1,0 +1,8 @@
+{
+  "slot_cache_exact.py": "1563d98b7d10272577d62339b5b4a48fc12cd4ef50084129abab5577e646852a",
+  "slot_cache_fast.py": "b1b56b1b6b9fb97830dd436cd8d52b49ae32589fd0e9b667047f9c59932bcafe",
+  "run_slots_fast.py": "e9abde4ae7a04991796682dd1556584c13502a5955827f1b95fcd993a5b90f45",
+  "calibration/axis_weights_exact.json": "412962852eb0e5c4333493638db01bfa82f1035a12e4a8613dc4c7260800cc9e",
+  "calibration/codec_trained.pt": "56b1c93b6988d5e38a25a2a892a0c2bf1ad81d9e683b7325f7931b123e1e7f1a",
+  "manifest32.json": "2c3644e7a1a6e55d3c19fa9c165a41a4532ea46b3fbb6a27041b87db601df198"
+}

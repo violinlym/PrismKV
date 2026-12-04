@@ -1,0 +1,1 @@
+{"index": 357, "task": "gsm8k", "doc_id": 328, "text": " The phone is at 60% charged. It needs to be charged to 100%. So it needs to be charged by 100 - 60 = 40%. The phone charges at the rate of 1% per 3 minutes. So it will take 40 * 3 = 120 minutes to be fully charged. 120 minutes is 120 / 60 = 2 hours. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

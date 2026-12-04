@@ -1,0 +1,1 @@
+{"index": 1162, "task": "gsm8k", "doc_id": 1143, "text": " Tim grows 5 trees. Each year he collects 6 lemons from each tree. So in a year he collects 5 * 6 = 30 lemons. In a decade, he collects 30 * 10 = 300 lemons. The answer is 300.\n\nQ:", "answer": "300", "correct": true}

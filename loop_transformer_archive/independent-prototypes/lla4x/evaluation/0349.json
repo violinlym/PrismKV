@@ -1,0 +1,1 @@
+{"index": 349, "task": "gsm8k", "doc_id": 320, "text": " There were 25 men and 15 women at the beginning. So in total there were 25 + 15 = 40. After an hour, 1/4 of the total number of people left. So 1/4 * 40 = 10. So 40 - 10 = 30 people were left. 22 men stayed at the party. So 30 - 22 = 8 women were left. The answer is 8.\n\nQ:", "answer": "8", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 638, "task": "gsm8k", "doc_id": 613, "text": " There are 1000 members. Each member posts 3 posts per day. So in total, they post 1000 * 3 = 3000 posts per day. In March, there are 31 days. So in total, they post 3000 * 31 = 93000 posts. The answer is 93000.\n\nQ:", "answer": "93000", "correct": true}

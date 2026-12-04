@@ -1,0 +1,1 @@
+{"index": 877, "task": "gsm8k", "doc_id": 853, "text": " There are 90 rooms. It takes 20 minutes to clean each room. So it takes 20 * 90 = 1800 minutes to clean all the rooms. One-half of the rooms is 90 / 2 = 45. It takes 20 * 45 = 900 minutes to clean 45 rooms. 900 minutes is 900 / 60 = 15 hours. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

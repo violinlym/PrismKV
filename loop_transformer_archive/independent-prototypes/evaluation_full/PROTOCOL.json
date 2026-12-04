@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "gsm8k": 1319,
+    "math500": 500,
+    "mbpp_plus": 378,
+    "humaneval": 164
+  },
+  "total_documents": 2361,
+  "total_generations": 9444,
+  "reused_generations": 256,
+  "methods": [
+    "full",
+    "fts_exact",
+    "latent_fts",
+    "conservative"
+  ],
+  "gpu_count": 8,
+  "workers_per_gpu": 4,
+  "dispatch": "Dynamic per-method file-lock queues; rebalance worker slots when a method finishes",
+  "model_revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "generation": "Unchanged BF16 eager, 4 loops, greedy, original prompts/stops and length limits",
+  "scoring": "Same numeric/math rules; correct official MBPP input deserialization, all code rescored",
+  "algorithm": "Frozen evaluation64 algorithms and calibration; no new tuning",
+  "gsm8k_source": "/home/manager/.cache/huggingface/datasets/openai___gsm8k/main/0.0.0/740312add88f781978c0658806c59bc2815b9866/gsm8k-test.arrow",
+  "gsm8k_note": "Expanded from upstream 400 to all 1319 test documents; all existing 400 prompts/golds matched exactly"
+}

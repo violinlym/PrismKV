@@ -1,0 +1,52 @@
+{
+  "state": "generating",
+  "manifest": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/manifest16k_32k.json",
+  "methods": [
+    "full",
+    "fts_exact",
+    "anchor75",
+    "anchor90"
+  ],
+  "workers": [
+    {
+      "gpu": 0,
+      "pid": 3093692,
+      "method": "full"
+    },
+    {
+      "gpu": 1,
+      "pid": 3093693,
+      "method": "fts_exact"
+    },
+    {
+      "gpu": 2,
+      "pid": 3093695,
+      "method": "anchor75"
+    },
+    {
+      "gpu": 3,
+      "pid": 3093697,
+      "method": "anchor90"
+    },
+    {
+      "gpu": 4,
+      "pid": 3093699,
+      "method": "full"
+    },
+    {
+      "gpu": 5,
+      "pid": 3093700,
+      "method": "fts_exact"
+    },
+    {
+      "gpu": 6,
+      "pid": 3093701,
+      "method": "anchor75"
+    },
+    {
+      "gpu": 7,
+      "pid": 3093702,
+      "method": "anchor90"
+    }
+  ]
+}

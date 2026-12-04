@@ -1,0 +1,67 @@
+[
+  {
+    "slot": 1,
+    "pid": 1057870,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 5,
+    "pid": 1057874,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 9,
+    "pid": 1057878,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 11,
+    "pid": 1057880,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 13,
+    "pid": 1057882,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 15,
+    "pid": 1057884,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 17,
+    "pid": 1057886,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 19,
+    "pid": 1057888,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 21,
+    "pid": 1057890,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 23,
+    "pid": 1057892,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 25,
+    "pid": 1057894,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 27,
+    "pid": 1057896,
+    "method": "trained_codec128"
+  },
+  {
+    "slot": 29,
+    "pid": 1057898,
+    "method": "trained_codec128"
+  }
+]

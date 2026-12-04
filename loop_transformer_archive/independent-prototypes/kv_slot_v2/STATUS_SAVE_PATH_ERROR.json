@@ -1,0 +1,175 @@
+{
+  "state": "error",
+  "counts": {
+    "exact_axis_trained_slots96": 3,
+    "trained_codec128": 0
+  },
+  "expected_per_method": 128,
+  "controls_reused": 256,
+  "started": 1794638253.382315,
+  "updated": 1794638293.4054933,
+  "errors": [
+    {
+      "method": "trained_codec128",
+      "exit": 1,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v2/logs/fast_eval_002_trained_codec128_gpu0.log"
+    },
+    {
+      "method": "trained_codec128",
+      "exit": 1,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v2/logs/fast_eval_014_trained_codec128_gpu3.log"
+    },
+    {
+      "method": "trained_codec128",
+      "exit": 1,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v2/logs/fast_eval_018_trained_codec128_gpu4.log"
+    },
+    {
+      "method": "trained_codec128",
+      "exit": 1,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v2/logs/fast_eval_024_trained_codec128_gpu5.log"
+    },
+    {
+      "method": "trained_codec128",
+      "exit": 1,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v2/logs/fast_eval_032_trained_codec128_gpu7.log"
+    }
+  ],
+  "workers": [
+    {
+      "slot": 0,
+      "pid": 1168054,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 2,
+      "pid": 1168056,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 3,
+      "pid": 1168057,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 4,
+      "pid": 1168058,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 5,
+      "pid": 1168059,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 6,
+      "pid": 1168060,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 7,
+      "pid": 1168061,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 8,
+      "pid": 1168062,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 9,
+      "pid": 1168063,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 10,
+      "pid": 1168064,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 11,
+      "pid": 1168065,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 12,
+      "pid": 1168066,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 14,
+      "pid": 1168068,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 15,
+      "pid": 1168069,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 16,
+      "pid": 1168070,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 18,
+      "pid": 1168072,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 19,
+      "pid": 1168073,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 20,
+      "pid": 1168074,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 21,
+      "pid": 1168075,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 22,
+      "pid": 1168076,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 24,
+      "pid": 1168078,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 25,
+      "pid": 1168079,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 26,
+      "pid": 1168080,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 27,
+      "pid": 1168081,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 28,
+      "pid": 1168082,
+      "method": "exact_axis_trained_slots96"
+    },
+    {
+      "slot": 29,
+      "pid": 1168083,
+      "method": "trained_codec128"
+    },
+    {
+      "slot": 30,
+      "pid": 1168084,
+      "method": "exact_axis_trained_slots96"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"index": 1080, "task": "gsm8k", "doc_id": 1060, "text": " There were 4 pizzas. Each pizza had 8 slices. So in total there were 4 * 8 = 32 slices. Becky ate 10 slices. Jake ate 10 - 3 = 7 slices. Silvia ate 2 * 7 = 14 slices. So in total they ate 10 + 7 + 14 = 31 slices. The answer is 31.\n\nQ:", "answer": "31", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1206, "task": "gsm8k", "doc_id": 1187, "text": " Jay can build 20 snowballs in an hour. 2 melt every 15 minutes. So in an hour, 2 * 4 = 8 snowballs melt. So Jay can build 20 - 8 = 12 snowballs in an hour. To build 60 snowballs, it will take 60 / 12 = 5 hours. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

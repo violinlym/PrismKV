@@ -1,0 +1,108 @@
+{
+  "R": 4,
+  "n_layer_samples": 3072,
+  "n_loop_layer_samples": 12288,
+  "evolution": {
+    "loops": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "cos_k_to_last": [
+      0.85541,
+      0.962689,
+      0.990813,
+      1.0
+    ],
+    "cos_v_to_last": [
+      0.652465,
+      0.875703,
+      0.966459,
+      1.0
+    ],
+    "cos_k_adj": [
+      null,
+      0.881497,
+      0.974133,
+      0.990813
+    ],
+    "cos_v_adj": [
+      null,
+      0.711106,
+      0.909533,
+      0.966459
+    ],
+    "norm_k_rel": [
+      1.021423,
+      1.00404,
+      1.000956,
+      1.0
+    ],
+    "norm_v_rel": [
+      1.102379,
+      1.020445,
+      1.007771,
+      1.0
+    ]
+  },
+  "table2_key": {
+    "avg_k": {
+      "raw_err": 0.204985,
+      "attn_weight_err": 0.47075,
+      "attn_out_err": 0.496191,
+      "norm_ratio": 0.970038
+    },
+    "first_k": {
+      "raw_err": 0.346462,
+      "attn_weight_err": 0.932163,
+      "attn_out_err": 2.337776,
+      "norm_ratio": 1.011453
+    },
+    "last_k": {
+      "raw_err": 0.214243,
+      "attn_weight_err": 0.389231,
+      "attn_out_err": 0.269302,
+      "norm_ratio": 0.99764
+    },
+    "exact_k_m1": {
+      "raw_err": 0.275113,
+      "attn_weight_err": 0.744253,
+      "attn_out_err": 2.018552,
+      "norm_ratio": 1.004343
+    },
+    "exact_k_m2": {
+      "raw_err": 0.117399,
+      "attn_weight_err": 0.057055,
+      "attn_out_err": 0.108988,
+      "norm_ratio": 0.998264
+    }
+  },
+  "table2_value": {
+    "avg_v": {
+      "raw_err": 0.36226,
+      "attn_out_err": 0.795518
+    },
+    "centroid_v": {
+      "raw_err": 0.415867,
+      "attn_out_err": 0.233768
+    },
+    "first_v": {
+      "raw_err": 0.620953,
+      "attn_out_err": 1.061358
+    },
+    "last_v": {
+      "raw_err": 0.375772,
+      "attn_out_err": 0.939971
+    },
+    "exact_v_m1": {
+      "raw_err": 0.483427,
+      "attn_out_err": 0.48708
+    }
+  },
+  "model": "ouro_2.6b_thinking",
+  "num_samples": 64,
+  "seed": 42,
+  "include_cot": true,
+  "max_seq": 512
+}

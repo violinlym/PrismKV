@@ -1,0 +1,1 @@
+{"index": 1170, "task": "gsm8k", "doc_id": 1151, "text": " Sid traveled 110 miles in 2 hours. So his speed was 110 / 2 = 55 miles per hour. Then he traveled 140 miles in 3 hours. So his speed was 140 / 3 = 46.67 miles per hour. The average speed is (55 + 46.67) / 2 = 50.83 miles per hour. The answer is 50.83.\n\nQ:", "answer": "50.83", "correct": false}

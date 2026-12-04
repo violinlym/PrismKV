@@ -1,0 +1,1 @@
+{"index": 661, "task": "gsm8k", "doc_id": 636, "text": " Julie operates the cash register twice as fast as Jewel. So if Jewel processes 50 customers, Julie processes 50 * 2 = 100. Together, they process 50 + 100 = 150 customers. If they work all days of the week, they process 150 * 7 = 1050 customers. The answer is 1050.\n\nQ:", "answer": "1050", "correct": true}

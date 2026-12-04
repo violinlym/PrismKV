@@ -1,0 +1,11 @@
+{
+  "task": "Mbpp/130",
+  "method": "conservative",
+  "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/results/conservative_pilot/010_conservative.json",
+  "source_sha256": "f1e1c185b3f3da779dc1bef399198c5ee476e8787038202572a4520032938406",
+  "scorer": "evalplus 0.3.1; HumanEval base / MBPP plus",
+  "base": "pass",
+  "plus": "pass",
+  "solution": "def max_occurrences(lst):\n    max_count = 0\n    max_item = None\n    for item in lst:\n        count = lst.count(item)\n        if count > max_count:\n            max_count = count\n            max_item = item\n    return max_item",
+  "correct": true
+}

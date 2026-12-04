@@ -1,0 +1,40 @@
+{
+  "status": "Promising representation baseline; not a novel allocation algorithm",
+  "scores": {
+    "gsm8k": "4/4",
+    "math500": "3/4",
+    "mbpp_plus": "3/4",
+    "humaneval": "1/4"
+  },
+  "full_kv_scores": {
+    "gsm8k": "4/4",
+    "math500": "2/4",
+    "mbpp_plus": "3/4",
+    "humaneval": "1/4"
+  },
+  "persistent_ratio": 0.25,
+  "limitations": [
+    "Development set of 16 only",
+    "Prior art HCache for hidden-state reconstruction",
+    "No runtime or peak-memory benefit claimed",
+    "Existing fts_exact comparator uses about 50% storage"
+  ],
+  "result_hashes": {
+    "013_latent_fts.json": "5f8a0baed4d50c0af005d54ab956332708a69d735117032d9f4be2b5fae0fb83",
+    "014_latent_fts.json": "78c09aa70117e8afb4ce9eba767abf8d3fcb2467b0a9148626d597f239409acf",
+    "002_latent_fts.json": "17dbb2b6e8739ae4c697de0ba39df87d20d7c85a52e694de6b9d25d18942b634",
+    "007_latent_fts.json": "f4e014b0cc80f14ff9aa15a6c322811dd66b126ffc6d786c521f43d21d037262",
+    "008_latent_fts.json": "1c1031ec2b8eee4583857f70693e49ce5da50596a746d2d111bb7c2b229696a5",
+    "010_latent_fts.json": "f79735bd0e2fbde3276e101ac2d5c62f0d62716147f60705fe2ba5d97a153169",
+    "009_latent_fts.json": "1d496935eb15a2bcd3686d4203487e397227d0d34db7c3a33096147b5c78cc5e",
+    "015_latent_fts.json": "c3c29a75cc049339ae95dcda9b766e227da48940120801576692b64a1cac4b54",
+    "001_latent_fts.json": "0cb20a5a920b600ed3e74091d9d5d7da989863103f109e7889dbca37448186cc",
+    "004_latent_fts.json": "0aea591e1f3fa54c2d8a63f61816e85848162bf88c8892c75593573e442bcff4",
+    "012_latent_fts.json": "61e34eea2b10330731ec4e4fff3c9526322dfc66aa570bf01f86691a11f175d3",
+    "003_latent_fts.json": "055edc6959975dc758bcaed7d0ba28ca813350e3b0d5107ae91b55fa36c908d0",
+    "000_latent_fts.json": "d6854a15365f398ccc5ad2ef9cc852a536f08a786e49ffb1d0c43995030c4191",
+    "006_latent_fts.json": "383ba48b80039bac6da22342007162e4b0a29d63902cbc4acf988feadde6383e",
+    "011_latent_fts.json": "5f8f7fa0149bd6388777971b5588ba8ed78cf99589042a4d3af47b186571695d",
+    "005_latent_fts.json": "edc424c8714f3d075916e65cdeb0009d9c5cebd6cd2bcad889693bb6ff82c873"
+  }
+}

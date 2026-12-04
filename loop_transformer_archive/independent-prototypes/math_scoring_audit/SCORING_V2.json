@@ -1,0 +1,13 @@
+{
+  "scope": "conservative normalization and extraction correction; identical rules for baselines and all candidates; no generation rerun",
+  "files": {
+    "scorer_v2.py": "68b0598e4e65d74427fd3d695dbfbab78f28b4251b429339874e737b29342479",
+    "audit_all.py": "bc083843a44093319bde46cb295c385eaddda0ef026befc40aabc162e31843be"
+  },
+  "legacy_helper_sha256": "008195b62fc1ab3aeb5497a459f1320c363edda84859b9e6fb5ff70ff3daa378",
+  "limitations": [
+    "not a general symbolic equivalence engine",
+    "existing legacy equivalence fallback retained",
+    "running candidate only receives a complete comparison after all64 math outputs exist"
+  ]
+}

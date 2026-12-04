@@ -1,0 +1,1 @@
+{"index": 1208, "task": "gsm8k", "doc_id": 1189, "text": " Doxa ate 1 slice. Her sister ate 1 more than her, so she ate 1 + 1 = 2 slices. Her brother ate 1 more than her sister, so he ate 2 + 1 = 3 slices. In total, they ate 1 + 2 + 3 = 6 slices. The answer is 6.\n\nQ:", "answer": "6", "correct": true}

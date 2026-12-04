@@ -1,0 +1,1 @@
+{"index": 607, "task": "gsm8k", "doc_id": 581, "text": " The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So in total, it will take 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. 3 hours and 35 minutes = 3 * 60 + 35 = 180 + 35 = 215 minutes. The answer is 215.\n\nQ:", "answer": "215", "correct": true}

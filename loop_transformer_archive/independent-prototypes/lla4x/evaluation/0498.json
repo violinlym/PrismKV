@@ -1,0 +1,1 @@
+{"index": 498, "task": "gsm8k", "doc_id": 469, "text": " Mary has 6 jars of sprinkles. Each jar can decorate 8 cupcakes. So in total she has 6 * 8 = 48 cupcakes. Each pan holds 12 cupcakes. So she needs 48 / 12 = 4 pans. The answer is 4.\n\nQ:", "answer": "4", "correct": true}

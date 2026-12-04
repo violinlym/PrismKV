@@ -1,0 +1,1 @@
+{"index": 777, "task": "gsm8k", "doc_id": 753, "text": " Jeff sent 8 dozen glasses and 4 dozen plates. 1 dozen = 12. So 8 dozen = 8 * 12 = 96. 4 dozen = 4 * 12 = 48. So in total he sent 96 + 48 = 144. 10 glasses were broken. 6 plates were broken. So 144 - 10 - 6 = 128. The answer is 128.\n\nQ:", "answer": "128", "correct": true}

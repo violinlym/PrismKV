@@ -1,0 +1,90 @@
+{
+  "state": "generating",
+  "updated": 1794713245.0058315,
+  "errors": [],
+  "workers": [
+    {
+      "gpu": 6,
+      "pid": 2194950,
+      "suite": "ruler",
+      "method": "anchor75"
+    },
+    {
+      "gpu": 0,
+      "pid": 2304323,
+      "suite": "ruler",
+      "method": "full"
+    },
+    {
+      "gpu": 4,
+      "pid": 2317358,
+      "suite": "ruler",
+      "method": "full"
+    },
+    {
+      "gpu": 1,
+      "pid": 2955391,
+      "suite": "ruler",
+      "method": "full"
+    },
+    {
+      "gpu": 5,
+      "pid": 2974939,
+      "suite": "ruler",
+      "method": "full"
+    },
+    {
+      "gpu": 7,
+      "pid": 3081474,
+      "suite": "ruler",
+      "method": "full"
+    },
+    {
+      "gpu": 3,
+      "pid": 3085897,
+      "suite": "ruler",
+      "method": "full"
+    },
+    {
+      "gpu": 2,
+      "pid": 3088415,
+      "suite": "ruler",
+      "method": "full"
+    }
+  ],
+  "counts": {
+    "('longbench', 'full')": [
+      64,
+      64
+    ],
+    "('longbench', 'fts_exact')": [
+      64,
+      64
+    ],
+    "('longbench', 'anchor75')": [
+      64,
+      64
+    ],
+    "('longbench', 'anchor90')": [
+      64,
+      64
+    ],
+    "('ruler', 'full')": [
+      192,
+      112
+    ],
+    "('ruler', 'fts_exact')": [
+      192,
+      192
+    ],
+    "('ruler', 'anchor75')": [
+      192,
+      191
+    ],
+    "('ruler', 'anchor90')": [
+      192,
+      192
+    ]
+  },
+  "ruler_preparation": "complete"
+}

@@ -1,0 +1,1 @@
+{"index": 1053, "task": "gsm8k", "doc_id": 1031, "text": " There are 6000 seats in the Fine Arts Center. 950 seats are for graduates and 300 seats are for faculty. So there are 6000 - 950 - 300 = 4750 seats left. If the tickets are split equally, each graduate would receive 4750 / 950 = 5. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

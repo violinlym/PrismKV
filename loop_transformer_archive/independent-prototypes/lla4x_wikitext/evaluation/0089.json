@@ -1,0 +1,1 @@
+{"index": 89, "task": "gsm8k", "doc_id": 57, "text": " The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. So the truck can carry 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds. So the truck can carry 1245 / 15 = 83 boxes. The answer is 83.\n\nQ:", "answer": "83", "correct": true}

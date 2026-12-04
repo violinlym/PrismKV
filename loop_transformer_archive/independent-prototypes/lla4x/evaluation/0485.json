@@ -1,0 +1,1 @@
+{"index": 485, "task": "gsm8k", "doc_id": 456, "text": " There are 15 red cards. 60% more green cards means 15 * 1.6 = 24 green cards. Yellow cards are as many as the sum of red and green cards, which is 15 + 24 = 39. The total number of cards is 15 + 24 + 39 = 78. The answer is 78.\n\nQ:", "answer": "78", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1318, "task": "gsm8k", "doc_id": 1302, "text": " Matthew has 12 unique toy soldiers. He wants to sell them for a fair price. He found a buyer who is willing to pay for half his collection $5 per toy, and for the other half $7 per toy. So he would earn 12 / 2 * 5 + 12 / 2 * 7 = 6 * 5 + 6 * 7 = 30 + 42 = 72. The answer is 72.\n\nQ:", "answer": "72", "correct": true}

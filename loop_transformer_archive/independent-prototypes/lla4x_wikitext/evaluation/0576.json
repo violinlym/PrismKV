@@ -1,0 +1,1 @@
+{"index": 576, "task": "gsm8k", "doc_id": 549, "text": " James's play set has 80 toys. Jonathan's play set is 5 times larger, so it has 80 * 5 = 400 toys. Jonathan needs 2 more toys than he already has to have 400 toys. So he has 400 - 2 = 398 toys. The answer is 398.\n\nQ:", "answer": "398", "correct": true}

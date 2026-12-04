@@ -1,0 +1,1 @@
+{"index": 473, "task": "gsm8k", "doc_id": 444, "text": " Movie C was 1.25 hours. 1.25 hours = 75 minutes. Movie B was 5 minutes longer than Movie C. So Movie B was 75 + 5 = 80 minutes. Movie A was one-fourth the length of Movie B. So Movie A was 80 / 4 = 20 minutes. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

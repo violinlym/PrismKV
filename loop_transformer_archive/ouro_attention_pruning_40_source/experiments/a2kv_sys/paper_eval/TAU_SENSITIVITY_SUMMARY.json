@@ -1,0 +1,798 @@
+{
+  "rows_50": [
+    {
+      "arm": "head_a2kv_50_noa1",
+      "label": "No-A1 (tau=None)",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 159,
+          "score": 79.5,
+          "prefill_live_pct": 100.0,
+          "end_live_pct": 100.0
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 132,
+          "score": 66.0,
+          "prefill_live_pct": 100.0,
+          "end_live_pct": 100.0
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 45.42307692307692,
+          "tasks": {
+            "cwe": 3.0,
+            "fwe": 0.0,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 0.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 90.0,
+            "niah_multivalue": 97.5,
+            "niah_single_1": 100.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 20.0,
+            "qa_1": 20.0,
+            "qa_2": 60.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 100.0,
+          "end_live_pct": 100.0
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 24.197142857142858,
+          "tasks": {
+            "2wikimqa": 19.53,
+            "dureader": 13.69,
+            "gov_report": 30.97,
+            "hotpotqa": 36.51,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 16.61,
+            "multifieldqa_en": 2.84,
+            "multifieldqa_zh": 24.69,
+            "musique": 2.9,
+            "narrativeqa": 2.57,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 0.0,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 8.89,
+            "qmsum": 13.98,
+            "repobench-p": 47.0,
+            "samsum": 36.31,
+            "trec": 66.67,
+            "triviaqa": 80.0,
+            "vcsum": 4.98
+          },
+          "prefill_live_pct": 100.0,
+          "end_live_pct": 100.0
+        }
+      },
+      "complete": true,
+      "short_mean": 72.75,
+      "long_mean": 34.81,
+      "macro_4ds": 53.78,
+      "long_live_pct": 100.0
+    },
+    {
+      "arm": "head_a2kv_50_t99",
+      "label": "tau=0.99",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 153,
+          "score": 76.5,
+          "prefill_live_pct": 86.36,
+          "end_live_pct": 86.67
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 138,
+          "score": 69.0,
+          "prefill_live_pct": 84.26,
+          "end_live_pct": 81.48
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 49.69230769230769,
+          "tasks": {
+            "cwe": 1.0,
+            "fwe": 0.0,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 30.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 92.5,
+            "niah_multivalue": 92.5,
+            "niah_single_1": 100.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 100.0,
+            "qa_1": 10.0,
+            "qa_2": 20.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 56.61,
+          "end_live_pct": 50.57
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 25.70714285714286,
+          "tasks": {
+            "2wikimqa": 19.53,
+            "dureader": 12.38,
+            "gov_report": 30.24,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 16.86,
+            "multifieldqa_en": 15.34,
+            "multifieldqa_zh": 12.09,
+            "musique": 3.03,
+            "narrativeqa": 1.83,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 0.0,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 11.05,
+            "qmsum": 14.51,
+            "repobench-p": 48.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 100.0,
+            "vcsum": 15.13
+          },
+          "prefill_live_pct": 52.31,
+          "end_live_pct": 47.17
+        }
+      },
+      "complete": true,
+      "short_mean": 72.75,
+      "long_mean": 37.7,
+      "macro_4ds": 55.22,
+      "long_live_pct": 54.5
+    },
+    {
+      "arm": "head_a2kv_50_t98",
+      "label": "tau=0.98",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 150,
+          "score": 75.0,
+          "prefill_live_pct": 78.71,
+          "end_live_pct": 79.21
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 128,
+          "score": 64.0,
+          "prefill_live_pct": 75.81,
+          "end_live_pct": 72.09
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 48.34615384615385,
+          "tasks": {
+            "cwe": 1.0,
+            "fwe": 0.0,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 30.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 92.5,
+            "niah_multivalue": 95.0,
+            "niah_single_1": 80.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 100.0,
+            "qa_1": 10.0,
+            "qa_2": 20.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 43.48,
+          "end_live_pct": 37.46
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 25.97,
+          "tasks": {
+            "2wikimqa": 16.57,
+            "dureader": 11.83,
+            "gov_report": 28.66,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 16.67,
+            "multifieldqa_en": 15.26,
+            "multifieldqa_zh": 12.09,
+            "musique": 2.9,
+            "narrativeqa": 2.5,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 0.0,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 12.32,
+            "qmsum": 12.58,
+            "repobench-p": 58.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 100.0,
+            "vcsum": 16.13
+          },
+          "prefill_live_pct": 38.42,
+          "end_live_pct": 33.54
+        }
+      },
+      "complete": true,
+      "short_mean": 69.5,
+      "long_mean": 37.16,
+      "macro_4ds": 53.33,
+      "long_live_pct": 41.0
+    },
+    {
+      "arm": "head_a2kv_50_t97",
+      "label": "tau=0.97",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 138,
+          "score": 69.0,
+          "prefill_live_pct": 72.75,
+          "end_live_pct": 73.55
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 114,
+          "score": 57.0,
+          "prefill_live_pct": 69.62,
+          "end_live_pct": 65.55
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 47.57692307692308,
+          "tasks": {
+            "cwe": 1.0,
+            "fwe": 0.0,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 30.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 92.5,
+            "niah_multivalue": 95.0,
+            "niah_single_1": 80.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 90.0,
+            "qa_1": 10.0,
+            "qa_2": 20.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 35.61,
+          "end_live_pct": 29.97
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 24.59,
+          "tasks": {
+            "2wikimqa": 26.09,
+            "dureader": 13.05,
+            "gov_report": 29.07,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 15.02,
+            "multifieldqa_en": 15.17,
+            "multifieldqa_zh": 12.09,
+            "musique": 2.9,
+            "narrativeqa": 2.5,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 0.0,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 8.8,
+            "qmsum": 11.14,
+            "repobench-p": 48.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 80.0,
+            "vcsum": 12.7
+          },
+          "prefill_live_pct": 30.59,
+          "end_live_pct": 26.2
+        }
+      },
+      "complete": true,
+      "short_mean": 63.0,
+      "long_mean": 36.08,
+      "macro_4ds": 49.54,
+      "long_live_pct": 33.1
+    },
+    {
+      "arm": "head_a2kv_50_t95",
+      "label": "tau=0.95",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 131,
+          "score": 65.5,
+          "prefill_live_pct": 63.71,
+          "end_live_pct": 64.87
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 81,
+          "score": 40.5,
+          "prefill_live_pct": 60.66,
+          "end_live_pct": 56.34
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 50.794615384615376,
+          "tasks": {
+            "cwe": 7.0,
+            "fwe": 13.33,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 20.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 95.0,
+            "niah_multivalue": 95.0,
+            "niah_single_1": 70.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 90.0,
+            "qa_1": 20.0,
+            "qa_2": 50.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 26.23,
+          "end_live_pct": 20.67
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 26.026190476190475,
+          "tasks": {
+            "2wikimqa": 21.65,
+            "dureader": 13.89,
+            "gov_report": 25.89,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 11.7,
+            "multifieldqa_en": 15.25,
+            "multifieldqa_zh": 12.09,
+            "musique": 2.9,
+            "narrativeqa": 1.22,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 33.33,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 12.5,
+            "qmsum": 12.14,
+            "repobench-p": 48.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 80.0,
+            "vcsum": 16.13
+          },
+          "prefill_live_pct": 21.87,
+          "end_live_pct": 18.5
+        }
+      },
+      "complete": true,
+      "short_mean": 53.0,
+      "long_mean": 38.41,
+      "macro_4ds": 45.71,
+      "long_live_pct": 24.1
+    }
+  ],
+  "rows_75": [
+    {
+      "arm": "head_a2kv_75_t99",
+      "label": "tau=0.99",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 143,
+          "score": 71.5,
+          "prefill_live_pct": 86.36,
+          "end_live_pct": 86.64
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 117,
+          "score": 58.5,
+          "prefill_live_pct": 84.26,
+          "end_live_pct": 81.88
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 39.42307692307692,
+          "tasks": {
+            "cwe": 5.0,
+            "fwe": 0.0,
+            "niah_multikey_1": 90.0,
+            "niah_multikey_2": 0.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 92.5,
+            "niah_multivalue": 95.0,
+            "niah_single_1": 90.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 0.0,
+            "qa_1": 10.0,
+            "qa_2": 30.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 56.61,
+          "end_live_pct": 51.09
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 23.049523809523812,
+          "tasks": {
+            "2wikimqa": 19.53,
+            "dureader": 14.06,
+            "gov_report": 29.32,
+            "hotpotqa": 22.22,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 12.68,
+            "multifieldqa_en": 2.84,
+            "multifieldqa_zh": 22.22,
+            "musique": 2.9,
+            "narrativeqa": 2.65,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 0.0,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 0.0,
+            "qmsum": 4.15,
+            "repobench-p": 48.33,
+            "samsum": 33.65,
+            "trec": 66.67,
+            "triviaqa": 100.0,
+            "vcsum": 2.82
+          },
+          "prefill_live_pct": 52.31,
+          "end_live_pct": 46.98
+        }
+      },
+      "complete": true,
+      "short_mean": 65.0,
+      "long_mean": 31.24,
+      "macro_4ds": 48.12,
+      "long_live_pct": 54.5
+    },
+    {
+      "arm": "head_a2kv_75_t98",
+      "label": "tau=0.98",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 140,
+          "score": 70.0,
+          "prefill_live_pct": 78.71,
+          "end_live_pct": 79.23
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 115,
+          "score": 57.5,
+          "prefill_live_pct": 75.81,
+          "end_live_pct": 72.59
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 47.84615384615385,
+          "tasks": {
+            "cwe": 2.0,
+            "fwe": 0.0,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 20.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 92.5,
+            "niah_multivalue": 97.5,
+            "niah_single_1": 90.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 90.0,
+            "qa_1": 10.0,
+            "qa_2": 20.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 43.48,
+          "end_live_pct": 36.96
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 25.85904761904762,
+          "tasks": {
+            "2wikimqa": 25.81,
+            "dureader": 12.76,
+            "gov_report": 28.34,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 16.67,
+            "multifieldqa_en": 15.17,
+            "multifieldqa_zh": 12.09,
+            "musique": 2.9,
+            "narrativeqa": 2.49,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 0.0,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 12.32,
+            "qmsum": 11.33,
+            "repobench-p": 48.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 100.0,
+            "vcsum": 15.3
+          },
+          "prefill_live_pct": 38.42,
+          "end_live_pct": 33.5
+        }
+      },
+      "complete": true,
+      "short_mean": 63.75,
+      "long_mean": 36.85,
+      "macro_4ds": 50.3,
+      "long_live_pct": 41.0
+    },
+    {
+      "arm": "head_a2kv_75_t97",
+      "label": "tau=0.97",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 129,
+          "score": 64.5,
+          "prefill_live_pct": 72.75,
+          "end_live_pct": 73.49
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 98,
+          "score": 49.0,
+          "prefill_live_pct": 69.62,
+          "end_live_pct": 66.02
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 48.07692307692308,
+          "tasks": {
+            "cwe": 5.0,
+            "fwe": 0.0,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 20.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 92.5,
+            "niah_multivalue": 97.5,
+            "niah_single_1": 80.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 90.0,
+            "qa_1": 10.0,
+            "qa_2": 30.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 35.61,
+          "end_live_pct": 28.89
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 24.60238095238095,
+          "tasks": {
+            "2wikimqa": 26.09,
+            "dureader": 11.17,
+            "gov_report": 28.67,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 16.42,
+            "multifieldqa_en": 15.01,
+            "multifieldqa_zh": 12.09,
+            "musique": 2.9,
+            "narrativeqa": 2.5,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 0.0,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 10.03,
+            "qmsum": 11.66,
+            "repobench-p": 48.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 80.0,
+            "vcsum": 12.25
+          },
+          "prefill_live_pct": 30.59,
+          "end_live_pct": 26.26
+        }
+      },
+      "complete": true,
+      "short_mean": 56.75,
+      "long_mean": 36.34,
+      "macro_4ds": 46.54,
+      "long_live_pct": 33.1
+    },
+    {
+      "arm": "head_a2kv_75_t95",
+      "label": "tau=0.95",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 122,
+          "score": 61.0,
+          "prefill_live_pct": 63.71,
+          "end_live_pct": 64.84
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 73,
+          "score": 36.5,
+          "prefill_live_pct": 60.66,
+          "end_live_pct": 56.5
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 50.02538461538461,
+          "tasks": {
+            "cwe": 7.0,
+            "fwe": 13.33,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 10.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 95.0,
+            "niah_multivalue": 95.0,
+            "niah_single_1": 70.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 90.0,
+            "qa_1": 20.0,
+            "qa_2": 50.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 26.23,
+          "end_live_pct": 20.31
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 25.80857142857143,
+          "tasks": {
+            "2wikimqa": 21.65,
+            "dureader": 13.78,
+            "gov_report": 25.64,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 66.67,
+            "multi_news": 10.76,
+            "multifieldqa_en": 15.41,
+            "multifieldqa_zh": 12.09,
+            "musique": 2.9,
+            "narrativeqa": 1.22,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 33.33,
+            "passage_retrieval_zh": 33.33,
+            "qasper": 12.79,
+            "qmsum": 13.08,
+            "repobench-p": 48.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 80.0,
+            "vcsum": 11.47
+          },
+          "prefill_live_pct": 21.87,
+          "end_live_pct": 18.4
+        }
+      },
+      "complete": true,
+      "short_mean": 48.75,
+      "long_mean": 37.92,
+      "macro_4ds": 43.33,
+      "long_live_pct": 24.1
+    },
+    {
+      "arm": "head_a2kv_75_t90",
+      "label": "tau=0.90",
+      "datasets": {
+        "gsm8k": {
+          "done": 200,
+          "total": 200,
+          "correct": 108,
+          "score": 54.0,
+          "prefill_live_pct": 49.49,
+          "end_live_pct": 51.15
+        },
+        "math500": {
+          "done": 200,
+          "total": 200,
+          "correct": 39,
+          "score": 19.5,
+          "prefill_live_pct": 47.5,
+          "end_live_pct": 43.33
+        },
+        "ruler16k": {
+          "done": 130,
+          "total": 130,
+          "score": 50.23076923076923,
+          "tasks": {
+            "cwe": 3.0,
+            "fwe": 20.0,
+            "niah_multikey_1": 100.0,
+            "niah_multikey_2": 20.0,
+            "niah_multikey_3": 0.0,
+            "niah_multiquery": 92.5,
+            "niah_multivalue": 77.5,
+            "niah_single_1": 90.0,
+            "niah_single_2": 100.0,
+            "niah_single_3": 80.0,
+            "qa_1": 20.0,
+            "qa_2": 50.0,
+            "vt": 0.0
+          },
+          "prefill_live_pct": 15.29,
+          "end_live_pct": 11.3
+        },
+        "longbench": {
+          "done": 64,
+          "total": 64,
+          "score": 22.82857142857143,
+          "tasks": {
+            "2wikimqa": 31.17,
+            "dureader": 11.9,
+            "gov_report": 21.31,
+            "hotpotqa": 40.4,
+            "lcc": 0.0,
+            "lsht": 33.33,
+            "multi_news": 11.19,
+            "multifieldqa_en": 20.67,
+            "multifieldqa_zh": 12.09,
+            "musique": 2.9,
+            "narrativeqa": 1.55,
+            "passage_count": 0.0,
+            "passage_retrieval_en": 33.33,
+            "passage_retrieval_zh": 0.0,
+            "qasper": 9.08,
+            "qmsum": 13.43,
+            "repobench-p": 48.33,
+            "samsum": 32.46,
+            "trec": 66.67,
+            "triviaqa": 80.0,
+            "vcsum": 9.59
+          },
+          "prefill_live_pct": 12.66,
+          "end_live_pct": 10.88
+        }
+      },
+      "complete": true,
+      "short_mean": 36.75,
+      "long_mean": 36.53,
+      "macro_4ds": 36.64,
+      "long_live_pct": 14.0
+    }
+  ],
+  "best_50": "head_a2kv_50_t99",
+  "best_75": "head_a2kv_75_t98"
+}

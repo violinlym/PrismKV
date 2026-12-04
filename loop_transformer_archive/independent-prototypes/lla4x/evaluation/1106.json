@@ -1,0 +1,1 @@
+{"index": 1106, "task": "gsm8k", "doc_id": 1086, "text": " Marcel sold 300 bikes in total. 50% of them were Trekking bikes. 15% were BMX bikes. The rest were MTB bikes. So 300 * 50% = 150. 300 * 15% = 45. 300 - 150 - 45 = 105. The answer is 105.\n\nQ:", "answer": "105", "correct": false}

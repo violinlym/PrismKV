@@ -1,0 +1,56 @@
+{
+  "state": "running",
+  "started": 1794755812.9152048,
+  "upstream_commit": "80bb33d75f4f2007f785c394e4046f0c16310187",
+  "method": "snapkv_d",
+  "window_policy": "budget-aware",
+  "loop_policy": "bound",
+  "compressions": [
+    40,
+    50
+  ],
+  "items_per_group": 1819,
+  "workers": [
+    {
+      "gpu": 0,
+      "pid": 4084133,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu0.log"
+    },
+    {
+      "gpu": 1,
+      "pid": 4084134,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu1.log"
+    },
+    {
+      "gpu": 2,
+      "pid": 4084135,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu2.log"
+    },
+    {
+      "gpu": 3,
+      "pid": 4084136,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu3.log"
+    },
+    {
+      "gpu": 4,
+      "pid": 4084137,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu4.log"
+    },
+    {
+      "gpu": 5,
+      "pid": 4084138,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu5.log"
+    },
+    {
+      "gpu": 6,
+      "pid": 4084139,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu6.log"
+    },
+    {
+      "gpu": 7,
+      "pid": 4084140,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/motivation_snapkv_d_80bb33d/logs/snapkv_budget_aware_gpu7.log"
+    }
+  ],
+  "previous_snapkv_results": "invalid setup, excluded"
+}

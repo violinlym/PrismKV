@@ -1,0 +1,1 @@
+{"index": 780, "task": "gsm8k", "doc_id": 756, "text": " There are 33 people on the council. Let x be the number of people against the regulation. Then 2x is the number of people in favor. x + 2x = 33. 3x = 33. x = 11. 2x = 22. The answer is 22.\n\nQ:", "answer": "22", "correct": true}

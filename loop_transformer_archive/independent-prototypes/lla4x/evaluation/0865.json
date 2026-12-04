@@ -1,0 +1,1 @@
+{"index": 865, "task": "gsm8k", "doc_id": 841, "text": " Gabriel wants to buy a car for $10000 and a phone for $800. So he needs $10000 + $800 = $10800. He has $5000 from working on weekends and his brother gave him $200. So he has $5000 + $200 = $5200. He still needs $10800 - $5200 = $5600. The answer is $5600.\n\nQ:", "answer": "5600", "correct": true}

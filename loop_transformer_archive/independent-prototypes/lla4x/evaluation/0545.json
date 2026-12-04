@@ -1,0 +1,1 @@
+{"index": 545, "task": "gsm8k", "doc_id": 516, "text": " Joe throws 25 punches per minute. A fight lasts 5 rounds of 3 minutes. So in total the fight lasts 5 * 3 = 15 minutes. Joe throws 25 * 15 = 375 punches. The answer is 375.\n\nQ:", "answer": "375", "correct": true}

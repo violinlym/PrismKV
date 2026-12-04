@@ -1,0 +1,1 @@
+{"index": 445, "task": "gsm8k", "doc_id": 416, "text": " Let's assume there are x camels and y dromedaries. We know that x + y = 180 (since each animal has one head) and 2x + y = 304 (since camels have two humps and dromedaries have one hump). We can solve this system of equations to find the number of dromedaries.\n\nQ:", "answer": "None", "correct": false}

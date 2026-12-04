@@ -1,0 +1,1 @@
+{"index": 1229, "task": "gsm8k", "doc_id": 1211, "text": " For one dose, Saanvi had to combine 14 mL of one medicine with 3 times that amount of the second medicine. So in total she had 14 + 3 * 14 = 14 + 42 = 56 mL. For 8 doses, she would have 56 * 8 = 448 mL. The answer is 448.\n\nQ:", "answer": "448", "correct": true}

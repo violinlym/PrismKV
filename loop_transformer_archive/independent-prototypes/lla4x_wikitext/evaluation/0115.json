@@ -1,0 +1,1 @@
+{"index": 115, "task": "gsm8k", "doc_id": 83, "text": " There are 3 rose bushes. Each rose bush has 25 roses. So there are 3 * 25 = 75 roses. Each rose has 8 thorns. So there are 75 * 8 = 600 thorns. The answer is 600.\n\nQ:", "answer": "600", "correct": true}

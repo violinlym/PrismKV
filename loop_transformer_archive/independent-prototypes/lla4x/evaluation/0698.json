@@ -1,0 +1,1 @@
+{"index": 698, "task": "gsm8k", "doc_id": 673, "text": " Let's say Sally has x books. Then Janey has 2x + 3 books. Since Janey has 21 books, 2x + 3 = 21. 2x = 21 - 3 = 18. x = 18 / 2 = 9. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

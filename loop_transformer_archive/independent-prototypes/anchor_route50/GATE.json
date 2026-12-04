@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "correct": 128,
+    "diagnostic_correct": 138
+  },
+  "candidates": [
+    {
+      "method": "anchor50",
+      "totals": {
+        "correct": 123,
+        "diagnostic_correct": 134
+      },
+      "promising": false
+    }
+  ],
+  "criterion": "Strict and diagnostic totals both exceed same-64 FTS; screening only, not statistical significance"
+}

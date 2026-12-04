@@ -1,0 +1,1 @@
+{"index": 1043, "task": "gsm8k", "doc_id": 1020, "text": " John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. So he picks 4 * 3 = 12 bananas on Friday. In total, John has 4 + 6 + 12 = 22 bananas. The answer is 22.\n\nQ:", "answer": "22", "correct": true}

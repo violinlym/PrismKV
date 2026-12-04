@@ -1,0 +1,114 @@
+{
+  "gsm8k": {
+    "tau95": {
+      "threshold": 0.95,
+      "payload_cap": 0.3461,
+      "total": 1319,
+      "correct": 895,
+      "accuracy": 0.6785443517816527,
+      "mean_final_payload": 0.3460937491759019,
+      "mean_final_root_coverage": 0.7958442294057224
+    },
+    "tau96": {
+      "threshold": 0.96,
+      "payload_cap": 0.3461,
+      "total": 1319,
+      "correct": 928,
+      "accuracy": 0.7035633055344959,
+      "mean_final_payload": 0.34609385110702967,
+      "mean_final_root_coverage": 0.8277374330977799
+    },
+    "tau97": {
+      "threshold": 0.97,
+      "payload_cap": 0.3461,
+      "total": 1319,
+      "correct": 961,
+      "accuracy": 0.7285822592873389,
+      "mean_final_payload": 0.3460937911943276,
+      "mean_final_root_coverage": 0.8634641936922682
+    },
+    "tau98": {
+      "threshold": 0.98,
+      "payload_cap": 0.3461,
+      "total": 1319,
+      "correct": 958,
+      "accuracy": 0.7263078089461713,
+      "mean_final_payload": 0.3460938841340789,
+      "mean_final_root_coverage": 0.9031552709573233
+    },
+    "tau99": {
+      "threshold": 0.99,
+      "payload_cap": 0.3461,
+      "total": 1319,
+      "correct": 988,
+      "accuracy": 0.7490523123578469,
+      "mean_final_payload": 0.34609386856593183,
+      "mean_final_root_coverage": 0.9461822983024168
+    },
+    "tau100": {
+      "threshold": 1.0,
+      "payload_cap": 0.3461,
+      "total": 1319,
+      "correct": 987,
+      "accuracy": 0.7482941622441244,
+      "mean_final_payload": 0.3460938377227915,
+      "mean_final_root_coverage": 1.0
+    }
+  },
+  "math500": {
+    "tau95": {
+      "threshold": 0.95,
+      "payload_cap": 0.3515,
+      "total": 500,
+      "correct": 205,
+      "accuracy": 0.41,
+      "mean_final_payload": 0.35149592975644356,
+      "mean_final_root_coverage": 0.7338865081400192
+    },
+    "tau96": {
+      "threshold": 0.96,
+      "payload_cap": 0.3515,
+      "total": 500,
+      "correct": 239,
+      "accuracy": 0.478,
+      "mean_final_payload": 0.35149542025319763,
+      "mean_final_root_coverage": 0.7749921237456245
+    },
+    "tau97": {
+      "threshold": 0.97,
+      "payload_cap": 0.3515,
+      "total": 500,
+      "correct": 270,
+      "accuracy": 0.54,
+      "mean_final_payload": 0.35149566590359554,
+      "mean_final_root_coverage": 0.8198600608611
+    },
+    "tau98": {
+      "threshold": 0.98,
+      "payload_cap": 0.3515,
+      "total": 500,
+      "correct": 287,
+      "accuracy": 0.574,
+      "mean_final_payload": 0.3514959782832931,
+      "mean_final_root_coverage": 0.8699806225783995
+    },
+    "tau99": {
+      "threshold": 0.99,
+      "payload_cap": 0.3515,
+      "total": 500,
+      "correct": 314,
+      "accuracy": 0.628,
+      "mean_final_payload": 0.35149586834808666,
+      "mean_final_root_coverage": 0.9270307282582305
+    },
+    "tau100": {
+      "threshold": 1.0,
+      "payload_cap": 0.3515,
+      "total": 500,
+      "correct": 324,
+      "accuracy": 0.648,
+      "mean_final_payload": 0.351495942987675,
+      "mean_final_root_coverage": 1.0
+    }
+  }
+}

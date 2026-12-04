@@ -1,0 +1,25 @@
+{
+  "status": "hypotheses, not validated",
+  "budget": "All persistent payload, scales, indices, maps <= 0.25 * full loop KV bytes; report prefill peaks and scratch separately",
+  "hypotheses": [
+    {
+      "name": "anchor-exception",
+      "representation": "Every token has quantized K and V anchor; independent sparse loop-specific K/V residual exceptions",
+      "allocation": "Marginal attention output distortion reduction per actual byte, across layer/head/token/loop; K uses query-weighted logit error, V uses attention-weighted value error",
+      "approximation": "Sign random projection screens version similarity, with norm correction; exact local error checks near allocation boundary. Sample benefit threshold followed by exact budget repair. Never drop base token access."
+    },
+    {
+      "name": "loop-predictive-residual",
+      "representation": "Per-layer/head affine transport from anchor to each loop, quantized residual blocks only for poorly predicted positions",
+      "allocation": "Predictor parameters count against cache budget; fit on calibration only; causal online residuals",
+      "risk": "Cross-loop K geometry, RoPE compatibility, extra reconstruct compute"
+    },
+    {
+      "name": "mixed-precision-versions",
+      "representation": "All loop versions at low precision with selective precision upgrades",
+      "purpose": "Strong matched-byte control isolates version allocation benefits from quantization alone"
+    }
+  ],
+  "evaluation": "Freeze seeded stratified pilot and held-out confirmation; same prompts decoding and token lengths; Full KV, FTS, single-slot, quantization-only, candidate ablations; no answer-based allocation; paired correctness, confidence intervals, actual storage bytes and overhead",
+  "hardware_opportunities": "Sparse exception streams, bitwise screening, bucket benefit thresholds, independent K/V loads; no performance claim from emulated decompression"
+}

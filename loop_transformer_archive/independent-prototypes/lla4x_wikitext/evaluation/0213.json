@@ -1,0 +1,1 @@
+{"index": 213, "task": "gsm8k", "doc_id": 183, "text": " The first team will run the race in 55 seconds each, so 55 x 4 = 220 seconds. The second team will run the race in 60, 57, 54, and 51 seconds, so 60 + 57 + 54 + 51 = 222 seconds. The first team will win by 222 - 220 = 2 seconds. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

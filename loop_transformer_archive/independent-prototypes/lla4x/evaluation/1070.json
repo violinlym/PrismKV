@@ -1,0 +1,1 @@
+{"index": 1070, "task": "gsm8k", "doc_id": 1049, "text": " There are 50 books in total. Half of them are written in English. So 50 / 2 = 25. 10% of them are written in German. 10% of 50 = 5. So 50 - 25 - 5 = 20. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

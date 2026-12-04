@@ -1,0 +1,1 @@
+{"index": 935, "task": "gsm8k", "doc_id": 912, "text": " John drinks a bottle of water every half hour. 45 minutes is 3 half hours. So he drinks 3 bottles of water. An extreme sudoku takes 4 times that long. 4 * 45 = 180 minutes. 180 minutes is 30 half hours. So he drinks 30 bottles of water. The answer is 30.\n\nQ:", "answer": "30", "correct": false}

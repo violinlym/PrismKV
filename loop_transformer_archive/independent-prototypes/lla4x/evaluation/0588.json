@@ -1,0 +1,1 @@
+{"index": 588, "task": "gsm8k", "doc_id": 561, "text": " Mark weighs 150 pounds. Susan weighs 20 pounds less than Mark. So Susan weighs 150 - 20 = 130 pounds. Bob weighs twice as much as Susan. So Bob weighs 130 * 2 = 260 pounds. The average weight of the 3 friends is (150 + 130 + 260) / 3 = 540 / 3 = 180. The answer is 180.\n\nQ:", "answer": "180", "correct": true}

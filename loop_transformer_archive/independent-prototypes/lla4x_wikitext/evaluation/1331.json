@@ -1,0 +1,1 @@
+{"index": 1331, "task": "gsm8k", "doc_id": 1315, "text": " Ana peels 3 minutes per orange. Jane peels 4 minutes per orange. In 60 minutes, Ana will have peeled 60 / 3 = 20 oranges. Jane will have peeled 60 / 4 = 15 oranges. So Ana will have peeled 20 - 15 = 5 more oranges than Jane. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

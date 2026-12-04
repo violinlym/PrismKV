@@ -1,0 +1,1 @@
+{"index": 531, "task": "gsm8k", "doc_id": 502, "text": " Cherrie wants to buy gifts for 5 friends. 2 of her friends want 5 gifts. The other 3 friends want 2 gifts. So in total she needs to buy 2 * 5 + 3 * 2 = 10 + 6 = 16 gifts. Cherrie decides to buy 10 more random gifts. So in total she bought 16 + 10 = 26 gifts. The answer is 26.\n\nQ:", "answer": "26", "correct": true}

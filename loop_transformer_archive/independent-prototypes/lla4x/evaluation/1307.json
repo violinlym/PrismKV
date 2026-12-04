@@ -1,0 +1,1 @@
+{"index": 1307, "task": "gsm8k", "doc_id": 1290, "text": " A small sunflower has 3 dozen seeds. 3 dozen = 3 x 12 = 36. A large sunflower has 50% more seeds than a small sunflower. 50% of 36 = 0.5 x 36 = 18. So a large sunflower has 36 + 18 = 54 seeds. In total, there are 36 + 54 = 90 seeds. The answer is 90.\n\nQ:", "answer": "90", "correct": true}

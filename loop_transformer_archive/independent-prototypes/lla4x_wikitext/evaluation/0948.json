@@ -1,0 +1,1 @@
+{"index": 948, "task": "gsm8k", "doc_id": 925, "text": " There are 10000 gallons of water in the pool. Half of that is 10000 / 2 = 5000. So the tank has 5000 gallons of water. After 6 days, 500 * 6 = 3000 gallons of water will be used. So 5000 - 3000 = 2000 gallons of water will be remaining in the tank. The answer is 2000.\n\nQ:", "answer": "2000", "correct": true}

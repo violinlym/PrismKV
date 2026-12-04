@@ -1,0 +1,1 @@
+{"index": 1310, "task": "gsm8k", "doc_id": 1293, "text": " The company produces 5000 bars in one day. So in two weeks, it will produce 5000 * 14 = 70000 bars. The company sells all the produced bars for $2 per bar. So the company will receive 70000 * 2 = 140000. The answer is 140000.\n\nQ:", "answer": "140000", "correct": true}

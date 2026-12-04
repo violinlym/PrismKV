@@ -1,0 +1,1 @@
+{"index": 471, "task": "gsm8k", "doc_id": 442, "text": " The house is 40 degrees when Marcus wakes up. After 3 hours, the temperature is 40 + 3 * 5 = 55. After 30 minutes, the temperature is 55 - 3 * 2 = 49. The answer is 49.\n\nQ:", "answer": "49", "correct": true}

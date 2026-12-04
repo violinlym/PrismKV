@@ -1,0 +1,1 @@
+{"index": 1276, "task": "gsm8k", "doc_id": 1258, "text": " The main phone costs $20. Each additional phone costs $20 / 2 = $10. There are 5 phones in total. So the total cost is $20 + 4 * $10 = $20 + $40 = $60. The answer is $60.\n\nQ:", "answer": "60", "correct": true}

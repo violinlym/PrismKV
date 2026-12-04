@@ -1,0 +1,1 @@
+{"index": 1074, "task": "gsm8k", "doc_id": 1054, "text": " The area of the kitchen floor is 200 SqFt. Each tile is 1ft in length. So the number of tiles required is 200 / 1 = 200. The cost of each tile is $12. So the total cost is 200 * 12 = $2400. The answer is $2400.\n\nQ:", "answer": "2400", "correct": true}

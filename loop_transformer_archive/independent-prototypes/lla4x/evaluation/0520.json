@@ -1,0 +1,1 @@
+{"index": 520, "task": "gsm8k", "doc_id": 491, "text": " Each tray can hold 24 eggs. So 2 trays can hold 24 * 2 = 48 eggs. Jaime has 64 eggs. So he can place 48 eggs on the tray. 64 - 48 = 16. The answer is 16.\n\nQ:", "answer": "16", "correct": true}

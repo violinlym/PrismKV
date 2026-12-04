@@ -1,0 +1,1 @@
+{"index": 882, "task": "gsm8k", "doc_id": 858, "text": " Initially, 10 people are infected. After one day, 10 * 6 = 60 people are infected. After two days, 60 * 6 = 360 people are infected. After three days, 360 * 6 = 2160 people are infected. The answer is 2160.\n\nQ:", "answer": "2160", "correct": false}

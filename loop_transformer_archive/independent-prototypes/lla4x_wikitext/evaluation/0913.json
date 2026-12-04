@@ -1,0 +1,1 @@
+{"index": 913, "task": "gsm8k", "doc_id": 889, "text": " There are 5 orchids and 4 daisies. Orchids have 5 petals each. Daisies have 10 petals each. So in total, orchids have 5 * 5 = 25 petals. Daisies have 4 * 10 = 40 petals. 40 - 25 = 15. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

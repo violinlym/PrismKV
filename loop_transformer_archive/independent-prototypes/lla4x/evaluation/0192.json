@@ -1,0 +1,1 @@
+{"index": 192, "task": "gsm8k", "doc_id": 162, "text": " The price increases by 20% of the original price every two months. So after 36 months, the price increases 36 / 2 = 18 times. The price after 36 months is 20 * (1 + 0.2)^18 = 20 * 1.2^18 = 20 * 10.54138 = 210.8276. The answer is $210.83.\n\nQ:", "answer": "210.83", "correct": false}

@@ -1,0 +1,1 @@
+{"index": 785, "task": "gsm8k", "doc_id": 761, "text": " Two thirds of Jana's puppies are Pomeranians. One third of the Pomeranians are girls. If there are 6 Pomeranian girls, then there are 6 * 3 = 18 Pomeranians. Since two thirds of Jana's puppies are Pomeranians, Jana has 18 * 3/2 = 27 puppies. The answer is 27.\n\nQ:", "answer": "27", "correct": true}

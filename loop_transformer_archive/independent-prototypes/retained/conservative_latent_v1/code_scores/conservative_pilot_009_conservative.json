@@ -1,0 +1,11 @@
+{
+  "task": "Mbpp/266",
+  "method": "conservative",
+  "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/results/conservative_pilot/009_conservative.json",
+  "source_sha256": "aea2f7a32e496d3b6ca0c1051aa755dfd3cb0cbfeca92a3e7d79d194eb3acda6",
+  "scorer": "evalplus 0.3.1; HumanEval base / MBPP plus",
+  "base": "pass",
+  "plus": "pass",
+  "solution": "def lateralsurface_cube(side):\n    \"\"\"\n    Calculate the lateral surface area of a cube given its side length.\n\n    Args:\n        side (float): The length of a side of the cube.\n\n    Returns:\n        float: The lateral surface area of the cube.\n\n    Raises:\n        ValueError: If the side length is not a positive number.\n    \"\"\"\n    if side <= 0:\n        raise ValueError(\"Side length must be a positive number.\")\n    return 4 * side ** 2",
+  "correct": true
+}

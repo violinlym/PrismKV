@@ -1,0 +1,1 @@
+{"index": 839, "task": "gsm8k", "doc_id": 815, "text": " Let's denote the amount of zest as x. Then the amount of salt is 2x, the amount of sugar is x, and the amount of oil is 4x. The total amount is x + 2x + x + 2x + 4x = 10. So 10x = 10, and x = 1. The amount of oil is 4x = 4. The answer is 4.\n\nQ:", "answer": "4", "correct": true}

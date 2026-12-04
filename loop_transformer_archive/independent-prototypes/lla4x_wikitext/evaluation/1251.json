@@ -1,0 +1,1 @@
+{"index": 1251, "task": "gsm8k", "doc_id": 1233, "text": " Walter bought 60 apples. He ate 2/5 of them. 2/5 * 60 = 24. So he had 60 - 24 = 36 apples left. He gave his sister 25% of the remaining apples. 25% * 36 = 9. So he had 36 - 9 = 27 apples left. He sold the remaining apples to his uncle at $3 each. 27 * 3 = 81. The answer is $81.\n\nQ:", "answer": "81", "correct": true}

@@ -1,0 +1,58 @@
+[
+  {
+    "gpu": 0,
+    "pid": 2194943,
+    "suite": "ruler",
+    "method": "full",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_1_ruler_full.log"
+  },
+  {
+    "gpu": 1,
+    "pid": 2194944,
+    "suite": "ruler",
+    "method": "fts_exact",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_2_ruler_fts_exact.log"
+  },
+  {
+    "gpu": 2,
+    "pid": 2194945,
+    "suite": "ruler",
+    "method": "anchor75",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_3_ruler_anchor75.log"
+  },
+  {
+    "gpu": 3,
+    "pid": 2194946,
+    "suite": "ruler",
+    "method": "anchor90",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_4_ruler_anchor90.log"
+  },
+  {
+    "gpu": 4,
+    "pid": 2194947,
+    "suite": "ruler",
+    "method": "full",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_5_ruler_full.log"
+  },
+  {
+    "gpu": 5,
+    "pid": 2194949,
+    "suite": "ruler",
+    "method": "fts_exact",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_6_ruler_fts_exact.log"
+  },
+  {
+    "gpu": 6,
+    "pid": 2194950,
+    "suite": "ruler",
+    "method": "anchor75",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_7_ruler_anchor75.log"
+  },
+  {
+    "gpu": 7,
+    "pid": 2194951,
+    "suite": "ruler",
+    "method": "anchor90",
+    "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident/logs/generate_8_ruler_anchor90.log"
+  }
+]

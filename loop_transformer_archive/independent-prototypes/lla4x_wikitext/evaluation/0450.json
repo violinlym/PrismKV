@@ -1,0 +1,1 @@
+{"index": 450, "task": "gsm8k", "doc_id": 421, "text": " There were originally 50 cats. 4 boats came and carried away 5 cats each. So 4 * 5 = 20. 50 - 20 = 30. 3/5 of the remaining cats ran after a mouse. 3/5 * 30 = 18. 30 - 18 = 12. The answer is 12.\n\nQ:", "answer": "12", "correct": true}

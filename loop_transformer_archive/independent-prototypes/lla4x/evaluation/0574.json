@@ -1,0 +1,1 @@
+{"index": 574, "task": "gsm8k", "doc_id": 547, "text": " Ali calls 3 families. Each of those 3 calls 3 more. So 3 * 3 = 9. Each of those 9 calls 3 more. So 9 * 3 = 27. Each of those 27 calls 3 more. So 27 * 3 = 81. The answer is 81.\n\nQ:", "answer": "81", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 587, "task": "gsm8k", "doc_id": 560, "text": " There are 3 cages with 10 hamsters. So there are 3 * 10 = 30 hamsters. There are 3 cages with 5 guinea pigs. So there are 3 * 5 = 15 guinea pigs. In total, there are 30 + 15 = 45 rodents. The answer is 45.\n\nQ:", "answer": "45", "correct": true}

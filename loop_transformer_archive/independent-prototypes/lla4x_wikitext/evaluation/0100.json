@@ -1,0 +1,1 @@
+{"index": 100, "task": "gsm8k", "doc_id": 68, "text": " There are 60 girls. There are twice as many boys as girls. So there are 2 * 60 = 120 boys. There are 60 + 120 = 180 students. There are 5 students to every teacher. So there are 180 / 5 = 36 teachers. The answer is 36.\n\nQ:", "answer": "36", "correct": true}

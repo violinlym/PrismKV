@@ -1,0 +1,1 @@
+{"index": 760, "task": "gsm8k", "doc_id": 736, "text": " Boris has 100 apples. Beck has 23 fewer apples than Boris. So Beck has 100 - 23 = 77 apples. After Boris gives Beck 10 apples, Boris has 100 - 10 = 90 apples. Beck has 77 + 10 = 87 apples. So Beck has 90 - 87 = 3 fewer apples than Boris. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 433, "task": "gsm8k", "doc_id": 404, "text": " The first two zebras have 17 stripes each. The third zebra has 36 / 2 = 18 stripes. The total number of stripes is 17 + 17 + 18 = 52. The average number of stripes is 52 / 3 = 17.33. The answer is 17.33.\n\nQ:", "answer": "17.33", "correct": false}

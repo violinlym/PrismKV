@@ -1,0 +1,1 @@
+{"index": 1103, "task": "gsm8k", "doc_id": 1083, "text": " Jenny bought 10 bunches. Each bunch has 4 bananas. So she bought 10 * 4 = 40 bananas. If she bought them individually, she would have spent 40 * 0.80 = 32. But she bought them in bunches, so she spent 10 * 3 = 30. She saved 32 - 30 = 2. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

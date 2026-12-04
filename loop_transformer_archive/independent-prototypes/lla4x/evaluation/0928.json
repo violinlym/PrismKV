@@ -1,0 +1,1 @@
+{"index": 928, "task": "gsm8k", "doc_id": 904, "text": " There are 9 movies. She has seen each one 3 times. So she has seen 9 * 3 = 27 movies. She has spent $216. So the average price per ticket is $216 / 27 = $8. The answer is $8.\n\nQ:", "answer": "8", "correct": true}

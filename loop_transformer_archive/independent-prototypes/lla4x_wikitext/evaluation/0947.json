@@ -1,0 +1,1 @@
+{"index": 947, "task": "gsm8k", "doc_id": 924, "text": " The sloth needs to collect 24 berries in 8 hours. Since it takes 4 hours to make a trip, it can make 8 / 4 = 2 trips. To collect 24 berries in 2 trips, it needs to pick 24 / 2 = 12 berries per trip. The answer is 12.\n\nQ:", "answer": "12", "correct": true}

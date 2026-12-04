@@ -1,0 +1,1 @@
+{"index": 1165, "task": "gsm8k", "doc_id": 1146, "text": " Adam has $100. He can buy rocks for $5 each. So he can buy 100 / 5 = 20 rocks. He can sell them for $7 each. So he can sell 20 * 7 = 140. If he sells 60% of his inventory, he sells 20 * 0.6 = 12 rocks. So he can sell 12 * 7 = 84. He loses 140 - 84 = 56. The answer is 56.\n\nQ:", "answer": "56", "correct": false}

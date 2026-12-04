@@ -1,0 +1,1 @@
+{"index": 1113, "task": "gsm8k", "doc_id": 1094, "text": " There were 12 sodas in the case. 3 were shaken up. 1 was unshaken. 1 was taken by Ellen's brother. 2 were taken by Ellen's friend. So there were 12 - 3 - 1 - 1 - 2 = 5 sodas left. 3 of them were shaken up. So the likelihood is 3/5 = 0.6 = 60%. The answer is 60%.\n\nQ:", "answer": "60", "correct": false}

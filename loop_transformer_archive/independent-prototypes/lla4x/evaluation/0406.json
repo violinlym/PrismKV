@@ -1,0 +1,1 @@
+{"index": 406, "task": "gsm8k", "doc_id": 377, "text": " Lucy sold all the apples picked on Monday for $56. So she must have picked 56 / 4 = 14 apples. On Tuesday, she picked 12 apples. On Wednesday, she picked 2 * 12 = 24 apples. In total, she picked 14 + 12 + 24 = 50 apples. The answer is 50.\n\nQ:", "answer": "50", "correct": true}

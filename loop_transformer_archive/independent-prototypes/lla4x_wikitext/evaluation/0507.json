@@ -1,0 +1,1 @@
+{"index": 507, "task": "gsm8k", "doc_id": 478, "text": " There are 3 groups of 200 employees. So there are 3 * 200 = 600 employees. Each group is assigned 7 tour guides. So there are 3 * 7 = 21 tour guides. The total number of people going on the tour is 600 + 21 = 621. The answer is 621.\n\nQ:", "answer": "621", "correct": true}

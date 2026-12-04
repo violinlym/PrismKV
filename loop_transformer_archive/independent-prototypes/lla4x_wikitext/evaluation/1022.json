@@ -1,0 +1,1 @@
+{"index": 1022, "task": "gsm8k", "doc_id": 999, "text": " Let's assume that each kid gets 1 slice. Then each adult gets 2 slices. So in total, there are 2 adults and 4 kids, which is 2 + 4 = 6 people. The total number of slices is 2 * 2 + 4 * 1 = 4 + 4 = 8. The percentage of the watermelon that each adult gets is (2 / 6) * 100 = 33.33%.\n\nQ:", "answer": "None", "correct": false}

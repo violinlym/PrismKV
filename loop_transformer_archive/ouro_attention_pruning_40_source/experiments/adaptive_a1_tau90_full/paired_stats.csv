@@ -1,0 +1,3 @@
+task,paired_items,delta_accuracy,ci95_low,ci95_high,adaptive_only_correct,fixed_only_correct,mcnemar_exact_p
+gsm8k,1319,-0.09931766489764973,-0.1243366186504928,-0.07429871114480667,83,214,1.7097838725993568e-14
+math500,500,-0.274,-0.322,-0.226,21,158,3.54051918846311e-27

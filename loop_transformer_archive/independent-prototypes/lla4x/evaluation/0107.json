@@ -1,0 +1,1 @@
+{"index": 107, "task": "gsm8k", "doc_id": 75, "text": " The top level has a square footage of 16. The second level has a square footage of 16 / 2 = 8. The third level has a square footage of 8 / 2 = 4. The fourth level has a square footage of 4 / 2 = 2. The average square footage is (16 + 8 + 4 + 2) / 4 = 30 / 4 = 7.5. The answer is 7.5.\n\nQ:", "answer": "7.5", "correct": false}

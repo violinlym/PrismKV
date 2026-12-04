@@ -1,0 +1,1 @@
+{"index": 53, "task": "gsm8k", "doc_id": 21, "text": " Raymond was born 6 years before Samantha. So Raymond was born 6 years before Samantha was born. Raymond had a son at the age of 23. So Raymond's son was born 23 years after Raymond was born. So Raymond's son was born 6 + 23 = 29 years before Samantha was born. The answer is 29.\n\nQ:", "answer": "29", "correct": false}

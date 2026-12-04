@@ -1,0 +1,96 @@
+{
+  "state": "superseded",
+  "replacement": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/long_context_resident",
+  "updated": 1794675837.974761,
+  "reason": "Host-transfer bottleneck; resident-cache short equivalence test passed. Completed outputs preserved; unfinished samples recomputed.",
+  "prior_status": {
+    "state": "generating",
+    "updated": 1794675831.9584281,
+    "errors": [],
+    "workers": [
+      {
+        "gpu": 0,
+        "pid": 2169951,
+        "suite": "longbench",
+        "method": "full"
+      },
+      {
+        "gpu": 1,
+        "pid": 2169952,
+        "suite": "longbench",
+        "method": "fts_exact"
+      },
+      {
+        "gpu": 2,
+        "pid": 2169953,
+        "suite": "longbench",
+        "method": "anchor75"
+      },
+      {
+        "gpu": 3,
+        "pid": 2169954,
+        "suite": "longbench",
+        "method": "anchor90"
+      },
+      {
+        "gpu": 4,
+        "pid": 2169955,
+        "suite": "longbench",
+        "method": "full"
+      },
+      {
+        "gpu": 5,
+        "pid": 2169956,
+        "suite": "longbench",
+        "method": "fts_exact"
+      },
+      {
+        "gpu": 6,
+        "pid": 2169957,
+        "suite": "longbench",
+        "method": "anchor75"
+      },
+      {
+        "gpu": 7,
+        "pid": 2169958,
+        "suite": "longbench",
+        "method": "anchor90"
+      }
+    ],
+    "counts": {
+      "('longbench', 'full')": [
+        64,
+        1
+      ],
+      "('longbench', 'fts_exact')": [
+        64,
+        1
+      ],
+      "('longbench', 'anchor75')": [
+        64,
+        15
+      ],
+      "('longbench', 'anchor90')": [
+        64,
+        14
+      ],
+      "('ruler', 'full')": [
+        192,
+        0
+      ],
+      "('ruler', 'fts_exact')": [
+        192,
+        0
+      ],
+      "('ruler', 'anchor75')": [
+        192,
+        0
+      ],
+      "('ruler', 'anchor90')": [
+        192,
+        0
+      ]
+    },
+    "ruler_preparation": "complete"
+  }
+}

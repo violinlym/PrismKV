@@ -1,0 +1,1 @@
+{"index": 728, "task": "gsm8k", "doc_id": 703, "text": " There are 8 males and 6 females. Each female ate 3 dumplings. So in total, the females ate 6 * 3 = 18. Each male ate 1 more dumpling than each female. So each male ate 3 + 1 = 4. In total, the males ate 8 * 4 = 32. So in total, they ate 18 + 32 = 50. The answer is 50.\n\nQ:", "answer": "50", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 137, "task": "gsm8k", "doc_id": 106, "text": " The inner volume of one box is 5 * 6 * 4 = 120. The total inner volume of all 3 boxes is 120 * 3 = 360. The answer is 360.\n\nQ:", "answer": "360", "correct": false}

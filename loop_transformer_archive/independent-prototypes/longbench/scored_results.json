@@ -1,0 +1,2683 @@
+{
+  "summary": [
+    {
+      "method": "anchor75",
+      "length_band": null,
+      "scored": 64,
+      "complete": true,
+      "task_scores": {
+        "2wikimqa": {
+          "n": 3,
+          "mean": 7.41
+        },
+        "dureader": {
+          "n": 3,
+          "mean": 18.79
+        },
+        "gov_report": {
+          "n": 3,
+          "mean": 22.92
+        },
+        "hotpotqa": {
+          "n": 3,
+          "mean": 9.05
+        },
+        "lcc": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "lsht": {
+          "n": 3,
+          "mean": 66.67
+        },
+        "multi_news": {
+          "n": 3,
+          "mean": 16.02
+        },
+        "multifieldqa_en": {
+          "n": 3,
+          "mean": 24.29
+        },
+        "multifieldqa_zh": {
+          "n": 3,
+          "mean": 66.19
+        },
+        "musique": {
+          "n": 3,
+          "mean": 3.51
+        },
+        "narrativeqa": {
+          "n": 4,
+          "mean": 2.48
+        },
+        "passage_count": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_en": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_zh": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "qasper": {
+          "n": 3,
+          "mean": 10.0
+        },
+        "qmsum": {
+          "n": 3,
+          "mean": 14.17
+        },
+        "repobench-p": {
+          "n": 3,
+          "mean": 48.33
+        },
+        "samsum": {
+          "n": 3,
+          "mean": 40.32
+        },
+        "trec": {
+          "n": 3,
+          "mean": 66.67
+        },
+        "triviaqa": {
+          "n": 3,
+          "mean": 100.0
+        },
+        "vcsum": {
+          "n": 3,
+          "mean": 14.09
+        }
+      },
+      "macro_score": 25.28142857142857
+    },
+    {
+      "method": "anchor90",
+      "length_band": null,
+      "scored": 64,
+      "complete": true,
+      "task_scores": {
+        "2wikimqa": {
+          "n": 3,
+          "mean": 7.41
+        },
+        "dureader": {
+          "n": 3,
+          "mean": 1.75
+        },
+        "gov_report": {
+          "n": 3,
+          "mean": 18.54
+        },
+        "hotpotqa": {
+          "n": 3,
+          "mean": 3.92
+        },
+        "lcc": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "lsht": {
+          "n": 3,
+          "mean": 33.33
+        },
+        "multi_news": {
+          "n": 3,
+          "mean": 15.54
+        },
+        "multifieldqa_en": {
+          "n": 3,
+          "mean": 14.89
+        },
+        "multifieldqa_zh": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "musique": {
+          "n": 3,
+          "mean": 3.33
+        },
+        "narrativeqa": {
+          "n": 4,
+          "mean": 5.01
+        },
+        "passage_count": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_en": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_zh": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "qasper": {
+          "n": 3,
+          "mean": 1.01
+        },
+        "qmsum": {
+          "n": 3,
+          "mean": 16.51
+        },
+        "repobench-p": {
+          "n": 3,
+          "mean": 30.33
+        },
+        "samsum": {
+          "n": 3,
+          "mean": 37.09
+        },
+        "trec": {
+          "n": 3,
+          "mean": 66.67
+        },
+        "triviaqa": {
+          "n": 3,
+          "mean": 100.0
+        },
+        "vcsum": {
+          "n": 3,
+          "mean": 0.0
+        }
+      },
+      "macro_score": 16.92047619047619
+    },
+    {
+      "method": "fts_exact",
+      "length_band": null,
+      "scored": 64,
+      "complete": true,
+      "task_scores": {
+        "2wikimqa": {
+          "n": 3,
+          "mean": 18.79
+        },
+        "dureader": {
+          "n": 3,
+          "mean": 17.11
+        },
+        "gov_report": {
+          "n": 3,
+          "mean": 28.74
+        },
+        "hotpotqa": {
+          "n": 3,
+          "mean": 22.22
+        },
+        "lcc": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "lsht": {
+          "n": 3,
+          "mean": 66.67
+        },
+        "multi_news": {
+          "n": 3,
+          "mean": 16.68
+        },
+        "multifieldqa_en": {
+          "n": 3,
+          "mean": 19.93
+        },
+        "multifieldqa_zh": {
+          "n": 3,
+          "mean": 38.66
+        },
+        "musique": {
+          "n": 3,
+          "mean": 11.11
+        },
+        "narrativeqa": {
+          "n": 4,
+          "mean": 4.38
+        },
+        "passage_count": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_en": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_zh": {
+          "n": 3,
+          "mean": 33.33
+        },
+        "qasper": {
+          "n": 3,
+          "mean": 13.47
+        },
+        "qmsum": {
+          "n": 3,
+          "mean": 12.55
+        },
+        "repobench-p": {
+          "n": 3,
+          "mean": 48.33
+        },
+        "samsum": {
+          "n": 3,
+          "mean": 35.09
+        },
+        "trec": {
+          "n": 3,
+          "mean": 66.67
+        },
+        "triviaqa": {
+          "n": 3,
+          "mean": 100.0
+        },
+        "vcsum": {
+          "n": 3,
+          "mean": 13.49
+        }
+      },
+      "macro_score": 27.01047619047619
+    },
+    {
+      "method": "full",
+      "length_band": null,
+      "scored": 64,
+      "complete": true,
+      "task_scores": {
+        "2wikimqa": {
+          "n": 3,
+          "mean": 19.53
+        },
+        "dureader": {
+          "n": 3,
+          "mean": 11.25
+        },
+        "gov_report": {
+          "n": 3,
+          "mean": 28.83
+        },
+        "hotpotqa": {
+          "n": 3,
+          "mean": 40.4
+        },
+        "lcc": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "lsht": {
+          "n": 3,
+          "mean": 66.67
+        },
+        "multi_news": {
+          "n": 3,
+          "mean": 17.66
+        },
+        "multifieldqa_en": {
+          "n": 3,
+          "mean": 15.26
+        },
+        "multifieldqa_zh": {
+          "n": 3,
+          "mean": 12.09
+        },
+        "musique": {
+          "n": 3,
+          "mean": 2.9
+        },
+        "narrativeqa": {
+          "n": 4,
+          "mean": 4.83
+        },
+        "passage_count": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_en": {
+          "n": 3,
+          "mean": 0.0
+        },
+        "passage_retrieval_zh": {
+          "n": 3,
+          "mean": 33.33
+        },
+        "qasper": {
+          "n": 3,
+          "mean": 12.69
+        },
+        "qmsum": {
+          "n": 3,
+          "mean": 13.53
+        },
+        "repobench-p": {
+          "n": 3,
+          "mean": 48.33
+        },
+        "samsum": {
+          "n": 3,
+          "mean": 36.31
+        },
+        "trec": {
+          "n": 3,
+          "mean": 66.67
+        },
+        "triviaqa": {
+          "n": 3,
+          "mean": 100.0
+        },
+        "vcsum": {
+          "n": 3,
+          "mean": 15.79
+        }
+      },
+      "macro_score": 26.00333333333333
+    }
+  ],
+  "rows": [
+    {
+      "method": "anchor75",
+      "task": "qasper",
+      "length_band": null,
+      "index": 4,
+      "score": 8.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/004_anchor75.json",
+      "source_sha256": "f24646541685d7dc96e1057118a5fcd992a5abbeebbd713ff87f6d61eafae97f"
+    },
+    {
+      "method": "full",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 18,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/018_full.json",
+      "source_sha256": "0579e2f1c32bc8524f847b0fd50d32e8aa232bac5816c384c62360bbaab86ac0"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 54,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/054_anchor90.json",
+      "source_sha256": "01745559a4e5da296faaff54f0d349c819197d8928758a9290991200bb2d1f5a"
+    },
+    {
+      "method": "fts_exact",
+      "task": "dureader",
+      "length_band": null,
+      "index": 24,
+      "score": 15.15151470707072,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/024_fts_exact.json",
+      "source_sha256": "1bd51551f0fd90b83b2a3469d46522cfd1c187a449a9a395a73ad597cf7e9d1d"
+    },
+    {
+      "method": "fts_exact",
+      "task": "samsum",
+      "length_band": null,
+      "index": 45,
+      "score": 51.4285709322449,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/045_fts_exact.json",
+      "source_sha256": "afbc48db9d9a4e8261f1cc23d772e34794116db70260e3c048371ea139cbb7e1"
+    },
+    {
+      "method": "anchor90",
+      "task": "qasper",
+      "length_band": null,
+      "index": 4,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/004_anchor90.json",
+      "source_sha256": "dc8d64c68dc6be823634217785738f2480b6aaab3c0ed464bffd5e8b6888264e"
+    },
+    {
+      "method": "full",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 2,
+      "score": 8.421052631578949,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/002_full.json",
+      "source_sha256": "e0781f416f9a47d45496eb9619988b894278b76f0ccf366fefe76f3e40fb6eba"
+    },
+    {
+      "method": "anchor90",
+      "task": "samsum",
+      "length_band": null,
+      "index": 45,
+      "score": 52.94117597231834,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/045_anchor90.json",
+      "source_sha256": "6399a61c5376448e47cc5f3ac4cf865597b45f976b671f6a6dbf531d090517db"
+    },
+    {
+      "method": "anchor90",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 63,
+      "score": 77.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/063_anchor90.json",
+      "source_sha256": "16af62679e608b962a7de0d45caee6ea543a979cbe2ddd4f696c4cbadaceb1e7"
+    },
+    {
+      "method": "anchor90",
+      "task": "lcc",
+      "length_band": null,
+      "index": 58,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/058_anchor90.json",
+      "source_sha256": "e585ffcaf04463f7c3ba65a24279f8fa6f8161d24a73b6eef1f6d5bfdeaaaf6a"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 51,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/051_fts_exact.json",
+      "source_sha256": "67f3de60bb029abc2558eea85d0d15c375ef684266beb89c66175d8076917324"
+    },
+    {
+      "method": "full",
+      "task": "musique",
+      "length_band": null,
+      "index": 21,
+      "score": 8.695652173913045,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/021_full.json",
+      "source_sha256": "4d35938b1831728f7395582bcf962caad96381641a7791c57297a02c0345f0d9"
+    },
+    {
+      "method": "fts_exact",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 30,
+      "score": 10.256410002008918,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/030_fts_exact.json",
+      "source_sha256": "b2789cc6e344f0a2b367657d67285f450ec4c78d446b5e10163d7690ec27e5ac"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 57,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/057_fts_exact.json",
+      "source_sha256": "4d258226de6288e0b257d8b624b44a6e17ac8af64051be0165a5ff24edf66746"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 52,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/052_anchor75.json",
+      "source_sha256": "211135d5cd6e212b7718af3a404981b74771f443ec81c0088cf2ad6543b465c4"
+    },
+    {
+      "method": "anchor75",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 14,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/014_anchor75.json",
+      "source_sha256": "6ae4f406a7e8e843ce4c4cd0500468913455b67b41b7a088977bd86f69ff4898"
+    },
+    {
+      "method": "anchor75",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 41,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/041_anchor75.json",
+      "source_sha256": "6832943f7fa90e7e31efa63c81f9fdb459624f1e1bb84d64463e5e31d518eccc"
+    },
+    {
+      "method": "fts_exact",
+      "task": "qasper",
+      "length_band": null,
+      "index": 5,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/005_fts_exact.json",
+      "source_sha256": "ee63cd1276ec31e49bb113da1b1133571d76669d3014cff7fd9308bd49a82b42"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 57,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/057_anchor90.json",
+      "source_sha256": "90b222bee3a1cc7fc2b94d26eb7e5f8ea05e215348801ded9bc60f503fa5d06a"
+    },
+    {
+      "method": "full",
+      "task": "trec",
+      "length_band": null,
+      "index": 39,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/039_full.json",
+      "source_sha256": "b7fa0b4f12c2ce78c352080a966a5aa9d0d115562ba012147384ef267d32b854"
+    },
+    {
+      "method": "full",
+      "task": "lcc",
+      "length_band": null,
+      "index": 60,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/060_full.json",
+      "source_sha256": "354898a2e082bcf66c315abdf1f991be76f8733330bbe885799dfdedd816025a"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 55,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/055_anchor90.json",
+      "source_sha256": "6ecfefe75775a0444ca988a82d60500618743ff174723fc810c031ea5568548e"
+    },
+    {
+      "method": "full",
+      "task": "samsum",
+      "length_band": null,
+      "index": 45,
+      "score": 52.94117597231834,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/045_full.json",
+      "source_sha256": "ec8bdf9e934b9fa1801eb9e27d10a5b9c4dafc704a23ec9f6d392efe545fa161"
+    },
+    {
+      "method": "anchor90",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 13,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/013_anchor90.json",
+      "source_sha256": "a6667ced45014a9d3dab0573503a1b94b02b9d07822fb9ab3108cb5149b678dd"
+    },
+    {
+      "method": "full",
+      "task": "trec",
+      "length_band": null,
+      "index": 37,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/037_full.json",
+      "source_sha256": "e6fcf05667faeb03d327462d1d064f9b27871cea6e1eefe84708ed10f8d4f242"
+    },
+    {
+      "method": "anchor90",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 11,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/011_anchor90.json",
+      "source_sha256": "0f50b1c5ede15b11012d768a47119417a16495bcae4fe5df50301a3aead8222b"
+    },
+    {
+      "method": "full",
+      "task": "dureader",
+      "length_band": null,
+      "index": 24,
+      "score": 15.151514653351713,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/024_full.json",
+      "source_sha256": "cbb1a42dac3558d46a988bae2358d5e55a07e2857f5f2db8ec7fa2f9c8a9b0b3"
+    },
+    {
+      "method": "fts_exact",
+      "task": "trec",
+      "length_band": null,
+      "index": 39,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/039_fts_exact.json",
+      "source_sha256": "f2ca26d05db740072f5bb57c97615d8f839f6eb1b0573114766e41026f46a6d8"
+    },
+    {
+      "method": "anchor90",
+      "task": "qasper",
+      "length_band": null,
+      "index": 5,
+      "score": 3.0303030303030303,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/005_anchor90.json",
+      "source_sha256": "d76ae23f3ae032ccca0270bfac7cd6d1a1802f481712256564b159a37c5b27e9"
+    },
+    {
+      "method": "fts_exact",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 13,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/013_fts_exact.json",
+      "source_sha256": "10f5b22a4adb801817dc980eb230c7231b4e3a5beb2a14fad7caf921693deca7"
+    },
+    {
+      "method": "fts_exact",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 35,
+      "score": 9.836065096479464,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/035_fts_exact.json",
+      "source_sha256": "873355fdcf3a597b4b6f7d632334619528d78f14e75ef3b36b02e0a9a71fcd12"
+    },
+    {
+      "method": "anchor90",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 16,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/016_anchor90.json",
+      "source_sha256": "7a1df24886cedd69a4ae40df827211482beb5418642901d5383d0d1d7d8c8503"
+    },
+    {
+      "method": "anchor90",
+      "task": "lcc",
+      "length_band": null,
+      "index": 59,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/059_anchor90.json",
+      "source_sha256": "b41d86386b1856ca473b8bd6c6058b31ac17516c4e949c3c26abfd18f697ff6b"
+    },
+    {
+      "method": "anchor90",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 31,
+      "score": 21.487602863192414,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/031_anchor90.json",
+      "source_sha256": "13463a6d71bc4b303aabba9c1c1f4408a81ecb5b4a51e944d83a1ae635e738ed"
+    },
+    {
+      "method": "anchor75",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 1,
+      "score": 4.651162790697675,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/001_anchor75.json",
+      "source_sha256": "3db0f92e246388a6035296068bc6a2f82924f56fb2c6db22c752e03812d24d94"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 49,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/049_anchor90.json",
+      "source_sha256": "3125ea393e100f55e53497727773eedfd573b52b1c4fcdf1966b93d1f9afca5d"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 49,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/049_fts_exact.json",
+      "source_sha256": "f8ce92f62d3aee220cfffd77bb2b630da825a435acfdca899ca7cf11026925be"
+    },
+    {
+      "method": "fts_exact",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 16,
+      "score": 36.36363636363636,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/016_fts_exact.json",
+      "source_sha256": "28da18a129b0fe7ba39cd0da2978e1a03066ecee514215376d177729e15c383e"
+    },
+    {
+      "method": "fts_exact",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 15,
+      "score": 66.66666666666666,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/015_fts_exact.json",
+      "source_sha256": "38024286dfff3b70919f2e40f318d63ee8749f0b4fd5f2dcf0caa1846d51e24e"
+    },
+    {
+      "method": "full",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 42,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/042_full.json",
+      "source_sha256": "49a2cbccb912ba5a9ff48593ab2fda495274f69fedffb2046ab3ee7069212bbb"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 31,
+      "score": 16.254416555581926,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/031_fts_exact.json",
+      "source_sha256": "234058faf0a5c16fee0bddb62d78b000ff5273b96b5c4186dee9a6408a4f8aa3"
+    },
+    {
+      "method": "anchor90",
+      "task": "dureader",
+      "length_band": null,
+      "index": 24,
+      "score": 5.263157749307483,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/024_anchor90.json",
+      "source_sha256": "bc3038b44d0844056453735c3a67e2bd3a8ae00127fdc411851757f782d8eac9"
+    },
+    {
+      "method": "full",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 62,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/062_full.json",
+      "source_sha256": "2396a12042b20ed487ae713b40ba52f9c8db246a91ca48047252d2c0d054f0c5"
+    },
+    {
+      "method": "fts_exact",
+      "task": "lcc",
+      "length_band": null,
+      "index": 59,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/059_fts_exact.json",
+      "source_sha256": "2e553a9a9ef57647afb6b9640c02f02e0436b8e09e825c09b0a7118135a3de61"
+    },
+    {
+      "method": "anchor75",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 11,
+      "score": 28.571428571428577,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/011_anchor75.json",
+      "source_sha256": "f3e31e1828dd9f739177286e57fbcac31aff8d23df2480b3708970b5cf21adc3"
+    },
+    {
+      "method": "anchor75",
+      "task": "musique",
+      "length_band": null,
+      "index": 21,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/021_anchor75.json",
+      "source_sha256": "55305bd7edd8ed527714a288becb55c01ac194889e9cc3b3ef716d953eecb540"
+    },
+    {
+      "method": "anchor90",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 36,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/036_anchor90.json",
+      "source_sha256": "c7dfbf0c65ba82e579dbba1535ef7bf431c79f16c1e2045900903b0f60e09ae9"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 7,
+      "score": 40.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/007_fts_exact.json",
+      "source_sha256": "aca26b6ef4d00edd8f49310366faa812c81708784d9916420809671e22d43646"
+    },
+    {
+      "method": "full",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 13,
+      "score": 54.54545454545454,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/013_full.json",
+      "source_sha256": "04009315be34b5fb1864eee5bed96df7d3b8d80dd8a9d58bfba08d78e9ec5a4d"
+    },
+    {
+      "method": "fts_exact",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 36,
+      "score": 10.989010490520492,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/036_fts_exact.json",
+      "source_sha256": "8825ff09c77b3f182013c5de01d3ab146d0220abe6bb51e964389845c0f6c031"
+    },
+    {
+      "method": "full",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 32,
+      "score": 10.862619340158641,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/032_full.json",
+      "source_sha256": "be26ab534749f004d77f3cc96eead9c783e2bd6d8ed872c24bb96b3f0a9d01cb"
+    },
+    {
+      "method": "anchor75",
+      "task": "qasper",
+      "length_band": null,
+      "index": 6,
+      "score": 22.000000000000004,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/006_anchor75.json",
+      "source_sha256": "69b0bf7c13a4733cd97aee93273c0585b0b61c89c795dfb380d7cb7ef02809f2"
+    },
+    {
+      "method": "anchor75",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 26,
+      "score": 26.244343478051235,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/026_anchor75.json",
+      "source_sha256": "00b3598c9935a3aec41b93ea49102ca08873b3cacb52353355d9d3539acaa9a3"
+    },
+    {
+      "method": "anchor75",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 36,
+      "score": 12.213740066429708,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/036_anchor75.json",
+      "source_sha256": "0e965dfab59a244b98dd97852b19bde84ea5dc8757071969110805c9abda8b89"
+    },
+    {
+      "method": "fts_exact",
+      "task": "qasper",
+      "length_band": null,
+      "index": 6,
+      "score": 31.818181818181817,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/006_fts_exact.json",
+      "source_sha256": "a8ca098c4561c523ac43eff167e12cee0a129126400341189b3622d89e8e495e"
+    },
+    {
+      "method": "anchor75",
+      "task": "lsht",
+      "length_band": null,
+      "index": 48,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/048_anchor75.json",
+      "source_sha256": "2df5314fc30e0d0b14a21b7511d2a87474c3cba24b03aa669d6c665dc886c17d"
+    },
+    {
+      "method": "anchor90",
+      "task": "lcc",
+      "length_band": null,
+      "index": 60,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/060_anchor90.json",
+      "source_sha256": "f76cacbe92e8cc0bcadc6689d4b82edb6bf21292244acf71dc412ddaeb6de47a"
+    },
+    {
+      "method": "fts_exact",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 61,
+      "score": 68.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/061_fts_exact.json",
+      "source_sha256": "74e4c242057b3ef7efaafb375d6a490af6250107bb6d4fce0053c27a5fdc709a"
+    },
+    {
+      "method": "anchor90",
+      "task": "trec",
+      "length_band": null,
+      "index": 39,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/039_anchor90.json",
+      "source_sha256": "fdb062f99718d8e4243b1f712d302fa70bd308f8747350b3d312d5731509511e"
+    },
+    {
+      "method": "anchor90",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 35,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/035_anchor90.json",
+      "source_sha256": "d3694710f3a482b389fda166683a0acdc0a858f9d0daf5d73ecdf74380df1947"
+    },
+    {
+      "method": "fts_exact",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 29,
+      "score": 13.17365231223781,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/029_fts_exact.json",
+      "source_sha256": "04f319c23d580c49a0da81b2813b696e33e2f0fbcf7e03b6f648235151337475"
+    },
+    {
+      "method": "anchor75",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 3,
+      "score": 5.2631578947368425,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/003_anchor75.json",
+      "source_sha256": "2ed1686bab8c0f89e753137f5039baf331a32fa76125692f6869fd1f6ef803b1"
+    },
+    {
+      "method": "anchor75",
+      "task": "qasper",
+      "length_band": null,
+      "index": 5,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/005_anchor75.json",
+      "source_sha256": "355b28ec57e1b1c95d286d8cce7ef1d33c0eecaf62d0d9b769c3b3339f56ba90"
+    },
+    {
+      "method": "anchor75",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 12,
+      "score": 80.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/012_anchor75.json",
+      "source_sha256": "3b232e3bfecd219bdee2e71c77033dd4dcf3f441b6e5cfa439a9d0232b894630"
+    },
+    {
+      "method": "fts_exact",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 62,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/062_fts_exact.json",
+      "source_sha256": "2fb069574a5f87ad697cb818a0465045da3965a8136b2195f9ea510a67f51110"
+    },
+    {
+      "method": "full",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 40,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/040_full.json",
+      "source_sha256": "f1d6886880e168ce6af820dc59d71f184ed8ef32ed9b9934bc06fed708f02ba1"
+    },
+    {
+      "method": "anchor90",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 14,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/014_anchor90.json",
+      "source_sha256": "6b043e1f584d2883a5802f394e97797c975f963d91666405a5746c06bc97b790"
+    },
+    {
+      "method": "anchor90",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 32,
+      "score": 11.188810705340137,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/032_anchor90.json",
+      "source_sha256": "63af7520dd9f0ecd7766d015a9429b936f1a5e9fab2f704e3b6058947646e572"
+    },
+    {
+      "method": "anchor75",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 25,
+      "score": 21.249999654707036,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/025_anchor75.json",
+      "source_sha256": "c5f8f43facc31bf28556c1556503f4789ba04addabc945019aeb5f6b078954a4"
+    },
+    {
+      "method": "full",
+      "task": "dureader",
+      "length_band": null,
+      "index": 22,
+      "score": 5.555555250868073,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/022_full.json",
+      "source_sha256": "7a00faf8a81d47f83e3c333e65fd462b236ba306258554d0ebf7f8e6192c039c"
+    },
+    {
+      "method": "anchor75",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 17,
+      "score": 22.22222222222222,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/017_anchor75.json",
+      "source_sha256": "d95ec71019deb889285fa6681fe60dea45838569e7e3f43751336c4d7ada6c72"
+    },
+    {
+      "method": "full",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 1,
+      "score": 4.8192771084337345,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/001_full.json",
+      "source_sha256": "76d826804f1e350c2ebbf25d7eaca7857a90b51af79077b1ea1ac9c94dc59ee9"
+    },
+    {
+      "method": "fts_exact",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 63,
+      "score": 77.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/063_fts_exact.json",
+      "source_sha256": "7236d4eb749622d6380080450d92d95a72499e79f462e3fa1bc23f15433aef51"
+    },
+    {
+      "method": "anchor75",
+      "task": "lcc",
+      "length_band": null,
+      "index": 59,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/059_anchor75.json",
+      "source_sha256": "9cd55c58c5d262c043efa335e2fb512ab96cec031cc383f79ace7940d3525a94"
+    },
+    {
+      "method": "anchor90",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 15,
+      "score": 11.76470588235294,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/015_anchor90.json",
+      "source_sha256": "81daa500b8fcf551956d304391e1eef117277fdb27679e76712b9e1f81d613a8"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 54,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/054_anchor75.json",
+      "source_sha256": "d8b49f4ea5c75bc0cfd12b1fe0545382bd718ef3f4a09dc1692ee9ddce92d8e3"
+    },
+    {
+      "method": "full",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 55,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/055_full.json",
+      "source_sha256": "ba8f26978f0bea31e6cc69b70c88e08e0b4980f66e038b922331a6b0a8af5758"
+    },
+    {
+      "method": "anchor90",
+      "task": "qasper",
+      "length_band": null,
+      "index": 6,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/006_anchor90.json",
+      "source_sha256": "a430d90d468fe7d0c44caaf53e691ffd9d42e57e52c6d08d53f33c80d8ee9305"
+    },
+    {
+      "method": "anchor75",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 27,
+      "score": 21.253405624364284,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/027_anchor75.json",
+      "source_sha256": "e6f1fa9e1214ee57565513c0d82095d30588031e095cfeb0acc7ee18c0161d76"
+    },
+    {
+      "method": "anchor75",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 2,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/002_anchor75.json",
+      "source_sha256": "c64075dc5fd0c651f5a85baf0e7a42a8620d6264af890abc33444efba9550c1b"
+    },
+    {
+      "method": "anchor90",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 27,
+      "score": 21.739130062514768,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/027_anchor90.json",
+      "source_sha256": "48c7c09b913b2384c610843dfbcbeff4ebc00ecdfeced59b207f788efb56de77"
+    },
+    {
+      "method": "full",
+      "task": "qasper",
+      "length_band": null,
+      "index": 6,
+      "score": 32.25806451612903,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/006_full.json",
+      "source_sha256": "01c4160a5ff0031ff05c7ec8919839e68cc74dc6384de7720f4e571c814c2b40"
+    },
+    {
+      "method": "anchor75",
+      "task": "trec",
+      "length_band": null,
+      "index": 38,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/038_anchor75.json",
+      "source_sha256": "3a51a1421b48005e973fb30f71d7b3bca5778af96a3421d9b48191869d1a3971"
+    },
+    {
+      "method": "anchor75",
+      "task": "samsum",
+      "length_band": null,
+      "index": 44,
+      "score": 27.272726789256208,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/044_anchor75.json",
+      "source_sha256": "693a06acc4a349c0ed758ef02a1346b0055b245be30ff08c5ebac9d5933519a5"
+    },
+    {
+      "method": "fts_exact",
+      "task": "lsht",
+      "length_band": null,
+      "index": 47,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/047_fts_exact.json",
+      "source_sha256": "bc3ec7206d760642cbb419bfba15e6e49f70b52d8cd6f06a2580921780787cc9"
+    },
+    {
+      "method": "full",
+      "task": "lcc",
+      "length_band": null,
+      "index": 59,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/059_full.json",
+      "source_sha256": "b9091d1a1b863506f51485919c3c798ba85218f6e2f141111d46a24734c2e712"
+    },
+    {
+      "method": "full",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 10,
+      "score": 7.6923076923076925,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/010_full.json",
+      "source_sha256": "8b70d6cf560c8ae01ef05064dbfea7c51108eed6bc2bf60d35bce44b68b71e6f"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 32,
+      "score": 11.501596975941391,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/032_fts_exact.json",
+      "source_sha256": "4d4fa94e187127c714f7104525d46e547b125b382c82e7bb68ff70e34bb76cee"
+    },
+    {
+      "method": "full",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 12,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/012_full.json",
+      "source_sha256": "b6cb67d8e9e5fc32e51f177129e84cdacad3c610790cd11b61751d37f0806133"
+    },
+    {
+      "method": "fts_exact",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 18,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/018_fts_exact.json",
+      "source_sha256": "5fd1a2cd5111ff466ee500e6ba7610fc0c0a41a0e9d855ffcde436bca6897b95"
+    },
+    {
+      "method": "anchor75",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 63,
+      "score": 77.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/063_anchor75.json",
+      "source_sha256": "826530a5d6e91a8f7e86e3ef02d6062d51f657d119a5030ecce6977464b82184"
+    },
+    {
+      "method": "anchor90",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 25,
+      "score": 15.141955498970045,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/025_anchor90.json",
+      "source_sha256": "e3317a0c83577527ef3a3d746b5daa1ce02b192a0ed4cd70eaa25dd11ddeba6e"
+    },
+    {
+      "method": "anchor75",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 9,
+      "score": 39.34426229508197,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/009_anchor75.json",
+      "source_sha256": "34bd38220ffdeff51727453e72487958a42b4d35d8c15fb582336003b797cef0"
+    },
+    {
+      "method": "anchor75",
+      "task": "dureader",
+      "length_band": null,
+      "index": 24,
+      "score": 13.333332848355573,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/024_anchor75.json",
+      "source_sha256": "4bd7366f0197baa93fae2fd12e2664baaaee65e8ed9014446bf9eb7639f913ab"
+    },
+    {
+      "method": "full",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 52,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/052_full.json",
+      "source_sha256": "3ad2e4e6769fc228f2ec9448f1889a8981e06a616e9c2d0360db812877ff4472"
+    },
+    {
+      "method": "anchor90",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 1,
+      "score": 14.285714285714288,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/001_anchor90.json",
+      "source_sha256": "15468c00835aa14e8c4250fdec57ed5d133d71ae04e3ba0dd81a32afed4c7f47"
+    },
+    {
+      "method": "anchor75",
+      "task": "samsum",
+      "length_band": null,
+      "index": 43,
+      "score": 29.411764233564014,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/043_anchor75.json",
+      "source_sha256": "f3330d66f36a709da1122ccb2fb32bfb2569db4820cf7bf96d390972d68014a1"
+    },
+    {
+      "method": "anchor90",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 2,
+      "score": 5.769230769230769,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/002_anchor90.json",
+      "source_sha256": "9a9687c411f970b5a4efc1f40daad1be751f18911c044121ad8d9211ebd71d43"
+    },
+    {
+      "method": "full",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 63,
+      "score": 77.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/063_full.json",
+      "source_sha256": "a10c9c4851efd9db7406ca5eae99b3924471e45ff205405c7cadc752d2899d6c"
+    },
+    {
+      "method": "full",
+      "task": "qasper",
+      "length_band": null,
+      "index": 4,
+      "score": 5.825242718446601,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/004_full.json",
+      "source_sha256": "9051dcb220a8d3acb12739f022d7be342f95d03a1fab394bb6925b92305b93a0"
+    },
+    {
+      "method": "anchor90",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 61,
+      "score": 14.000000000000002,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/061_anchor90.json",
+      "source_sha256": "f76b8f5164ed9898240d8c25b61cd4340648d2825768bb33cbdc4f318429130d"
+    },
+    {
+      "method": "full",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 61,
+      "score": 68.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/061_full.json",
+      "source_sha256": "cc28804a40e1c996f20057bc7dc0f6105b3ab3c62b6d0fb9c22359cc364e55d6"
+    },
+    {
+      "method": "fts_exact",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 25,
+      "score": 24.41860425136899,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/025_fts_exact.json",
+      "source_sha256": "ea8b14f966e964b4197f4ddb72568a019f71f723e0b8c92ad04b775184603fe6"
+    },
+    {
+      "method": "full",
+      "task": "lcc",
+      "length_band": null,
+      "index": 58,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/058_full.json",
+      "source_sha256": "fd14f7f4142e31a16d22721e5c925d08432960abd2b7b1b7fbf80e80fae2f541"
+    },
+    {
+      "method": "anchor75",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 13,
+      "score": 15.384615384615383,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/013_anchor75.json",
+      "source_sha256": "eb51db4290d379c8bad518f6831eb2895b072cb9ba5dd8d5767805d4f1d1421d"
+    },
+    {
+      "method": "anchor75",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 35,
+      "score": 17.105262659279795,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/035_anchor75.json",
+      "source_sha256": "340d3cc799eab1c68c52f77b9131bf6720ac65e06b69cf6a930b61e7871fdfbe"
+    },
+    {
+      "method": "anchor75",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 34,
+      "score": 12.941176001107285,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/034_anchor75.json",
+      "source_sha256": "0b5e48594b99c82aa9c6820867a473a3b26b7eaccd2f174e29522e6c48e5c069"
+    },
+    {
+      "method": "anchor75",
+      "task": "lsht",
+      "length_band": null,
+      "index": 46,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/046_anchor75.json",
+      "source_sha256": "323a10a1d87d0e310aaebf85e80fa90eda94583b327b70cab262b7cee218cd6d"
+    },
+    {
+      "method": "anchor90",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 40,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/040_anchor90.json",
+      "source_sha256": "37ddd738edd93a08defa61eec7e2c9df8270c0ac580986ac4d8fb3952ca3cb44"
+    },
+    {
+      "method": "fts_exact",
+      "task": "lcc",
+      "length_band": null,
+      "index": 58,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/058_fts_exact.json",
+      "source_sha256": "b022761b854a8d125657ed6647c44ce0902d5517470cdd3eefa5fd83e30e43cb"
+    },
+    {
+      "method": "full",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 25,
+      "score": 24.48979552047191,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/025_full.json",
+      "source_sha256": "81eed17b09411696fea27c8837514f262bb86a1312a77dc10e29349eb298443d"
+    },
+    {
+      "method": "anchor90",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 41,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/041_anchor90.json",
+      "source_sha256": "c1ba38094f9dbe861eb87c3aeb316bc894366da5960050bfd713b2a1cc6ab2e6"
+    },
+    {
+      "method": "anchor75",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 61,
+      "score": 68.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/061_anchor75.json",
+      "source_sha256": "8e25e372ceac7a8fd7c03296f7f944fe710a78da8a7393066b3a98cf6997c36c"
+    },
+    {
+      "method": "fts_exact",
+      "task": "trec",
+      "length_band": null,
+      "index": 37,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/037_fts_exact.json",
+      "source_sha256": "f7ac64e3517ca257a9622865e792fe80ce7605c410010b29a4d5805c1116eb80"
+    },
+    {
+      "method": "anchor75",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 30,
+      "score": 14.107883569153426,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/030_anchor75.json",
+      "source_sha256": "73ab03272cb00f287df35333896d4f81cd904b892741aa5524bc0af773af94f8"
+    },
+    {
+      "method": "fts_exact",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 41,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/041_fts_exact.json",
+      "source_sha256": "d03171aabe046eea13a2e8dc9f33eb351eb6ed36e5f85a21696848a2c7fe4838"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 57,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/057_anchor75.json",
+      "source_sha256": "ab305d5c105b8c23521a302fa3f9d8ceb29b9166fc6f25463cd4ce4ee6a2b737"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 56,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/056_fts_exact.json",
+      "source_sha256": "e17ea011a168058b5b092ce5ab33071537d6e368eb38b0adcb06197d746e6632"
+    },
+    {
+      "method": "anchor90",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 29,
+      "score": 14.851484813400653,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/029_anchor90.json",
+      "source_sha256": "19c5dad6ef03b64d5fb3a2f075c52af4bdb2e6e72345b4b6b18d4dad0b3c2012"
+    },
+    {
+      "method": "fts_exact",
+      "task": "musique",
+      "length_band": null,
+      "index": 19,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/019_fts_exact.json",
+      "source_sha256": "94ef0452dd2e482aaa6bf29737d92b484382771f63fb9b117ba1b9b218297362"
+    },
+    {
+      "method": "anchor75",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 40,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/040_anchor75.json",
+      "source_sha256": "aabee1fa6ede5ce1d7e8e1f07e467dd9cd755455b1726900d57d0feb59b4abb9"
+    },
+    {
+      "method": "full",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 28,
+      "score": 13.382899285803134,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/028_full.json",
+      "source_sha256": "25ea91ccc4ceae68aa3439babfc1f6d31fd57d20ad579e1f31ebc2edce04222a"
+    },
+    {
+      "method": "anchor75",
+      "task": "dureader",
+      "length_band": null,
+      "index": 22,
+      "score": 4.026845300301817,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/022_anchor75.json",
+      "source_sha256": "9525d320d3f26126453f6686ddfc4b666b608678301e7faa5eaf2c7c444a0554"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 53,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/053_anchor75.json",
+      "source_sha256": "4d74f2ca5254078d7464e941c2e1c64751e6c47e8476f0f7cb4e721e33b06fdb"
+    },
+    {
+      "method": "anchor90",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 3,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/003_anchor90.json",
+      "source_sha256": "77c42f34c883648b7750c721cf9c185e54a53c1e1f154ea93f77ab96d763661b"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 49,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/049_anchor75.json",
+      "source_sha256": "f05c3922d69b5d2b3e9120ad01286397cb7c4eea390bd5d1c8872802ec97ed9c"
+    },
+    {
+      "method": "anchor90",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 10,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/010_anchor90.json",
+      "source_sha256": "eb61a28a3a253aa86f02e9abbff509331a8d4cba614340d2b2bba0ba3b7212db"
+    },
+    {
+      "method": "anchor90",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 17,
+      "score": 22.22222222222222,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/017_anchor90.json",
+      "source_sha256": "09ee02d97ebd622ed98801febaded88b868888411199c2bfe1691a40c8267d2d"
+    },
+    {
+      "method": "full",
+      "task": "lsht",
+      "length_band": null,
+      "index": 48,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/048_full.json",
+      "source_sha256": "5f4f4b97bfcf8006194dc1057d3cef99ba040e8483de842da080afe0fab5dda7"
+    },
+    {
+      "method": "full",
+      "task": "dureader",
+      "length_band": null,
+      "index": 23,
+      "score": 13.043477875236306,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/023_full.json",
+      "source_sha256": "f6f479d16cd2fff8ddd4826bbc4ec0a5d28926459b6a6bcfbb4d45c9f8fec728"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 9,
+      "score": 7.547169811320753,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/009_fts_exact.json",
+      "source_sha256": "5a94034105a8e8c152e9ba85373a71372db8b82a1ef2aa24cb1fecc3e1b8172a"
+    },
+    {
+      "method": "anchor90",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 7,
+      "score": 4.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/007_anchor90.json",
+      "source_sha256": "f0277d0c177950cb838df12995ade7043291e188515633cd4315dd83d79d574f"
+    },
+    {
+      "method": "full",
+      "task": "lsht",
+      "length_band": null,
+      "index": 46,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/046_full.json",
+      "source_sha256": "9c0d0149604c19b2e3f7e8db461463947de48387277255f2533cf3653b8c35dd"
+    },
+    {
+      "method": "full",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 35,
+      "score": 18.32061019194687,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/035_full.json",
+      "source_sha256": "cbe7523dbfd1c67faba798c79f0639482037c464500b3d36b8bfe3c0f130aeca"
+    },
+    {
+      "method": "full",
+      "task": "musique",
+      "length_band": null,
+      "index": 19,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/019_full.json",
+      "source_sha256": "cd6d8e36a59e0bf94a7a0ab38a60c7fbb2487e5d6e1f3cc7cbab54b1e2a732e2"
+    },
+    {
+      "method": "anchor90",
+      "task": "trec",
+      "length_band": null,
+      "index": 37,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/037_anchor90.json",
+      "source_sha256": "7e38d7ad3023df470884e407fba2882e6ad83927953995d932331689a97b889c"
+    },
+    {
+      "method": "full",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 33,
+      "score": 23.6842100313158,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/033_full.json",
+      "source_sha256": "df46d4dee5070e50863791fef8a23eadf950e20e701c2993674fae46940ea3f1"
+    },
+    {
+      "method": "anchor90",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 34,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/034_anchor90.json",
+      "source_sha256": "5b93d5a7720bd461ab3ae7eb0085d5fb369d183f8accbc19420f91bfe731dca4"
+    },
+    {
+      "method": "anchor90",
+      "task": "lsht",
+      "length_band": null,
+      "index": 48,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/048_anchor90.json",
+      "source_sha256": "6453de257408e166dfb5edec29f57890ce15265f8e1c8ee5a861e61c6eccb8ec"
+    },
+    {
+      "method": "anchor90",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 26,
+      "score": 18.73638300845355,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/026_anchor90.json",
+      "source_sha256": "ddd6dc7fdc461ab5d5291607e23404bea61a949157613c7e4749d5ad644cdb47"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 53,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/053_anchor90.json",
+      "source_sha256": "b213eb2811815b2f5dfc4fec50820f397289cca4b7a86b473e3ee701be47c8cb"
+    },
+    {
+      "method": "anchor75",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 0,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/000_anchor75.json",
+      "source_sha256": "57c840f2909a3a3925719aab8041935cffcfea34a1cb59e33e19530535d0ddf2"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 8,
+      "score": 12.244897959183675,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/008_fts_exact.json",
+      "source_sha256": "0a2cb88f3cc299ff465bc2d9056945725f8804543509a975a0b407e675b89d4d"
+    },
+    {
+      "method": "anchor75",
+      "task": "musique",
+      "length_band": null,
+      "index": 20,
+      "score": 10.526315789473683,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/020_anchor75.json",
+      "source_sha256": "00f8482583680032fbf9b7508c3b4b61d420ac1d9e37d7c3da182679308defc8"
+    },
+    {
+      "method": "anchor90",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 30,
+      "score": 15.178571164899557,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/030_anchor90.json",
+      "source_sha256": "894e59547a3efddfc566a9fa1d75023c74632c52f1d636a4ce7aced00780954f"
+    },
+    {
+      "method": "fts_exact",
+      "task": "lsht",
+      "length_band": null,
+      "index": 48,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/048_fts_exact.json",
+      "source_sha256": "4c7036aac1d25e296260fab3063d4c7d76552024355f0344f1c9afe0e5aea6b5"
+    },
+    {
+      "method": "fts_exact",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 0,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/000_fts_exact.json",
+      "source_sha256": "4505fc5ed473e799e4b11f7c2b1d6362df0a84ad39967f6c0693253fdf9f7a2d"
+    },
+    {
+      "method": "full",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 41,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/041_full.json",
+      "source_sha256": "37786ad544839fbd4dde6b713d373f6a42c121db2b43f3097a7c63df7a8555e4"
+    },
+    {
+      "method": "anchor75",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 16,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/016_anchor75.json",
+      "source_sha256": "04c197a95286770d69e64d2a9ef8f69ad9a54392505ef457875c3d5ead898315"
+    },
+    {
+      "method": "anchor75",
+      "task": "lcc",
+      "length_band": null,
+      "index": 60,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/060_anchor75.json",
+      "source_sha256": "55993cccd57e3674e7874962a5edbe9b848aa82c4adc8b741acb5fa11e2a519e"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 33,
+      "score": 22.284122063795298,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/033_fts_exact.json",
+      "source_sha256": "1d318fda6ffcb354959c49d57df1a20945dfa6a23cf11591ebdeb9c4080cf713"
+    },
+    {
+      "method": "anchor75",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 10,
+      "score": 90.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/010_anchor75.json",
+      "source_sha256": "afd6e03a35ed2774379910967a94db5dd6c53467c035f86157dc8f934dd9e427"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 50,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/050_anchor90.json",
+      "source_sha256": "a4448ac63ae1d7bf3a3875913faa9d4f5a7e3398db2e4967fe7a112434e3fd10"
+    },
+    {
+      "method": "full",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 31,
+      "score": 18.43971590563856,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/031_full.json",
+      "source_sha256": "ffe67e71f93048c0cd58525a8f0255b5f44f6fd48b458c249aeb42b190982544"
+    },
+    {
+      "method": "fts_exact",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 34,
+      "score": 19.631901385675047,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/034_fts_exact.json",
+      "source_sha256": "31b29ef5b233aa407af25f3fb577f747beafa210fa0c0369fe7b486d083c8a16"
+    },
+    {
+      "method": "anchor90",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 12,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/012_anchor90.json",
+      "source_sha256": "3c24e241845ba2f529b87df5a00b37853fc5f70f5b18a4652a008ead7a75c5a5"
+    },
+    {
+      "method": "fts_exact",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 28,
+      "score": 14.22924865422051,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/028_fts_exact.json",
+      "source_sha256": "2938d85227ecd6068b370512ce23f35166cea09ee547faf8b97882fbda3e6996"
+    },
+    {
+      "method": "anchor75",
+      "task": "musique",
+      "length_band": null,
+      "index": 19,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/019_anchor75.json",
+      "source_sha256": "d98ec87c1b2c499edb13f255a8ab07857f7e4ff7f9b4100c73fc3364c6a78128"
+    },
+    {
+      "method": "full",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 50,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/050_full.json",
+      "source_sha256": "68ab50f1185a4c71326ec1e52f59aea4adfcac52c46946bbd2ff7e3bd49344ed"
+    },
+    {
+      "method": "anchor75",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 18,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/018_anchor75.json",
+      "source_sha256": "fd86dca3530f721eb3cf65374454868bd5e21857f240b6935a2053ebd3a9e4cd"
+    },
+    {
+      "method": "full",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 54,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/054_full.json",
+      "source_sha256": "bbc1a0fe9e67a2c74076ed748a4ce3e5d9b04fc59c84b9ceec3ada9adfbab09f"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 51,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/051_anchor75.json",
+      "source_sha256": "886e7d8ffc99b6ba5a396ee0d8154cb64bbf824df342935ec0813c3d8095b705"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 54,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/054_fts_exact.json",
+      "source_sha256": "95b6b6f59f14c00b84c04f0cbbbf99cde3ee403eaeb288d06a5f13fcb0c57425"
+    },
+    {
+      "method": "anchor75",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 33,
+      "score": 23.218996866242932,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/033_anchor75.json",
+      "source_sha256": "a8ce10fa87d9dab0d3eaf22bc547ccf47ca7f1ecf13eb00067446330e1674f89"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 55,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/055_fts_exact.json",
+      "source_sha256": "0f7954cbf6de4b7000ef788d158187cfc9a3367bcc5f35a382ced8b4f5e1e8ad"
+    },
+    {
+      "method": "anchor90",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 18,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/018_anchor90.json",
+      "source_sha256": "96d8e235b3b61ff83d7b6d8f70e3e037e5c855e9b7616d74f11f6616d35a98b7"
+    },
+    {
+      "method": "anchor75",
+      "task": "dureader",
+      "length_band": null,
+      "index": 23,
+      "score": 39.02438982986318,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/023_anchor75.json",
+      "source_sha256": "98775168398d4cd3478bd2139f36fd176256d5e8ce4e2c5c3489f36f2e17d22d"
+    },
+    {
+      "method": "anchor90",
+      "task": "musique",
+      "length_band": null,
+      "index": 19,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/019_anchor90.json",
+      "source_sha256": "cefe7acee6cd09d2ba3ba915d89f8b7f90228ae2c33cc839acd3f1b7a78e2741"
+    },
+    {
+      "method": "fts_exact",
+      "task": "musique",
+      "length_band": null,
+      "index": 21,
+      "score": 33.33333333333333,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/021_fts_exact.json",
+      "source_sha256": "c2b5d700848f71b4506255e74aa7e688c607864c70d6c8bbbf0686ab4eb244f8"
+    },
+    {
+      "method": "full",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 11,
+      "score": 28.571428571428577,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/011_full.json",
+      "source_sha256": "60faa9b33861598592f871cf034d0f470ce6f5d16a8de9ebebdf41e75cdd5fa7"
+    },
+    {
+      "method": "anchor90",
+      "task": "musique",
+      "length_band": null,
+      "index": 20,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/020_anchor90.json",
+      "source_sha256": "b9371c2bc7b0da4bdccab1262cfc5dce4134cf82c1785104b7a0974e7887e726"
+    },
+    {
+      "method": "fts_exact",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 1,
+      "score": 4.705882352941177,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/001_fts_exact.json",
+      "source_sha256": "8a6e47e395f2e75eb9a8cad74946c29aa8cb7c6be251dad41e7458324b01f1a8"
+    },
+    {
+      "method": "anchor75",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 32,
+      "score": 9.345793929251485,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/032_anchor75.json",
+      "source_sha256": "a70307c8ce6e7d30ad206abe002111f6d1bceda3fcc9bda89308a149196bf409"
+    },
+    {
+      "method": "fts_exact",
+      "task": "lsht",
+      "length_band": null,
+      "index": 46,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/046_fts_exact.json",
+      "source_sha256": "f6a6209fe3ff4b05faaee141115ca8e50e363da3edfacce5ae62b4cabd09fbcc"
+    },
+    {
+      "method": "anchor90",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 8,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/008_anchor90.json",
+      "source_sha256": "e5f03d2ed17e24b54bdba805e4317035245b710d983dfd759710de562c96fb32"
+    },
+    {
+      "method": "full",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 34,
+      "score": 16.184970623676044,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/034_full.json",
+      "source_sha256": "b86cdb81a5a479d6a296a5bac40facbfe290b879b3b4d0dc6d817104c53eba84"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 56,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/056_anchor75.json",
+      "source_sha256": "edcefaff9146ec6747fd8436aac48f5872728fbd230dd997a036bfeaeba8bd22"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 56,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/056_anchor90.json",
+      "source_sha256": "33ce9ebff85b6adcf70f50f8d6d324e1562fad3c5ef4f19aa95e5912b44847fd"
+    },
+    {
+      "method": "full",
+      "task": "trec",
+      "length_band": null,
+      "index": 38,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/038_full.json",
+      "source_sha256": "eb633911b39103526c32002a056d6b59408781eb941d642d7dea33dd6509dc0c"
+    },
+    {
+      "method": "full",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 27,
+      "score": 39.13978446455313,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/027_full.json",
+      "source_sha256": "aec7b6666673eb05c86f33a8a7405363b3508ff6b8602c5887a9183b75451f8d"
+    },
+    {
+      "method": "fts_exact",
+      "task": "dureader",
+      "length_band": null,
+      "index": 23,
+      "score": 17.391304060491496,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/023_fts_exact.json",
+      "source_sha256": "c7cf1854032fa515a9940360c1a74adeb7b89077384d3ec7a4f1cc39484e6b8c"
+    },
+    {
+      "method": "full",
+      "task": "lsht",
+      "length_band": null,
+      "index": 47,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/047_full.json",
+      "source_sha256": "4bee2155ce85665d182f2bc22b6a4ae43ffd55a62143c0ef248754987e28a84a"
+    },
+    {
+      "method": "fts_exact",
+      "task": "samsum",
+      "length_band": null,
+      "index": 43,
+      "score": 53.846153346153855,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/043_fts_exact.json",
+      "source_sha256": "40177a7048df8f151429f78d7820788c10cb9fe75469b8cb0a61c5083cea7255"
+    },
+    {
+      "method": "fts_exact",
+      "task": "qasper",
+      "length_band": null,
+      "index": 4,
+      "score": 8.60215053763441,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/004_fts_exact.json",
+      "source_sha256": "a1f2a0a1f8f4dc93989cba552b1e3169ebcf8e507ddff1045507450f7948bb4e"
+    },
+    {
+      "method": "full",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 17,
+      "score": 22.22222222222222,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/017_full.json",
+      "source_sha256": "e330ca609037dedc4bb9981dbc75f19de2941e218082d7aaa51dfb70194234cc"
+    },
+    {
+      "method": "full",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 16,
+      "score": 36.36363636363636,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/016_full.json",
+      "source_sha256": "714ef1dea0cf6bb7cf55cff31d8544a51306a21fee3044bf9f7032ec29f388d7"
+    },
+    {
+      "method": "anchor75",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 15,
+      "score": 11.76470588235294,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/015_anchor75.json",
+      "source_sha256": "11f9f11d19a7d1771b09799a5eead95e97f9e0bfabec1d50ad335dea04d533de"
+    },
+    {
+      "method": "full",
+      "task": "qasper",
+      "length_band": null,
+      "index": 5,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/005_full.json",
+      "source_sha256": "71c148a3fba262091e7a445303e05af458f2347c3d2631ae55116943963ebd1f"
+    },
+    {
+      "method": "full",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 51,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/051_full.json",
+      "source_sha256": "62a35e97dda99c4e1cd5d5b1b516ad36ce38711d859c3678bef60c6493749fe9"
+    },
+    {
+      "method": "anchor90",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 42,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/042_anchor90.json",
+      "source_sha256": "f76685f3f3ee0f02620c26a4fe74adcb84ac0cb35c77a93486e64e6165141fda"
+    },
+    {
+      "method": "full",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 49,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/049_full.json",
+      "source_sha256": "967de13d56994f6039f3484b039a9a3d6c0a8ee2168733af69921fe088079976"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 53,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/053_fts_exact.json",
+      "source_sha256": "34f232febb6708b715b31f7f9be47185d1d6326712f5de30ca782c4c757f1369"
+    },
+    {
+      "method": "anchor75",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 8,
+      "score": 12.244897959183675,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/008_anchor75.json",
+      "source_sha256": "a2a698d16144d0c27dd634557ed1f07c83a560a7a604d8768f0fce18f316f8a2"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 50,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/050_anchor75.json",
+      "source_sha256": "6041835d062775bd92b4b28716c4f63ca5bad2fe365c329f8e97ae166da311fe"
+    },
+    {
+      "method": "anchor90",
+      "task": "lsht",
+      "length_band": null,
+      "index": 47,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/047_anchor90.json",
+      "source_sha256": "22386ef57c1795169a7897ac3181606d9fa03cc975083bb296a9e7aac9c809d7"
+    },
+    {
+      "method": "full",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 30,
+      "score": 13.414633810603815,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/030_full.json",
+      "source_sha256": "43cc016d7ee7fec854261dc02715215f265b741100a3be1ec788f15564788980"
+    },
+    {
+      "method": "anchor75",
+      "task": "trec",
+      "length_band": null,
+      "index": 37,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/037_anchor75.json",
+      "source_sha256": "763a59c2acd6cb6fb138b679c26b85a0213792db8916e8ec99c4bdb69d00b446"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 51,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/051_anchor90.json",
+      "source_sha256": "b01b40437076b10fa4cc40214a7d75f80bbca690abb14acbef0e24ba149ea516"
+    },
+    {
+      "method": "fts_exact",
+      "task": "lcc",
+      "length_band": null,
+      "index": 60,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/060_fts_exact.json",
+      "source_sha256": "aa05c68ae90be26050902db1402f41878ab192815f42aefb4cf8a9bb0bfd4f53"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 10,
+      "score": 7.407407407407408,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/010_fts_exact.json",
+      "source_sha256": "3856e70e356c006fa6019198bb13adf532af75ea451a84551751c6c785e8c3ef"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 52,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/052_fts_exact.json",
+      "source_sha256": "a3f7b49f52c8b3749249ac014c9ca084b90ccd34e6890768c822b82de44186f5"
+    },
+    {
+      "method": "fts_exact",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 26,
+      "score": 22.648751919540537,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/026_fts_exact.json",
+      "source_sha256": "ac29e6dfd42699919dd9294095ece5abf0e14677e9d39c659ebe10f5d6495c83"
+    },
+    {
+      "method": "fts_exact",
+      "task": "samsum",
+      "length_band": null,
+      "index": 44,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/044_fts_exact.json",
+      "source_sha256": "43d0e18ec25695aaa557b9308804cc6e181e4db125f2d562b4d5d6467d51d016"
+    },
+    {
+      "method": "fts_exact",
+      "task": "musique",
+      "length_band": null,
+      "index": 20,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/020_fts_exact.json",
+      "source_sha256": "b4bb0a1be6773d222101961e9c5d234c3fe31d9a6da106add0128db0627bfb81"
+    },
+    {
+      "method": "fts_exact",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 14,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/014_fts_exact.json",
+      "source_sha256": "ab6599043e384de2d40891be72ac6aa2eb1b09288b16304356aee703672d2d1f"
+    },
+    {
+      "method": "full",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 26,
+      "score": 22.85714237564808,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/026_full.json",
+      "source_sha256": "fcf4198c18d8e7569322e60b62266cc3c6713b06898a13dc5fd1782cb4a9b8be"
+    },
+    {
+      "method": "full",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 0,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/000_full.json",
+      "source_sha256": "c67a04844fbed37c78ada37a2fef9ac541789bf34f6fc2a678e80ac874de0e7d"
+    },
+    {
+      "method": "full",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 56,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/056_full.json",
+      "source_sha256": "b1cf126663e91af3a80ee4e1203d0d9b0da0394cc45b3c60eec5763421bba5ab"
+    },
+    {
+      "method": "full",
+      "task": "musique",
+      "length_band": null,
+      "index": 20,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/020_full.json",
+      "source_sha256": "072134f74c497e5a5bd3119675c6ba8f728e9f2f4bb22da51e1eda893dff6e48"
+    },
+    {
+      "method": "fts_exact",
+      "task": "passage_count",
+      "length_band": null,
+      "index": 50,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/050_fts_exact.json",
+      "source_sha256": "14652f3c7d24665c7d7484786392ba0daf2e683f5a3c90127e5be6681b3dbb73"
+    },
+    {
+      "method": "anchor90",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 52,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/052_anchor90.json",
+      "source_sha256": "d4a78ca84937da11f6fbfa690b6d1cf94c6c5eab0f14268d14c38f73937abe61"
+    },
+    {
+      "method": "full",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 57,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/057_full.json",
+      "source_sha256": "ae4c54958522d2f4d59ffe526d1e59373898893780ce761b196b99aa33bc44ae"
+    },
+    {
+      "method": "full",
+      "task": "passage_retrieval_en",
+      "length_band": null,
+      "index": 53,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/053_full.json",
+      "source_sha256": "76cb31cc2627c8ada3336b522ec1177e4d2d9d360a25bd7da4f1ab7c47f61819"
+    },
+    {
+      "method": "full",
+      "task": "samsum",
+      "length_band": null,
+      "index": 44,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/044_full.json",
+      "source_sha256": "d3a551f065d034d59edf4c1587361aa48063908ff5e076a37169dd6b3d97090a"
+    },
+    {
+      "method": "anchor90",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 0,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/000_anchor90.json",
+      "source_sha256": "82afd28d333c4e484872e75722ec50758026a7f0fe3c7112ac7e6d2411c6527d"
+    },
+    {
+      "method": "anchor90",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 9,
+      "score": 40.67796610169491,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/009_anchor90.json",
+      "source_sha256": "aba08875856bfb9fd5dca724a344a227a7a081e8722c36870809b6b579b650e6"
+    },
+    {
+      "method": "full",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 9,
+      "score": 12.244897959183675,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/009_full.json",
+      "source_sha256": "0ebc2994856da909a0ea973cd50f0ea722395f69404a3b4c9f314c7c2d8bf701"
+    },
+    {
+      "method": "full",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 3,
+      "score": 6.0606060606060606,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/003_full.json",
+      "source_sha256": "3128baafa422762dd8dd22b25b82b6a59fdbca9bdf6844292ecb315427a84be1"
+    },
+    {
+      "method": "anchor75",
+      "task": "lcc",
+      "length_band": null,
+      "index": 58,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/058_anchor75.json",
+      "source_sha256": "0bee517f74e4e60d101f499442c503fa78a5741c6bf72595f23827a9e4ecba65"
+    },
+    {
+      "method": "fts_exact",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 42,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/042_fts_exact.json",
+      "source_sha256": "9b74cb03058192f70d04c0f5f38c4ce0fafd7470012b8e96fd4f4f67bd6a1791"
+    },
+    {
+      "method": "anchor75",
+      "task": "passage_retrieval_zh",
+      "length_band": null,
+      "index": 55,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/055_anchor75.json",
+      "source_sha256": "fd6ac5ceef3c65f72700085cc9c5fc3d71dada6cceedee29bddee56e63fc88a0"
+    },
+    {
+      "method": "full",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 15,
+      "score": 66.66666666666666,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/015_full.json",
+      "source_sha256": "5591488435af203905f6fe7603f6e9b1978abeccf4970155850413ee50d877ca"
+    },
+    {
+      "method": "anchor75",
+      "task": "samsum",
+      "length_band": null,
+      "index": 45,
+      "score": 64.28571379591837,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/045_anchor75.json",
+      "source_sha256": "2d5edf82cf8f73b7ad88c4463cbb48729c7275bd72e42e145b4230d525fbf840"
+    },
+    {
+      "method": "anchor90",
+      "task": "lsht",
+      "length_band": null,
+      "index": 46,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/046_anchor90.json",
+      "source_sha256": "adeb0e85c684630cf66f2dba5355c60501dcbba6851148ab5df276318244369b"
+    },
+    {
+      "method": "full",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 8,
+      "score": 12.244897959183675,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/008_full.json",
+      "source_sha256": "c5bd97bb54f46107566321648d03a95c01eed6370e0e93156e12da5a09eef994"
+    },
+    {
+      "method": "fts_exact",
+      "task": "2wikimqa",
+      "length_band": null,
+      "index": 17,
+      "score": 20.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/017_fts_exact.json",
+      "source_sha256": "def84c8dbd9231707bac923d25102f1d06d743ef299b3b18348c7a4346d3ff32"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 12,
+      "score": 80.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/012_fts_exact.json",
+      "source_sha256": "1faaaa11934b97afc95c855dbad9356ca988dbd3c5c40abbcf0b9c205289d9aa"
+    },
+    {
+      "method": "anchor90",
+      "task": "dureader",
+      "length_band": null,
+      "index": 23,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/023_anchor90.json",
+      "source_sha256": "f7cc7127ef463ee63d28629301bb318fb35543e824537a07cb1e5d07062a0a6a"
+    },
+    {
+      "method": "full",
+      "task": "vcsum",
+      "length_band": null,
+      "index": 36,
+      "score": 12.865496583564195,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/036_full.json",
+      "source_sha256": "5f2571025a90d979f0812edfa993a7548d81bbbc53cd2e8c440ed65dc786b21a"
+    },
+    {
+      "method": "fts_exact",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 2,
+      "score": 7.017543859649122,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/002_fts_exact.json",
+      "source_sha256": "e55d445204eab301ce4a5aba00fe8031452e177ce89a349c69642d02919c2bd1"
+    },
+    {
+      "method": "anchor90",
+      "task": "samsum",
+      "length_band": null,
+      "index": 43,
+      "score": 58.33333283680556,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/043_anchor90.json",
+      "source_sha256": "1444585323c7801cd611e71be0351f915a020e44860d50d2cab65739f787cc46"
+    },
+    {
+      "method": "anchor90",
+      "task": "dureader",
+      "length_band": null,
+      "index": 22,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/022_anchor90.json",
+      "source_sha256": "f9094a28a18af174a78f2706c19cd821f0be67f995e0943da5e6a702d9b0df8c"
+    },
+    {
+      "method": "anchor75",
+      "task": "lsht",
+      "length_band": null,
+      "index": 47,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/047_anchor75.json",
+      "source_sha256": "bbb711838390fd9f17aa66834208e592c7d1249f9bd9bdf474e40c7d58ee6cb1"
+    },
+    {
+      "method": "full",
+      "task": "hotpotqa",
+      "length_band": null,
+      "index": 14,
+      "score": 0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/014_full.json",
+      "source_sha256": "8eaedcd67e0f5a52ef66d0d7c4d7d7321db49ebe7e3a411640875238a4d0832c"
+    },
+    {
+      "method": "full",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 29,
+      "score": 13.79310307616595,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/029_full.json",
+      "source_sha256": "0309cc63e33f849f077e58ea128b794fff604cb85e3bcc0bcabada334204402d"
+    },
+    {
+      "method": "anchor90",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 62,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/062_anchor90.json",
+      "source_sha256": "e6d1e71605fe906906669c8816595b9fef192230744b47c638884e0b4ec1f720"
+    },
+    {
+      "method": "anchor75",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 28,
+      "score": 16.260162236995185,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/028_anchor75.json",
+      "source_sha256": "bd663b998ce817846b94ff91a73053d2dd2a9f9b7fdfeb682c5da86386584976"
+    },
+    {
+      "method": "anchor90",
+      "task": "trec",
+      "length_band": null,
+      "index": 38,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/038_anchor90.json",
+      "source_sha256": "f6898d5f00da66734a648fe8681c94b63229f45b24ebefceb11facdefc4da7d5"
+    },
+    {
+      "method": "anchor75",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 42,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/042_anchor75.json",
+      "source_sha256": "83159787b8876b8f4cc3b422217b11459f005449198064f9ac96fafc85a4891c"
+    },
+    {
+      "method": "fts_exact",
+      "task": "dureader",
+      "length_band": null,
+      "index": 22,
+      "score": 18.791945971442733,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/022_fts_exact.json",
+      "source_sha256": "4ecf95eb372b8db9553e3fa6330b2d6eeebfc2ee446e41e7197a4d3e02df1491"
+    },
+    {
+      "method": "anchor90",
+      "task": "musique",
+      "length_band": null,
+      "index": 21,
+      "score": 10.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/021_anchor90.json",
+      "source_sha256": "a49a64ab2888164f13184bc56e4f85d3b1c44c610e662c90fc107bb09c5907b4"
+    },
+    {
+      "method": "full",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 7,
+      "score": 21.27659574468085,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/007_full.json",
+      "source_sha256": "a930b930a04fb241391e1fd9b2b7143299883ac33c88c11952f7f779a696755b"
+    },
+    {
+      "method": "fts_exact",
+      "task": "gov_report",
+      "length_band": null,
+      "index": 27,
+      "score": 39.13978446455313,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/027_fts_exact.json",
+      "source_sha256": "9acecf81c2d9482c8d4ff33844b40d85209f59631124ccc316019fd5d7fd0a86"
+    },
+    {
+      "method": "anchor75",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 29,
+      "score": 12.149532389160633,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/029_anchor75.json",
+      "source_sha256": "7fe41aaa16909007e350376efbbce9af8edef3821dab016da00907dbd743889b"
+    },
+    {
+      "method": "anchor75",
+      "task": "repobench-p",
+      "length_band": null,
+      "index": 62,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/062_anchor75.json",
+      "source_sha256": "9422be8890f36f795c1f3914e239048b24c4d973500c1b6e83dc3fc7b9a7e10a"
+    },
+    {
+      "method": "anchor75",
+      "task": "multifieldqa_en",
+      "length_band": null,
+      "index": 7,
+      "score": 21.27659574468085,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/007_anchor75.json",
+      "source_sha256": "8b74dd7a5740ec19c01c5f8d1b20ae9e4ea96328096b10137808cee62577cfcf"
+    },
+    {
+      "method": "fts_exact",
+      "task": "narrativeqa",
+      "length_band": null,
+      "index": 3,
+      "score": 5.797101449275361,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/003_fts_exact.json",
+      "source_sha256": "80658a6b8116cf20d983c5e3c34c82cceed70440e1fc152ddf5147a0e5db6417"
+    },
+    {
+      "method": "anchor90",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 33,
+      "score": 13.939393440055111,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/033_anchor90.json",
+      "source_sha256": "6db9a296d22f4fe2e9876bf6e3f12605cad36830af9ca75ac1e18153cf7cfad9"
+    },
+    {
+      "method": "fts_exact",
+      "task": "trec",
+      "length_band": null,
+      "index": 38,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/038_fts_exact.json",
+      "source_sha256": "885e1978299747252161b421c2deecfd5170d742b11fe1830966d58b992167d9"
+    },
+    {
+      "method": "anchor90",
+      "task": "samsum",
+      "length_band": null,
+      "index": 44,
+      "score": 0.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/044_anchor90.json",
+      "source_sha256": "f9355f1541e250abe0ed4ad91cb79f262ef2b8a919b0493b1b8f60fab967eba9"
+    },
+    {
+      "method": "anchor75",
+      "task": "multi_news",
+      "length_band": null,
+      "index": 31,
+      "score": 15.4838705848075,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/031_anchor75.json",
+      "source_sha256": "5cd843d75d84ad862f86009a17666561c54845cb3687145bfe00b527a7eb5a5a"
+    },
+    {
+      "method": "fts_exact",
+      "task": "triviaqa",
+      "length_band": null,
+      "index": 40,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/040_fts_exact.json",
+      "source_sha256": "0daf199b64602d443a28c940c33d120564b792dbbfdc82e96b29437e4a74eb4c"
+    },
+    {
+      "method": "anchor75",
+      "task": "trec",
+      "length_band": null,
+      "index": 39,
+      "score": 100.0,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/039_anchor75.json",
+      "source_sha256": "208b5e35adcb9d33aeaf23d521a3ec6d9a27b4fca72cfefa983851ac22492096"
+    },
+    {
+      "method": "anchor90",
+      "task": "qmsum",
+      "length_band": null,
+      "index": 28,
+      "score": 19.51219462277746,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/028_anchor90.json",
+      "source_sha256": "67c9830fbf4d8ed17d5aeb5691bb0de6b05aa024018caf290797edb5606386fc"
+    },
+    {
+      "method": "full",
+      "task": "samsum",
+      "length_band": null,
+      "index": 43,
+      "score": 55.9999995008,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/043_full.json",
+      "source_sha256": "a8d195ae0e7bd7db96e61e5eedede9d3ef49101c14174facfe702ae8da139fe9"
+    },
+    {
+      "method": "fts_exact",
+      "task": "multifieldqa_zh",
+      "length_band": null,
+      "index": 11,
+      "score": 28.571428571428577,
+      "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/longbench/results/011_fts_exact.json",
+      "source_sha256": "23af1fcd469c3637496d94350dd2a0a4acd3f403e0ba3fad920f983df960737b"
+    }
+  ],
+  "metric": "official task metric percent; equal task macro average; exploratory stratified pilot"
+}

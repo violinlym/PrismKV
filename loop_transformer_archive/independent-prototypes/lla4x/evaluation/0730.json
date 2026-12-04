@@ -1,0 +1,1 @@
+{"index": 730, "task": "gsm8k", "doc_id": 705, "text": " The cat can run 15 feet/second. The turtle is 5 times slower. So the turtle can crawl 15 / 5 = 3 feet/second. In 40 seconds, the turtle can crawl 3 * 40 = 120 feet. The answer is 120.\n\nQ:", "answer": "120", "correct": true}

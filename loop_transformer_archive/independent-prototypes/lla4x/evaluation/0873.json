@@ -1,0 +1,1 @@
+{"index": 873, "task": "gsm8k", "doc_id": 849, "text": " The farmer has 900 eggs. Each tray holds 30 eggs. So he can fill 900 / 30 = 30 trays. He sells each tray for $2.5. So he will earn 30 * $2.5 = $75. The answer is $75.\n\nQ:", "answer": "75", "correct": true}

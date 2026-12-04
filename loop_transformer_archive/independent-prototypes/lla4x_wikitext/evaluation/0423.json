@@ -1,0 +1,1 @@
+{"index": 423, "task": "gsm8k", "doc_id": 394, "text": " There are 6 rows and 6 columns. So there are 6 * 6 = 36 books. Wendy wants to place 20 more than double the number of books. So she needs 2 * 36 + 20 = 72 + 20 = 92. The answer is 92.\n\nQ:", "answer": "92", "correct": true}

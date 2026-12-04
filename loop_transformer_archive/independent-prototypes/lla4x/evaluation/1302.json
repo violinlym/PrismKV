@@ -1,0 +1,1 @@
+{"index": 1302, "task": "gsm8k", "doc_id": 1285, "text": " Mamou has 1,360 meals to distribute. She gave out 64 meals on Friday, 30 meals on Saturday, and 48 meals on Sunday. So she gave out 64 + 30 + 48 = 142 meals. She has 1,360 - 142 = 1,218 meals left to distribute. The answer is 1,218.\n\nQ:", "answer": "1218", "correct": true}

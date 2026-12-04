@@ -1,0 +1,1 @@
+{"index": 858, "task": "gsm8k", "doc_id": 834, "text": " He travels at a rate of 8 miles per hour. He travels for 4 hours. So he traveled 8 * 4 = 32 miles. Then he takes some rest and goes on for another 6 hours. So he traveled 8 * 6 = 48 miles. In total, he traveled 32 + 48 = 80 miles. The answer is 80.\n\nQ:", "answer": "80", "correct": true}

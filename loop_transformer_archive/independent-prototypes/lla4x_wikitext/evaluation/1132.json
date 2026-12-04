@@ -1,0 +1,1 @@
+{"index": 1132, "task": "gsm8k", "doc_id": 1113, "text": " The temperature was 2 degrees Celsius. It dropped 8 degrees Celsius overnight. So the temperature was 2 - 8 = -6. Then it increased 3 degrees Celsius in the morning. So the temperature was -6 + 3 = -3. The answer is -3.\n\nQ:", "answer": "-3", "correct": true}

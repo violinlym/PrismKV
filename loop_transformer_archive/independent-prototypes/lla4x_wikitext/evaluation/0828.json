@@ -1,0 +1,1 @@
+{"index": 828, "task": "gsm8k", "doc_id": 804, "text": " The first car is traveling at 60 miles per hour. The second car is traveling at 70 miles per hour. So the second car is traveling 70 - 60 = 10 miles per hour faster. After 2 hours, the second car will be 10 * 2 = 20 miles ahead of the first car. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

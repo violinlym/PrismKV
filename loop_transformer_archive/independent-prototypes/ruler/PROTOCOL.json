@@ -1,0 +1,21 @@
+{
+  "lengths": [
+    16384,
+    32768
+  ],
+  "length_definition": "input plus official task generation reserve <= band",
+  "model_context_limit": 65536,
+  "seed": 20261115,
+  "pilot_samples_per_length": 64,
+  "sampling": "Current exploratory pilot: stratified across all 13 official tasks, 64 shared samples per length. For LoopKV-aligned confirmatory setup, use 100 items per official task at each length if generated data is available.",
+  "methods": [
+    "full",
+    "fts_exact",
+    "anchor75",
+    "anchor90"
+  ],
+  "scoring": "official RULER deterministic metrics, not LLM judge",
+  "status": "16K/32K only for future evaluation; existing frozen run retains original 16K/32K/64K manifest.",
+  "user_constraint": "Run 16K and 32K only; exclude 64K.",
+  "supersedes": "Original frozen manifest64.json includes 64K; retained unchanged for provenance. Future RULER queues use manifest16k_32k.json."
+}

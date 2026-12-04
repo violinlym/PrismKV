@@ -1,0 +1,1 @@
+{"index": 243, "task": "gsm8k", "doc_id": 213, "text": " On the first day, Sloane counted 100 customers. The next day, she counted 50 more than the first day, so 100 + 50 = 150. The total number of customers by the third day was 500. So the number of customers on the third day is 500 - 100 - 150 = 250. The answer is 250.\n\nQ:", "answer": "250", "correct": true}

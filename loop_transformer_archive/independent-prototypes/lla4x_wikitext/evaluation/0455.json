@@ -1,0 +1,1 @@
+{"index": 455, "task": "gsm8k", "doc_id": 426, "text": " The bagel cost $4. The soup cost 25% more. 25% of $4 is $1. So the soup cost $4 + $1 = $5. The cake is half of the price of the bagel. So the cake cost $4 / 2 = $2. The total cost is $4 + $5 + $2 = $11. The answer is $11.\n\nQ:", "answer": "11", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 261, "task": "gsm8k", "doc_id": 231, "text": " Robert collected 20 shells on Monday. Kylie collected 5 more shells than Robert. So Kylie collected 20 + 5 = 25 shells on Monday. On Tuesday, Kylie collected 2 times more shells than she did on Monday. So Kylie collected 2 * 25 = 50 shells on Tuesday. The answer is 50.\n\nQ:", "answer": "50", "correct": true}

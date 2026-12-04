@@ -1,0 +1,1 @@
+{"index": 1224, "task": "gsm8k", "doc_id": 1206, "text": " John's house is worth $250,000. He gets a loan worth 40% of that. 40% of $250,000 is $100,000. He uses 60% of that to pay off his debts. 60% of $100,000 is $60,000. He had $100,000 - $60,000 = $40,000 leftover after paying debt. The answer is $40,000.\n\nQ:", "answer": "40000", "correct": true}

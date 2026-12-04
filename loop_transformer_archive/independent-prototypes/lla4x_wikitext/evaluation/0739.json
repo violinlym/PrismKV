@@ -1,0 +1,1 @@
+{"index": 739, "task": "gsm8k", "doc_id": 715, "text": " Originally, the company wanted to buy 500 computers at $700 each. So the total cost was 500 * 700 = $350,000. However, the price increased by 10%. So the new price is 700 * 1.1 = $770. The total cost at the new price is 500 * 770 = $385,000. The answer is $385,000.\n\nQ:", "answer": "385000", "correct": true}

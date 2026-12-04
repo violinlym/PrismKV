@@ -1,0 +1,1 @@
+{"index": 615, "task": "gsm8k", "doc_id": 589, "text": " If Martin eats Cheerios, he'll lose 1.25 pounds/week. If he eats donuts, he'll gain 1.75 pounds/week. So in 5 weeks, he'll lose 1.25 * 5 = 6.25 pounds. And he'll gain 1.75 * 5 = 8.75 pounds. So the difference is 8.75 - 6.25 = 2.5. The answer is 2.5.\n\nQ:", "answer": "2.5", "correct": false}

@@ -1,0 +1,1 @@
+{"index": 457, "task": "gsm8k", "doc_id": 428, "text": " The caterer prepared enough for half of the guests to have two hotdogs. So he prepared 36 / 2 = 18 hotdogs for the first half of the guests. Then 40 guests showed up, and everyone wanted a second hotdog. So 40 - 18 = 22 guests did not get a second hotdog. The answer is 22.\n\nQ:", "answer": "22", "correct": false}

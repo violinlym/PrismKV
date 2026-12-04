@@ -1,0 +1,18 @@
+{
+  "status": "prepared_not_run",
+  "control": "tied_gain_cache.TiedGainCache",
+  "source_sha256": "a3d40a39307c519895c31aff379a6b1e50ecd861d3f97e26b14f4a32e8ff3fc0",
+  "shared": [
+    "gain proxy",
+    "layer propagation weights",
+    "native representation",
+    "metadata fields",
+    "version combinations",
+    "input manifest",
+    "scoring"
+  ],
+  "changed": "K/V must receive extra versions together; candidate permits independent decisions",
+  "budget_note": "Both <=50% Full; tied group costs twice as many bytes, so discrete unused remainder may differ by one 8192-byte K/V bundle.",
+  "interpretation": "Candidate vs attention_global changes proxy and K/V coupling together; only same-proxy tied control can isolate coupling.",
+  "execution": "Run only after checking current full accuracy; no automatic launch yet"
+}

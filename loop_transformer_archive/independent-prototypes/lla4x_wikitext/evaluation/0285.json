@@ -1,0 +1,1 @@
+{"index": 285, "task": "gsm8k", "doc_id": 255, "text": " There are 10 stalls. Each stall has 20 cows. So in total there are 10 * 20 = 200 cows. Mr. Sylas buys 40 cows. He divides them equally into 10 stalls. So each stall has 40 / 10 = 4 cows. In 8 stalls, there are 8 * 4 = 32 cows. The answer is 32.\n\nQ:", "answer": "32", "correct": false}

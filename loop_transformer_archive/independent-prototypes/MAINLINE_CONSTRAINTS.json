@@ -1,0 +1,23 @@
+{
+  "user_correction": "Main MICRO contribution is nonuniform cross-loop version allocation, not quantization. Quantization archived for separate possible work.",
+  "observations": [
+    "Cross-Loop Error Compounding",
+    "K/V Asymmetry",
+    "Layer-wise Heterogeneity"
+  ],
+  "insights": [
+    "Prioritize token accessibility; avoid extensive pruning",
+    "Allocate cross-loop differences unevenly across K/V, layers and tokens"
+  ],
+  "budget_target": "75% compression: resident KV payload <=25% of Full KV payload; metadata excluded from the cap and reported separately. No quantization or hidden-state backing in the MICRO mainline.",
+  "next": "Evaluate A1/A2/A3 with independent K/V version allocation, four benchmarks x64. Preserve frozen experiments; apply payload-only budget to new experiment versions.",
+  "quantization_launcher": "Stopped before model download completed; no generation experiment launched",
+  "deferred_icml": {
+    "trigger": "After MICRO algorithm demonstrates useful results",
+    "scope": "Survey loop-transformer quantization, identify challenges and profiling observations, derive insights and mixed-precision algorithm-system co-design",
+    "reference": "/home/manager/A_liyanmin/Project/Loop transformer/paper/system/LoopKV.pdf",
+    "status": "Deferred by user; preserve quantization prototype, no GPU allocation now"
+  },
+  "latest_evaluation": "evaluation100: hidden-state candidate 209/400 vs Full214, FTS209, fixed hidden206; retained auxiliary baseline only.",
+  "budget_policy_file": "BUDGET_POLICY.json"
+}

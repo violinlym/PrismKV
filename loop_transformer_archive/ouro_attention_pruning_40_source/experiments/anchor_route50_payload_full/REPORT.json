@@ -1,0 +1,26 @@
+{
+  "gsm8k": {
+    "correct": 1019,
+    "total": 1319,
+    "accuracy": 0.7725549658832449,
+    "context_coverage": 1.0,
+    "kv_payload_fraction": 0.5,
+    "metadata_fraction_of_full": 0.00201416015625
+  },
+  "math500": {
+    "correct": 364,
+    "total": 500,
+    "accuracy": 0.728,
+    "context_coverage": 1.0,
+    "kv_payload_fraction": 0.5,
+    "metadata_fraction_of_full": 0.00201416015625
+  },
+  "mbpp_plus": {
+    "correct": 214,
+    "total": 378,
+    "accuracy": 0.5661375661375662,
+    "context_coverage": 1.0,
+    "kv_payload_fraction": 0.5,
+    "metadata_fraction_of_full": 0.00201416015625
+  }
+}

@@ -1,0 +1,1 @@
+{"index": 975, "task": "gsm8k", "doc_id": 952, "text": " Vince can staple 30 reports every 15 minutes. 15 minutes is 1/4 of an hour. So in one hour he can staple 30 * 4 = 120 reports. From 8:00 AM to 11:00 PM is 15 hours. So in 15 hours he can staple 120 * 15 = 1800 reports. The answer is 1800.\n\nQ:", "answer": "1800", "correct": false}

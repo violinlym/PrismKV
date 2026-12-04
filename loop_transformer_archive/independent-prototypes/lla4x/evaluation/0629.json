@@ -1,0 +1,1 @@
+{"index": 629, "task": "gsm8k", "doc_id": 604, "text": " Howard spent $8 on Monday. On Tuesday, he spent 2 * $8 = $16. On Wednesday, he spent 4 * $16 = $64. In total, he spent $8 + $16 + $64 = $88. He had $100 - $88 = $12 left. The answer is $12.\n\nQ:", "answer": "12", "correct": true}

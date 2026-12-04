@@ -1,0 +1,32 @@
+{
+  "gsm8k": {
+    "total": 1319,
+    "correct": 996,
+    "accuracy": 0.755117513267627,
+    "prompts_within_25pct_payload_at_all_steps": 0,
+    "median": {
+      "prefill_payload": 0.4260912698412698,
+      "final_payload": 0.34117203219315895,
+      "max_payload_fraction": 0.4337467362924282,
+      "peak_total_vs_peak_full": 0.4156928628177966,
+      "prefill_total": 0.4403547292046585,
+      "final_total": 0.373438203285751,
+      "peak_reserved_payload_bytes": 12582912
+    }
+  },
+  "math500": {
+    "total": 500,
+    "correct": 346,
+    "accuracy": 0.692,
+    "prompts_within_25pct_payload_at_all_steps": 0,
+    "median": {
+      "prefill_payload": 1.0,
+      "final_payload": 0.3375035781201208,
+      "max_payload_fraction": 1.0,
+      "peak_total_vs_peak_full": 0.39822383783104176,
+      "prefill_total": 1.00006103515625,
+      "final_total": 0.3753913523645756,
+      "peak_reserved_payload_bytes": 12582912.0
+    }
+  }
+}

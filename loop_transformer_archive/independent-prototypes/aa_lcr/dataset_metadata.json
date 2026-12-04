@@ -1,0 +1,55 @@
+{
+  "_id": "6892359d51e05640c9982a92",
+  "id": "ArtificialAnalysis/AA-LCR",
+  "author": "ArtificialAnalysis",
+  "sha": "9a77ef56b717057ade24ceab4d273712a0b4f19e",
+  "lastModified": "2026-09-04T08:41:58.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "license:apache-2.0",
+    "size_categories:n<1K",
+    "format:csv",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "region:us"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tArtificial Analysis Long Context Reasoning (AA-LCR) Dataset\n\t\n\nAA-LCR includes 100 hard text-based questions that require reasoning across multiple real-world documents, with each document set averaging ~100k input tokens. Questions are designed such that answers cannot be directly retrieved from documents and must instead be reasoned from multiple information sources.\n\n\t\n\t\t\n\t\n\t\n\t\tNew in Version 1.1 (September 2026)\n\t\n\n\nSixteen corrected answer keys. Each one was re-verified\u2026 See the full description on the dataset page: https://huggingface.co/datasets/ArtificialAnalysis/AA-LCR.",
+  "downloads": 24701,
+  "likes": 39,
+  "cardData": {
+    "license": "apache-2.0",
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "test",
+            "path": "AA-LCR_Dataset.csv"
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "AA-LCR_Dataset.csv"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "extracted_text/AA-LCR_extracted-text.zip"
+    }
+  ],
+  "createdAt": "2025-08-05T16:47:25.000Z",
+  "usedStorage": 4063164
+}

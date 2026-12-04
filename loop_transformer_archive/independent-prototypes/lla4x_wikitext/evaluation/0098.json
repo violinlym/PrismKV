@@ -1,0 +1,1 @@
+{"index": 98, "task": "gsm8k", "doc_id": 66, "text": " There are 4 schools. Each school has 2 teams. Each team has 5 players. So in total there are 4 * 2 * 5 = 40 players. Each school has 2 coaches. So in total there are 4 * 2 = 8 coaches. In total there are 40 + 8 = 48 people. The answer is 48.\n\nQ:", "answer": "48", "correct": true}

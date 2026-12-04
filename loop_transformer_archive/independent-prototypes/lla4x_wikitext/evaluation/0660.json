@@ -1,0 +1,1 @@
+{"index": 660, "task": "gsm8k", "doc_id": 635, "text": " Manny signed up for 10 classes. The cost per class is $60 / 10 = $6. If the cost per class is more than $10, then they won't sign him up again. So he can miss 10 - 1 = 9 classes. The answer is 9.\n\nQ:", "answer": "9", "correct": false}

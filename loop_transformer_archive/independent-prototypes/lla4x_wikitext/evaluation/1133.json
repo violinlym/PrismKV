@@ -1,0 +1,1 @@
+{"index": 1133, "task": "gsm8k", "doc_id": 1114, "text": " Initially, Raymond had $21. Then he saved $11. So he had $21 + $11 = $32. Then he spent $5 on a comic book and $19 on a puzzle. So he had $32 - $5 - $19 = $8. The answer is $8.\n\nQ:", "answer": "8", "correct": true}

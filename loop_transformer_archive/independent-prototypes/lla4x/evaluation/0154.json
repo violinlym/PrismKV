@@ -1,0 +1,1 @@
+{"index": 154, "task": "gsm8k", "doc_id": 123, "text": " Rosie can run 10 miles per hour for 3 hours. So she can run 10 * 3 = 30 miles. After that, she runs 5 miles per hour. So she can run 5 * 4 = 20 miles. In total, she can run 30 + 20 = 50 miles. The answer is 50.\n\nQ:", "answer": "50", "correct": true}

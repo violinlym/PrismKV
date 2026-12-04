@@ -1,0 +1,1 @@
+{"index": 779, "task": "gsm8k", "doc_id": 755, "text": " Joey played 2 matches on Monday. He played 1 match on Friday. On Saturday, he played double the number of matches he played on Monday. So he played 2 * 2 = 4 matches on Saturday. In total, he played 2 + 1 + 4 = 7 matches. The answer is 7.\n\nQ:", "answer": "7", "correct": true}

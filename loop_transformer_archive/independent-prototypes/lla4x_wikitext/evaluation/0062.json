@@ -1,0 +1,1 @@
+{"index": 62, "task": "gsm8k", "doc_id": 30, "text": " The ratio of their ages is 7:11. So the total number of parts is 7 + 11 = 18. The total age is 162. So each part is 162 / 18 = 9. Allen's age is 11 * 9 = 99. 10 years from now, Allen's age will be 99 + 10 = 109. The answer is 109.\n\nQ:", "answer": "109", "correct": true}

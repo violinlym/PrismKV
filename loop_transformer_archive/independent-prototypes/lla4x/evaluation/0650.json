@@ -1,0 +1,1 @@
+{"index": 650, "task": "gsm8k", "doc_id": 625, "text": " There are 10 rows of flowers. Each row has 20 flowers. So there are 10 * 20 = 200 flowers. 4/5 of the flowers have bloomed. 4/5 * 200 = 160. The answer is 160.\n\nQ:", "answer": "160", "correct": true}

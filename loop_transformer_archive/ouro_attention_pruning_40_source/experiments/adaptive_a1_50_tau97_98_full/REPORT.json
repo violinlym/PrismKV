@@ -1,0 +1,225 @@
+{
+  "method": "Adaptive A1 + original A2 at 50% Full KV payload",
+  "thresholds": {
+    "gsm8k": 0.97,
+    "math500": 0.98,
+    "mbpp_plus": 0.97
+  },
+  "manifest_sha256": "f51678c2e1fd335758aee8d6406e3bb192666c6029eafcbaad408944c9ea817b",
+  "git_commit": "09f2e8dad00ea0e6b00937ee16d418242f8149a4",
+  "tasks": {
+    "gsm8k": {
+      "items": 1319,
+      "scores": {
+        "full": {
+          "correct": 1058,
+          "accuracy": 0.8021228203184231
+        },
+        "fts_exact": {
+          "correct": 968,
+          "accuracy": 0.7338893100833965
+        },
+        "fixed75": {
+          "correct": 843,
+          "accuracy": 0.6391205458680819
+        },
+        "adaptive75": {
+          "correct": 848,
+          "accuracy": 0.6429112964366944
+        },
+        "adaptive50": {
+          "correct": 981,
+          "accuracy": 0.7437452615617892
+        }
+      },
+      "paired_adaptive50_minus": {
+        "full": {
+          "delta_accuracy": -0.058377558756633814,
+          "ci95": [
+            -0.07884761182714177,
+            -0.03866565579984837
+          ],
+          "adaptive50_only_correct": 55,
+          "reference_only_correct": 132,
+          "mcnemar_exact_p": 1.7351831128844003e-08
+        },
+        "fts_exact": {
+          "delta_accuracy": 0.009855951478392721,
+          "ci95": [
+            -0.012130401819560273,
+            0.03184230477634572
+          ],
+          "adaptive50_only_correct": 119,
+          "reference_only_correct": 106,
+          "mcnemar_exact_p": 0.4237736910837464
+        },
+        "fixed75": {
+          "delta_accuracy": 0.10462471569370735,
+          "ci95": [
+            0.0803639120545868,
+            0.1281273692191054
+          ],
+          "adaptive50_only_correct": 207,
+          "reference_only_correct": 69,
+          "mcnemar_exact_p": 3.448716358883121e-17
+        },
+        "adaptive75": {
+          "delta_accuracy": 0.10083396512509477,
+          "ci95": [
+            0.07733131159969674,
+            0.12509476876421532
+          ],
+          "adaptive50_only_correct": 202,
+          "reference_only_correct": 69,
+          "mcnemar_exact_p": 2.6180873152689456e-16
+        }
+      },
+      "mean_initial_payload_fraction": 0.5,
+      "mean_final_payload_fraction": 0.5,
+      "mean_initial_root_coverage": 0.8668822063236516,
+      "mean_final_root_coverage": 0.8634434068179742
+    },
+    "math500": {
+      "items": 500,
+      "scores": {
+        "full": {
+          "correct": 363,
+          "accuracy": 0.726
+        },
+        "fts_exact": {
+          "correct": 349,
+          "accuracy": 0.698
+        },
+        "fixed75": {
+          "correct": 244,
+          "accuracy": 0.488
+        },
+        "adaptive75": {
+          "correct": 262,
+          "accuracy": 0.524
+        },
+        "adaptive50": {
+          "correct": 305,
+          "accuracy": 0.61
+        }
+      },
+      "paired_adaptive50_minus": {
+        "full": {
+          "delta_accuracy": -0.116,
+          "ci95": [
+            -0.156,
+            -0.076
+          ],
+          "adaptive50_only_correct": 26,
+          "reference_only_correct": 84,
+          "mcnemar_exact_p": 2.6140393458029345e-08
+        },
+        "fts_exact": {
+          "delta_accuracy": -0.088,
+          "ci95": [
+            -0.128,
+            -0.048
+          ],
+          "adaptive50_only_correct": 34,
+          "reference_only_correct": 78,
+          "mcnemar_exact_p": 3.910541650189349e-05
+        },
+        "fixed75": {
+          "delta_accuracy": 0.122,
+          "ci95": [
+            0.08,
+            0.164
+          ],
+          "adaptive50_only_correct": 94,
+          "reference_only_correct": 33,
+          "mcnemar_exact_p": 5.686281754638146e-08
+        },
+        "adaptive75": {
+          "delta_accuracy": 0.086,
+          "ci95": [
+            0.046,
+            0.126
+          ],
+          "adaptive50_only_correct": 72,
+          "reference_only_correct": 29,
+          "mcnemar_exact_p": 2.2369582656172593e-05
+        }
+      },
+      "mean_initial_payload_fraction": 0.5,
+      "mean_final_payload_fraction": 0.5,
+      "mean_initial_root_coverage": 0.8786125628040942,
+      "mean_final_root_coverage": 0.8685750650701552
+    },
+    "mbpp_plus": {
+      "items": 378,
+      "scores": {
+        "full": {
+          "correct": 207,
+          "accuracy": 0.5476190476190477
+        },
+        "fts_exact": {
+          "correct": 208,
+          "accuracy": 0.5502645502645502
+        },
+        "fixed75": {
+          "correct": 136,
+          "accuracy": 0.35978835978835977
+        },
+        "adaptive75": {
+          "correct": 144,
+          "accuracy": 0.38095238095238093
+        },
+        "adaptive50": {
+          "correct": 182,
+          "accuracy": 0.48148148148148145
+        }
+      },
+      "paired_adaptive50_minus": {
+        "full": {
+          "delta_accuracy": -0.06613756613756613,
+          "ci95": [
+            -0.10582010582010581,
+            -0.0291005291005291
+          ],
+          "adaptive50_only_correct": 14,
+          "reference_only_correct": 39,
+          "mcnemar_exact_p": 0.0008023308868949641
+        },
+        "fts_exact": {
+          "delta_accuracy": -0.06878306878306878,
+          "ci95": [
+            -0.10582010582010581,
+            -0.031746031746031744
+          ],
+          "adaptive50_only_correct": 14,
+          "reference_only_correct": 40,
+          "mcnemar_exact_p": 0.0005354355028570622
+        },
+        "fixed75": {
+          "delta_accuracy": 0.12169312169312169,
+          "ci95": [
+            0.07936507936507936,
+            0.164021164021164
+          ],
+          "adaptive50_only_correct": 58,
+          "reference_only_correct": 12,
+          "mcnemar_exact_p": 2.2489162308892232e-08
+        },
+        "adaptive75": {
+          "delta_accuracy": 0.10052910052910052,
+          "ci95": [
+            0.0582010582010582,
+            0.14285714285714285
+          ],
+          "adaptive50_only_correct": 55,
+          "reference_only_correct": 17,
+          "mcnemar_exact_p": 8.14003082672391e-06
+        }
+      },
+      "mean_initial_payload_fraction": 0.5,
+      "mean_final_payload_fraction": 0.5,
+      "mean_initial_root_coverage": 0.8669552959346225,
+      "mean_final_root_coverage": 0.8239784936272248
+    }
+  }
+}

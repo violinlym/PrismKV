@@ -1,0 +1,1 @@
+{"index": 158, "task": "gsm8k", "doc_id": 128, "text": " Each watermelon costs 3 * 15 = 45. Each orange costs 45 - 5 = 40. The total cost is 4 * 45 + 20 * 15 + 10 * 40 = 180 + 300 + 400 = 880. The answer is 880.\n\nQ:", "answer": "880", "correct": true}

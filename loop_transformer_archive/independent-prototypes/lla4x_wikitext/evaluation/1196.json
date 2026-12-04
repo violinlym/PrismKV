@@ -1,0 +1,1 @@
+{"index": 1196, "task": "gsm8k", "doc_id": 1177, "text": " There are 12 boys and 12 girls. One-third of the girls are on varsity. 12 / 3 = 4. One-fourth of the boys are on varsity. 12 / 4 = 3. So 4 + 3 = 7 are on varsity. 12 - 7 = 5 are not on varsity. The answer is 5.\n\nQ:", "answer": "5", "correct": false}

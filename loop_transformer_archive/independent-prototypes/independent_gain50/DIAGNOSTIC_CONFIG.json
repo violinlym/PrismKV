@@ -1,0 +1,16 @@
+{
+  "scope": "16 fixed training-profile sequences, eight teacher-forced decode steps; diagnostic only, no task-accuracy claim",
+  "files": {
+    "gain_cache.py": "d3abc0830391bec0dad9d7f72c1d1f2da2fe7e8e1907c22bc4b54927af232fe8",
+    "profile_gain.py": "2697e1089aa002768cc3a8cb054d0fb370bb46fb2e823b85e3f7b7c03b56a81e"
+  },
+  "training_manifest_sha256": "11e7d07307c34d89ff4d3deefaee491dcf9f02a993bc467369bbbf4cc9bb84af",
+  "policy": "independent K/V per layer/token; heads tied; fixed low {4}, high {1,2,4}; globally ranked cumulative local replacement gain",
+  "limitations": [
+    "No coarse shortlist yet",
+    "Single-token response is not joint output loss",
+    "No resurrection of evicted versions",
+    "Prefill uses eight sampled queries; decode updates on student trajectory"
+  ],
+  "budget": "Native BF16 payload, boolean flags, FP32 cumulative gains and all propagation weights <=50% Full"
+}

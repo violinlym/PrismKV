@@ -1,0 +1,14 @@
+{
+  "files": {
+    "window_cache.py": "40f400cc7073789713f5e5bc3cddc2f60986e31fe5a385276ad7d772cf079b58",
+    "slot_cache_exact.py": "1563d98b7d10272577d62339b5b4a48fc12cd4ef50084129abab5577e646852a",
+    "slot_cache_fast.py": "b1b56b1b6b9fb97830dd436cd8d52b49ae32589fd0e9b667047f9c59932bcafe",
+    "run_slots_fast.py": "7db014e05db01b218601177b6bbf7fd6657e27c895f43a19a0a971237712ff28",
+    "manifest32.json": "2c3644e7a1a6e55d3c19fa9c165a41a4532ea46b3fbb6a27041b87db601df198",
+    "calibration/codec_trained.pt": "5a7fa3d30d287f7b3d572b02fe173cf03fe5d033e83299a8f7ebd7d33fddd439",
+    "calibration/axis_weights_exact.json": "eb7ca7904627a7b1e9c717f06f0eab2e579899c6a8e342770db164d5d816b7eb"
+  },
+  "samples_per_dataset": 32,
+  "window": "min(4, floor((prefix_tokens-1)/16)); budget-derived fallback for short prompts",
+  "cache_cap_with_directory": 0.25
+}

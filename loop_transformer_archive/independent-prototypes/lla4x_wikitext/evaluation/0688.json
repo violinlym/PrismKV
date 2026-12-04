@@ -1,0 +1,1 @@
+{"index": 688, "task": "gsm8k", "doc_id": 663, "text": " James delivers 600 newspapers in a day. He delivers 198 newspapers to District A, some to District B and 209 newspapers to District C. So he delivers 600 - 198 - 209 = 193 newspapers to District B. The answer is 193.\n\nQ:", "answer": "193", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1223, "task": "gsm8k", "doc_id": 1205, "text": " The first dog needs to walk 1 mile. The second needs to walk 4 miles. The third needs to walk 3 miles. So in total they need to walk 1 + 4 + 3 = 8 miles. If they need to walk 3 miles per day on average, then the last dog needs to walk 3 * 4 - 8 = 4 miles. The answer is 4.\n\nQ:", "answer": "4", "correct": true}

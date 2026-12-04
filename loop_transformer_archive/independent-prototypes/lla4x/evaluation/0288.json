@@ -1,0 +1,1 @@
+{"index": 288, "task": "gsm8k", "doc_id": 258, "text": " Nancy owes $0.50 for each of 8 books. So she owes 8 * $0.50 = $4.00. She also owes a flat $2.00 fee. So in total, she owes $4.00 + $2.00 = $6.00. The answer is $6.00.\n\nQ:", "answer": "6.00", "correct": true}

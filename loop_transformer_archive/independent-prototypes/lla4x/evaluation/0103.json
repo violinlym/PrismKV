@@ -1,0 +1,1 @@
+{"index": 103, "task": "gsm8k", "doc_id": 71, "text": " The first recipe has 20 instructions. The second recipe has twice as many instructions as the first one. So the second recipe has 2 * 20 = 40 instructions. In total, Kelian has to read 20 + 40 = 60 instructions. The answer is 60.\n\nQ:", "answer": "60", "correct": true}

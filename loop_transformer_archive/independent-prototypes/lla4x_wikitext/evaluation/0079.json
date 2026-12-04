@@ -1,0 +1,1 @@
+{"index": 79, "task": "gsm8k", "doc_id": 47, "text": " John bought 20 blue ties. 20 * $40 = $800. He bought 40 red ties. 40 * $60 = $2400. 2400 + 800 = 3200. The answer is $3200.\n\nQ:", "answer": "3200", "correct": false}

@@ -1,0 +1,1 @@
+{"index": 864, "task": "gsm8k", "doc_id": 840, "text": " The first glue stick has 1/6 left. 1/6 of 12 is 12 * 1/6 = 2. The second glue stick has 2/3 left. 2/3 of 12 is 12 * 2/3 = 8. The third glue stick has 1/2 left. 1/2 of 12 is 12 * 1/2 = 6. The total length of the glue sticks that are not used is 2 + 8 + 6 = 16. The answer is 16.\n\nQ:", "answer": "16", "correct": true}

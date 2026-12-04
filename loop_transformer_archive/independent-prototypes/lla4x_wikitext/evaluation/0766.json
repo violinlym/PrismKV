@@ -1,0 +1,1 @@
+{"index": 766, "task": "gsm8k", "doc_id": 742, "text": " There are 80 students in total. Each class has the same amount of students. So there are 80 / 2 = 40 students in each class. 40% of the students are girls. So 60% of the students are boys. 60% of 40 is 0.6 * 40 = 24. The answer is 24.\n\nQ:", "answer": "24", "correct": true}

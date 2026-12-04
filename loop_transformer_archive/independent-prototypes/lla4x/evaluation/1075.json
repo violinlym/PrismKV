@@ -1,0 +1,1 @@
+{"index": 1075, "task": "gsm8k", "doc_id": 1055, "text": " James normally pays $120 a month. Since he had an accident, he has to pay 60% more. 60% of $120 is $120 * 0.6 = $72. So he pays $120 + $72 = $192 a month. A year has 12 months, so he pays $192 * 12 = $2304 a year. The answer is $2304.\n\nQ:", "answer": "2304", "correct": true}

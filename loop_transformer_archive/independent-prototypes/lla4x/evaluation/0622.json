@@ -1,0 +1,1 @@
+{"index": 622, "task": "gsm8k", "doc_id": 597, "text": " Let the smallest angle be x. Then the other two angles are 2x and 3x. So x + 2x + 3x = 180. 6x = 180. x = 30. The largest angle is 3x = 3 * 30 = 90. The answer is 90.\n\nQ:", "answer": "90", "correct": true}

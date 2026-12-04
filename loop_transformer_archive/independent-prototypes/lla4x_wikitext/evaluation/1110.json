@@ -1,0 +1,1 @@
+{"index": 1110, "task": "gsm8k", "doc_id": 1091, "text": " The orchard sold 2000 apples. Each bag has 10 apples. So the orchard sold 2000 / 10 = 200 bags. The orchard earned 200 * 5 = $1000. The answer is $1000.\n\nQ:", "answer": "1000", "correct": true}

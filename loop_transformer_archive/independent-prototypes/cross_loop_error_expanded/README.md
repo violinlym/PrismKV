@@ -1,0 +1,5 @@
+# GSM8K matched KL ratio expansion
+
+The original seed selects the same 32 prompts as the initial study. A second fixed seed samples 64 additional prompts without replacement from the remaining GSM8K examples. Independent replay and continuous decode use the same greedy Full KV token sequence and measure all actual positions, up to 32 per prompt. Continuous results for the original 32 are reused from the all-step run. Quest's page scoring, sink/recent protection, and FTS routing follow the original experiment. At odd historical lengths Quest rounds its token budget down, while FTS keeps two versions per token.
+
+`bash launch.sh` runs the selected prompts across eight GPUs. `summarize.py` verifies task identities, token alignment, and per-method historical payload equality across both experiments. Within each prompt, KL is averaged over actual decode steps. The reported ratio divides the two across-prompt mean KL values; its interval resamples whole paired prompts. The per-prompt ratio quantiles describe between-prompt variation separately.

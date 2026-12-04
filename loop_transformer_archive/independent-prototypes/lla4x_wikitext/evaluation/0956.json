@@ -1,0 +1,1 @@
+{"index": 956, "task": "gsm8k", "doc_id": 933, "text": " 10 people donated 5 boxes each. So 10 * 5 = 50 boxes. They also had 10 boxes. So in total they had 50 + 10 = 60 boxes. They can fit 2 boxes per table. So they need 60 / 2 = 30 tables. They already own 15 tables. So they need 30 - 15 = 15 new tables. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

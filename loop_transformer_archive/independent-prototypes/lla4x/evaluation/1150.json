@@ -1,0 +1,1 @@
+{"index": 1150, "task": "gsm8k", "doc_id": 1131, "text": " John cuts down an 80-foot tree.  He can make logs out of 80% of it. 80% of 80 is 0.8 * 80 = 64. He cuts it into 4-foot logs. 64 / 4 = 16. From each of those logs, he cuts 5 planks. 16 * 5 = 80. He then sells each plank for $1.2. 80 * 1.2 = 96. The answer is $96.\n\nQ:", "answer": "96", "correct": true}

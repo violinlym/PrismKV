@@ -1,0 +1,1 @@
+{"index": 562, "task": "gsm8k", "doc_id": 533, "text": " The computer cost $1,100. The printer cost $1,100 - $400 = $700. The total cost of the computer, monitors, and printer is $2,400. So the cost of the monitors is $2,400 - $1,100 - $700 = $600. Since there are 2 monitors, each monitor costs $600 / 2 = $300. The answer is $300.\n\nQ:", "answer": "300", "correct": true}

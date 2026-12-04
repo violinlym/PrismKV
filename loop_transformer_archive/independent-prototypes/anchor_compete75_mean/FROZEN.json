@@ -1,0 +1,8 @@
+{
+  "sparse_cache.py": "6afaabe1c939a4ec3255e8f77ef63ea9d9084026d6d3fa5cb2ddd8cfc6693d00",
+  "run_sparse.py": "3e48796e9e04c8cb1a82f3e3daa93fcd31aa762a4717f3db47e543cde69eb7e7",
+  "manifest64.json": "f86a62c59efc43de86b00a3b53e56867f5a96c9e62af3beb65a43a3a02002141",
+  "pipeline.py": "43837600d4c018ffc85666a5aa1a91676083b7f0b797cc5f3e03ff00aa870fc1",
+  "score_candidates.py": "3f0cb407fb2528c647fedb14928512f1b721396fae9693143dae257c7cfd0efd",
+  "summarize_candidates.py": "33970cb5c89ea424bc3645046868f469e52051c3e415af505073da5199f04787"
+}

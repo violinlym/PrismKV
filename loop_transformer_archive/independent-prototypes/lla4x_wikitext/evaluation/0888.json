@@ -1,0 +1,1 @@
+{"index": 888, "task": "gsm8k", "doc_id": 864, "text": " There were 50 students. Each student was given 10 burritos. So in total, they had 50 * 10 = 500. Mr. George ate 20. So in total, they had 500 + 20 = 520. There were 600 burritos. So in total, they had 600 - 520 = 80. The answer is 80.\n\nQ:", "answer": "80", "correct": true}

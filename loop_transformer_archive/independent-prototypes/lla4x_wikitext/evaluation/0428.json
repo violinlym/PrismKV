@@ -1,0 +1,1 @@
+{"index": 428, "task": "gsm8k", "doc_id": 399, "text": " Alice is 7 years older than Beth. Beth is 5 years older than Erica. So Alice is 7 + 5 = 12 years older than Erica. If Erica is 30 years old, then Alice is 30 + 12 = 42 years old. The difference between the ages of Alice and Erica is 42 - 30 = 12. The answer is 12.\n\nQ:", "answer": "12", "correct": true}

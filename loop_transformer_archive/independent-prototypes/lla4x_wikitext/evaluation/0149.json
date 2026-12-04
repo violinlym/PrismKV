@@ -1,0 +1,1 @@
+{"index": 149, "task": "gsm8k", "doc_id": 118, "text": " There were originally 2 containers. Each container had 5 vehicles. So in total there were 2 * 5 = 10 vehicles. After more containers were brought in, there were 30 vehicles. So there must have been 30 - 10 = 20. The answer is 20.\n\nQ:", "answer": "20", "correct": false}

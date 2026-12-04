@@ -1,0 +1,1 @@
+{"index": 1141, "task": "gsm8k", "doc_id": 1122, "text": " 5 workers are available to work on the order. 2 of the workers produce 6 toys an hour, and another 2 workers produce 4 toys an hour. So 2 * 6 = 12 and 2 * 4 = 8. 12 + 8 = 20. 20 * 10 = 200. 400 - 200 = 200. 200 / 20 = 10. The answer is 10.\n\nQ:", "answer": "10", "correct": false}

@@ -1,0 +1,388 @@
+{
+  "state": "running",
+  "started": 1794796084.5265448,
+  "methods": [
+    "full",
+    "fts_exact",
+    "anchor50",
+    "anchor75"
+  ],
+  "bands": [
+    16384,
+    32768
+  ],
+  "items_per_band": 1300,
+  "tasks_per_band": 13,
+  "items_per_task": 100,
+  "workers": [
+    {
+      "gpu": 0,
+      "method": "anchor50",
+      "pid": 786116,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu0_anchor50.log"
+    },
+    {
+      "gpu": 1,
+      "method": "anchor75",
+      "pid": 786117,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu1_anchor75.log"
+    },
+    {
+      "gpu": 4,
+      "method": "full",
+      "pid": 786118,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu4_full.log"
+    },
+    {
+      "gpu": 5,
+      "method": "fts_exact",
+      "pid": 786119,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu5_fts_exact.log"
+    },
+    {
+      "gpu": 6,
+      "method": "full",
+      "pid": 786120,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu6_full.log"
+    },
+    {
+      "gpu": 7,
+      "method": "fts_exact",
+      "pid": 786121,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu7_fts_exact.log"
+    },
+    {
+      "gpu": 3,
+      "method": "anchor75",
+      "pid": 790069,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu3_anchor75.log"
+    },
+    {
+      "gpu": 2,
+      "method": "anchor50",
+      "pid": 791427,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu2_anchor50.log"
+    },
+    {
+      "gpu": 0,
+      "method": "anchor50",
+      "pid": 792573,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu0_anchor50_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 1,
+      "method": "anchor75",
+      "pid": 792574,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu1_anchor75_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 2,
+      "method": "anchor50",
+      "pid": 792575,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu2_anchor50_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 3,
+      "method": "anchor75",
+      "pid": 792576,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu3_anchor75_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 5,
+      "method": "fts_exact",
+      "pid": 792577,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu5_fts_exact_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 7,
+      "method": "fts_exact",
+      "pid": 792578,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu7_fts_exact_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 1,
+      "method": "full",
+      "pid": 795715,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu1_full_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 3,
+      "method": "full",
+      "pid": 795716,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/gpu3_full_16k_extra.log",
+      "bands": [
+        "16k"
+      ]
+    }
+  ],
+  "score_protocol": "official RULER metrics; equal task macro",
+  "budget": "anchor50 <=50% Full KV including metadata; anchor75 <=25% including metadata",
+  "32k_smoke": "anchor50 and anchor75 passed",
+  "32k_smoke_anchor75": "passed",
+  "throughput_adjustment": "extra 16K workers for anchor50, anchor75 and FTS; Full remains one/GPU to avoid 16K/32K overlap OOM; two Full 16K workers co-located with low-memory anchor75; 32K Anchor jobs start concurrently on memory-safe GPUs 0,2,5,7",
+  "updated": 1794797359.013071,
+  "anchor_workers_state": "running_compiled_exact_allocator",
+  "anchor_stopped_at": 1794796535.5805993,
+  "fast_workers": [
+    {
+      "gpu": 0,
+      "method": "anchor50",
+      "lane": 0,
+      "pid": 814144,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu0_anchor50_lane0.log",
+      "bands": [
+        "16k",
+        "32k"
+      ],
+      "detached_child_pid": 814152
+    },
+    {
+      "gpu": 0,
+      "method": "anchor50",
+      "lane": 1,
+      "pid": 814145,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu0_anchor50_lane1.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 1,
+      "method": "anchor75",
+      "lane": 0,
+      "pid": 814146,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu1_anchor75_lane0.log",
+      "bands": [
+        "16k",
+        "32k"
+      ],
+      "detached_child_pid": 814153
+    },
+    {
+      "gpu": 1,
+      "method": "anchor75",
+      "lane": 1,
+      "pid": 814147,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu1_anchor75_lane1.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 2,
+      "method": "anchor50",
+      "lane": 0,
+      "pid": 814148,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu2_anchor50_lane0.log",
+      "bands": [
+        "16k",
+        "32k"
+      ],
+      "detached_child_pid": 814154
+    },
+    {
+      "gpu": 2,
+      "method": "anchor50",
+      "lane": 1,
+      "pid": 814149,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu2_anchor50_lane1.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 3,
+      "method": "anchor75",
+      "lane": 0,
+      "pid": 814150,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu3_anchor75_lane0.log",
+      "bands": [
+        "16k",
+        "32k"
+      ],
+      "detached_child_pid": 814155
+    },
+    {
+      "gpu": 3,
+      "method": "anchor75",
+      "lane": 1,
+      "pid": 814151,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu3_anchor75_lane1.log",
+      "bands": [
+        "16k"
+      ]
+    },
+    {
+      "gpu": 0,
+      "method": "anchor50",
+      "pid": 816593,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu0_anchor50_32k.log",
+      "bands": [
+        "32k"
+      ]
+    },
+    {
+      "gpu": 2,
+      "method": "anchor50",
+      "pid": 816595,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu2_anchor50_32k.log",
+      "bands": [
+        "32k"
+      ]
+    },
+    {
+      "gpu": 5,
+      "method": "anchor75",
+      "pid": 816596,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu5_anchor75_32k.log",
+      "bands": [
+        "32k"
+      ]
+    },
+    {
+      "gpu": 7,
+      "method": "anchor75",
+      "pid": 816597,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/fast_gpu7_anchor75_32k.log",
+      "bands": [
+        "32k"
+      ]
+    }
+  ],
+  "allocator_parity": "125 synthetic masks plus same 16K smoke generated_ids/KV bytes/coverage for 50% and 75%",
+  "gpu_limit": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gpu_4_to_7_state": "released_by_user_request",
+  "gpu_limit_updated": 1794798028.775508,
+  "stopped_gpu_4_to_7": [
+    [
+      4,
+      "full",
+      786118
+    ],
+    [
+      5,
+      "fts_exact",
+      786119
+    ],
+    [
+      6,
+      "full",
+      786120
+    ],
+    [
+      7,
+      "fts_exact",
+      786121
+    ],
+    [
+      5,
+      "fts_exact",
+      792577
+    ],
+    [
+      7,
+      "fts_exact",
+      792578
+    ],
+    [
+      5,
+      "anchor75",
+      816596
+    ],
+    [
+      7,
+      "anchor75",
+      816597
+    ]
+  ],
+  "stopped_16k_extra_anchor": [
+    814145,
+    814147,
+    814149,
+    814151
+  ],
+  "detached_fast_band_launchers": [
+    [
+      814144,
+      814152
+    ],
+    [
+      814146,
+      814153
+    ],
+    [
+      814148,
+      814154
+    ],
+    [
+      814150,
+      814155
+    ]
+  ],
+  "four_gpu_workers": [
+    {
+      "gpu": 0,
+      "method": "fts_exact",
+      "band": "16k",
+      "pid": 823072,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/limit4_gpu0_fts_exact_16k.log"
+    },
+    {
+      "gpu": 2,
+      "method": "fts_exact",
+      "band": "16k",
+      "pid": 823073,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/limit4_gpu2_fts_exact_16k.log"
+    },
+    {
+      "gpu": 1,
+      "method": "anchor75",
+      "band": "32k",
+      "pid": 823074,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/limit4_gpu1_anchor75_32k.log"
+    },
+    {
+      "gpu": 3,
+      "method": "anchor75",
+      "band": "32k",
+      "pid": 823075,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/limit4_gpu3_anchor75_32k.log"
+    },
+    {
+      "gpu": 0,
+      "method": "anchor50",
+      "band": "32k",
+      "pid": 840071,
+      "log": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/logs/limit4_gpu0_anchor50_32k_priority.log"
+    }
+  ],
+  "anchor50_32k_state": "paused_due_4gpu_memory_overlap; resume after both anchor50 and FTS 16K complete",
+  "anchor50_32k_stopped": [],
+  "fts16_gpu0_state": "paused_for_early_anchor50_32k"
+}

@@ -1,0 +1,1 @@
+{"index": 890, "task": "gsm8k", "doc_id": 866, "text": " Let's denote the number of books Fawn has as F. Then Anne has F - 12 books, and Sofie has (F - 12) + 25 = F + 13 books. The total number of books is F + (F - 12) + (F + 13) = 85. Simplifying, we get 3F + 1 = 85. So, 3F = 84, and F = 28. The answer is 28.\n\nQ:", "answer": "28", "correct": true}

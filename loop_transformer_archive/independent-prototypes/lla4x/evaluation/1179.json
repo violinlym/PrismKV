@@ -1,0 +1,1 @@
+{"index": 1179, "task": "gsm8k", "doc_id": 1160, "text": " The total number of reports received last week is 5168. The number of reports received on Monday and Tuesday is 1907. The number of reports received on Thursday and Friday is 2136. So the number of reports received on Wednesday is 5168 - 1907 - 2136 = 1125. The answer is 1125.\n\nQ:", "answer": "1125", "correct": true}

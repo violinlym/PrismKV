@@ -1,0 +1,1 @@
+{"index": 971, "task": "gsm8k", "doc_id": 948, "text": " The commission on each New York Times is 10% of $5 = $0.50. The commission on each Wall Street Journal is 8% of $15 = $1.20. The total commission is (6 * $0.50) + (10 * $1.20) = $3 + $12 = $15. The answer is $15.\n\nQ:", "answer": "15", "correct": true}

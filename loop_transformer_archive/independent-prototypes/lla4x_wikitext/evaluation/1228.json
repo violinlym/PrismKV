@@ -1,0 +1,1 @@
+{"index": 1228, "task": "gsm8k", "doc_id": 1210, "text": " There are 10 packs of balloons. Each pack has 30 balloons. So in total there are 10 * 30 = 300 balloons. By the end of the afternoon, 12 balloons are left. So they threw 300 - 12 = 288 balloons. The answer is 288.\n\nQ:", "answer": "288", "correct": true}

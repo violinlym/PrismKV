@@ -1,0 +1,14 @@
+{
+  "prompt_tokens": 385,
+  "legacy_dense_vs_chunked_logits_max_abs_diff": 0.125,
+  "scope": "GPU vs CPU KV storage with identical chunked prefill; all long-context methods must use this same attention path",
+  "prefill_logits_max_abs_diff": 0.0,
+  "all_native_kv_bitwise_equal": true,
+  "decode_logits_max_abs_diff": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "host_cache_bytes": 305135616,
+  "note": "If chunked arithmetic differs, quantify before accepting; no assertion of full bitwise equivalence from short test alone."
+}

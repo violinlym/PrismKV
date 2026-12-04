@@ -1,0 +1,1 @@
+{"index": 1139, "task": "gsm8k", "doc_id": 1120, "text": " John visits his parents twice a month.  It takes him 2 hours to drive there at a speed of 70 mph.  So the distance is 2 * 70 = 140 miles.  Considering the round trip, the total distance is 140 * 2 = 280 miles. The answer is 280.\n\nQ:", "answer": "280", "correct": false}

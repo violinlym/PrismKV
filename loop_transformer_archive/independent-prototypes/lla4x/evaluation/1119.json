@@ -1,0 +1,1 @@
+{"index": 1119, "task": "gsm8k", "doc_id": 1100, "text": " Bobby takes a 30 min lunch and 2 15 minutes breaks per day. So in total, he takes 30 + 2 * 15 = 30 + 30 = 60 min. After 5 days, he takes 5 * 60 = 300 min. 300 min = 5 hours. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

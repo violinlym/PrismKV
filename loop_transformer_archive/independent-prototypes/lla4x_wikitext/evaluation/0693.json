@@ -1,0 +1,1 @@
+{"index": 693, "task": "gsm8k", "doc_id": 668, "text": " There are 50 employees in the company. 20% of the employees are management. 20% of 50 = 0.2 * 50 = 10. Out of this 10, only 30% oversee the entire company. 30% of 10 = 0.3 * 10 = 3. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

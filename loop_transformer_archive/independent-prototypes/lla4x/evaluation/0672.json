@@ -1,0 +1,1 @@
+{"index": 672, "task": "gsm8k", "doc_id": 647, "text": " Bill can dig 4 feet/hour through soil. He can dig 4 / 2 = 2 feet/hour through clay. He has to dig 24 feet of soil. It will take him 24 / 4 = 6 hours. He has to dig 8 feet of clay. It will take him 8 / 2 = 4 hours. It will take him 6 + 4 = 10 hours. The answer is 10.\n\nQ:", "answer": "10", "correct": true}

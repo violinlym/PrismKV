@@ -1,0 +1,1 @@
+{"index": 160, "task": "gsm8k", "doc_id": 130, "text": " There are 60 elves originally. A third of the elves quit. 60 / 3 = 20. So 60 - 20 = 40. Then 10 of the remaining elves quit. 40 - 10 = 30. The answer is 30.\n\nQ:", "answer": "30", "correct": true}

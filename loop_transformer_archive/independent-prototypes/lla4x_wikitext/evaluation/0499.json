@@ -1,0 +1,1 @@
+{"index": 499, "task": "gsm8k", "doc_id": 470, "text": " The pen cost $2. The paper cost $1 less than three times the price of the pen. So the paper cost 3 * $2 - $1 = $5. The total cost is $2 + $5 = $7. The cashier gave $10. So the change is $10 - $7 = $3. The answer is $3.\n\nQ:", "answer": "3", "correct": true}

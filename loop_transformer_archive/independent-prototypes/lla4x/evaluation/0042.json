@@ -1,0 +1,1 @@
+{"index": 42, "task": "gsm8k", "doc_id": 10, "text": " The number of downloads in the first month was 60. The number of downloads in the second month was 3 * 60 = 180. The number of downloads in the third month was 180 - 0.3 * 180 = 126. The total number of downloads over the three months was 60 + 180 + 126 = 366. The answer is 366.\n\nQ:", "answer": "366", "correct": true}

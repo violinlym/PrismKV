@@ -1,0 +1,1 @@
+{"index": 1050, "task": "gsm8k", "doc_id": 1027, "text": " The first package has 2 sandwiches for $3. The second has 4 sandwiches for $6. The third has 8 sandwiches. The price is proportional, so the price of the third package will be $9. The answer is $9.\n\nQ:", "answer": "9", "correct": false}

@@ -1,0 +1,1 @@
+{"index": 529, "task": "gsm8k", "doc_id": 500, "text": " Let's denote the number of insects Bodhi found as B. Then David found B/2, and Lily found B/2 + 7. The total is B + B/2 + B/2 + 7 = 43. Simplifying, 2B + 7 = 43. So 2B = 36, and B = 18. David found 18/2 = 9, and Lily found 9 + 7 = 16. The answer is 16.\n\nQ:", "answer": "16", "correct": true}

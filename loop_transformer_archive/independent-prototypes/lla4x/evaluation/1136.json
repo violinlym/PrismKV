@@ -1,0 +1,1 @@
+{"index": 1136, "task": "gsm8k", "doc_id": 1117, "text": " The light blinks 255 times in 5 minutes. So it blinks 255 / 5 = 51 times in 1 minute. To blink 459 times, it will take 459 / 51 = 9 minutes. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

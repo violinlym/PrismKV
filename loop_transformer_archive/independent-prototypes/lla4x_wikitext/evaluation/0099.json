@@ -1,0 +1,1 @@
+{"index": 99, "task": "gsm8k", "doc_id": 67, "text": " There were 175 diamonds. There were 35 fewer rubies than diamonds. So there were 175 - 35 = 140 rubies. There were twice the number of emeralds than the rubies. So there were 140 * 2 = 280 emeralds. In total there were 175 + 140 + 280 = 595 gems. The answer is 595.\n\nQ:", "answer": "595", "correct": true}

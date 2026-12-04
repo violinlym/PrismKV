@@ -1,0 +1,1 @@
+{"index": 1030, "task": "gsm8k", "doc_id": 1007, "text": " There are 9 red sticks. There are 5 more blue sticks than red. So there are 9 + 5 = 14 blue sticks. The number of yellow sticks is 3 less than the blue sticks. So there are 14 - 3 = 11 yellow sticks. In total, there are 9 + 14 + 11 = 34 sticks. The answer is 34.\n\nQ:", "answer": "34", "correct": true}

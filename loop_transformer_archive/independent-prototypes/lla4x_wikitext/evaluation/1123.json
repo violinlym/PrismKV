@@ -1,0 +1,1 @@
+{"index": 1123, "task": "gsm8k", "doc_id": 1104, "text": " Chris is 4. Ben is 2 times older than Chris. So Ben is 2 * 4 = 8. Caroline is 3 times older than Ben. So Caroline is 3 * 8 = 24. The answer is 24.\n\nQ:", "answer": "24", "correct": true}

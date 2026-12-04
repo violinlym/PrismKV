@@ -1,0 +1,1 @@
+{"index": 1224, "task": "gsm8k", "doc_id": 1206, "text": " The house is worth $250,000. 40% of that is 0.4 * $250,000 = $100,000. 60% of that is 0.6 * $100,000 = $60,000. The answer is $100,000 - $60,000 = $40,000.\n\nQ:", "answer": "100000", "correct": false}

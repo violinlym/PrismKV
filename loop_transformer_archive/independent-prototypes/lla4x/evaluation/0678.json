@@ -1,0 +1,1 @@
+{"index": 678, "task": "gsm8k", "doc_id": 653, "text": " Sally\u2019s bank account started with $200. It now holds $420. So she has received $420 - $200 = $220. Her weekly wage should be $300. So $300 - $220 = $80 were withheld. The answer is $80.\n\nQ:", "answer": "80", "correct": true}

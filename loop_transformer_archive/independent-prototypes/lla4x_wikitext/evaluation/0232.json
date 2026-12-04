@@ -1,0 +1,1 @@
+{"index": 232, "task": "gsm8k", "doc_id": 202, "text": " There are 10 acres. Each acre produces 5 tons of grapes. So in total, there are 10 * 5 = 50 tons of grapes. Each ton of grapes makes 2 barrels of wine. So in total, there are 50 * 2 = 100 barrels of wine. The answer is 100.\n\nQ:", "answer": "100", "correct": true}

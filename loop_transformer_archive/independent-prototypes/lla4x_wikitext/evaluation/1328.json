@@ -1,0 +1,1 @@
+{"index": 1328, "task": "gsm8k", "doc_id": 1312, "text": " They get 6 reservations a night. They normally order 2 meals that cost $5 each and a $5 bottle of wine. So they make 6 * (2 * 5 + 5) = 6 * 15 = 90. They are open 2 days a week. So they make 90 * 2 = 180. The answer is 180.\n\nQ:", "answer": "180", "correct": true}

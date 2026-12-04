@@ -1,0 +1,1 @@
+{"index": 243, "task": "gsm8k", "doc_id": 213, "text": " On the first day, Sloane counted 100 customers. On the second day, she counted 100 + 50 = 150 customers. So by the third day, she counted 100 + 150 + x = 500. 250 + x = 500. x = 250. The answer is 250.\n\nQ:", "answer": "250", "correct": true}

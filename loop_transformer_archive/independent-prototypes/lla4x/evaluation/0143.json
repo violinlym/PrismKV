@@ -1,0 +1,1 @@
+{"index": 143, "task": "gsm8k", "doc_id": 112, "text": " There are 4 teachers. Each teacher has 2 lessons per day. So in total, there are 4 x 2 = 8 lessons per day. The whiteboard is cleaned 3 times per lesson. So in total, the whiteboard is cleaned 8 x 3 = 24 times per day. The answer is 24.\n\nQ:", "answer": "24", "correct": true}

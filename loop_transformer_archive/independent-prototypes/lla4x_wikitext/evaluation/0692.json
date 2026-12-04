@@ -1,0 +1,1 @@
+{"index": 692, "task": "gsm8k", "doc_id": 667, "text": " The game is 4 quarters that are each 12 minutes long. So the game is 4 * 12 = 48 minutes long. In the last quarter, there was a tie so the game was extended for five minutes. So the game is 48 + 5 = 53 minutes long. The answer is 53.\n\nQ:", "answer": "53", "correct": true}

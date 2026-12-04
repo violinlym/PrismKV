@@ -1,0 +1,1 @@
+{"index": 1064, "task": "gsm8k", "doc_id": 1043, "text": " There are 26 countries. In each country, there are 5 cities. So in total there are 26 * 5 = 130 cities. In each city, there are 1000 people. So in total there are 130 * 1000 = 130000 people. The answer is 130000.\n\nQ:", "answer": "130000", "correct": true}

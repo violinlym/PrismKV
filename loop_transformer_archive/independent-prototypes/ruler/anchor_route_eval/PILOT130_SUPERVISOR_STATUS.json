@@ -1,0 +1,11 @@
+{
+  "state": "error",
+  "updated": 1794828758.4118192,
+  "gpu_limit": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/pilot130_supervisor.py\", line 119, in <module>\n    main()\n  File \"/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/ruler/anchor_route_eval/pilot130_supervisor.py\", line 103, in main\n    raise RuntimeError(f'{key} failed after two retries')\nRuntimeError: ('32k', 'anchor75') failed after two retries\n"
+}

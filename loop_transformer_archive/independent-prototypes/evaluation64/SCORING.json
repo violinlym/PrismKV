@@ -1,0 +1,8 @@
+{
+  "math_source": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/main/lm_eval/tasks/hendrycks_math/utils.py",
+  "download_sha256": "8332e42f23c62043b23d74ee6d3934f997b209cd60a1ad45b7882d6b00929d5c",
+  "math_rule": "Last boxed answer, normalized-string equivalence; no symbolic algebra equivalence",
+  "gsm_rule": "Explicit answer numeric, fallback last numeric diagnostic",
+  "code_rule": "EvalPlus 0.3.1; HumanEval base and MBPP plus; cached datasets same versions as pilot",
+  "note": "All methods rescored consistently; not the unavailable original external scorer"
+}

@@ -1,0 +1,1 @@
+{"index": 722, "task": "gsm8k", "doc_id": 697, "text": " Great Grandma Jones has 3 children. Each of her children has 3 children of their own. So there are 3 * 3 = 9 grandchildren. Each of these grandchildren has 3 babies of their own. So there are 9 * 3 = 27 great grand-babies. The answer is 27.\n\nQ:", "answer": "27", "correct": true}

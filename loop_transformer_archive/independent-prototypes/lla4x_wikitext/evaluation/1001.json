@@ -1,0 +1,1 @@
+{"index": 1001, "task": "gsm8k", "doc_id": 978, "text": " The price of the blue car is $100. The red car is 40% cheaper than the blue car. So the price of the red car is $100 - 40% of $100 = $100 - $40 = $60. The total cost of both cars is $100 + $60 = $160. The answer is $160.\n\nQ:", "answer": "160", "correct": true}

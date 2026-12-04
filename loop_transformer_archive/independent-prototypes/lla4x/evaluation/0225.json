@@ -1,0 +1,1 @@
+{"index": 225, "task": "gsm8k", "doc_id": 195, "text": " A pencil costs $1.20 and an eraser costs $0.30. So a pen costs $1.20 + $0.30 = $1.50. 8 pens cost 8 * $1.50 = $12. The answer is $12.\n\nQ:", "answer": "12", "correct": true}

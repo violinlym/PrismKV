@@ -1,0 +1,1 @@
+{"index": 895, "task": "gsm8k", "doc_id": 871, "text": " Tobias ate 2/5 of the pizza on the first day. 2/5 of 60 is 24. He ate 10 pieces on the second day. 24 + 10 = 34. On the third day, he ate 7/13 of the remaining pieces. 60 - 34 = 26. 7/13 of 26 is 14. 34 + 14 = 48. The answer is 48.\n\nQ:", "answer": "48", "correct": true}

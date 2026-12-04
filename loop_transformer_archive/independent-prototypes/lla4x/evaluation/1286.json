@@ -1,0 +1,1 @@
+{"index": 1286, "task": "gsm8k", "doc_id": 1268, "text": " There are 4 blue blocks. There are twice as many yellow blocks, so there are 4 * 2 = 8 yellow blocks. There are 32 blocks in total. So there are 32 - 4 - 8 = 20 red blocks. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1144, "task": "gsm8k", "doc_id": 1125, "text": " John has 3 bags of 10 ounces each. So he has 3 * 10 = 30 ounces. Each ounce has 30 M&M. So he has 30 * 30 = 900 M&M. He puts 10 in each small bag. So he can make 900 / 10 = 90 small bags. The answer is 90.\n\nQ:", "answer": "90", "correct": true}

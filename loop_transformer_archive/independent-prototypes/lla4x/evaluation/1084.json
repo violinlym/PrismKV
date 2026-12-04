@@ -1,0 +1,1 @@
+{"index": 1084, "task": "gsm8k", "doc_id": 1064, "text": " On Monday, 32 classes visited. On Tuesday, 32 * 2 = 64 classes visited. On Wednesday, 32 * 3 = 96 classes visited. On Thursday, 30 classes visited. On Friday, 25 classes visited. In total, 32 + 64 + 96 + 30 + 25 = 247 classes visited. The answer is 247.\n\nQ:", "answer": "247", "correct": true}

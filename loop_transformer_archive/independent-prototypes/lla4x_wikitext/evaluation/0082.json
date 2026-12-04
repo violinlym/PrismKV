@@ -1,0 +1,1 @@
+{"index": 82, "task": "gsm8k", "doc_id": 50, "text": " There are 252 eggs per day. There are 7 days in a week. So in a week, there are 252 * 7 = 1764 eggs. There are 12 eggs in a dozen. So there are 1764 / 12 = 147 dozen eggs. He sells them for $2 per dozen. So he makes 147 * 2 = $294. The answer is $294.\n\nQ:", "answer": "294", "correct": true}

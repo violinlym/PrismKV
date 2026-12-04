@@ -1,0 +1,1 @@
+{"index": 250, "task": "gsm8k", "doc_id": 220, "text": " It takes Carmen 10 minutes to finish a crossword puzzle. 3 crossword puzzles take 10 * 3 = 30 minutes. It takes Carmen 5 minutes to finish a sudoku puzzle. 8 sudoku puzzles take 5 * 8 = 40 minutes. 30 + 40 = 70. The answer is 70.\n\nQ:", "answer": "70", "correct": true}

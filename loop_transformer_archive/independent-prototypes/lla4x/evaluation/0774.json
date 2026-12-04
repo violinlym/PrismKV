@@ -1,0 +1,1 @@
+{"index": 774, "task": "gsm8k", "doc_id": 750, "text": " Candy rents 60 chairs each day. So in 4 weeks, she will rent 60 * 20 = 1200 chairs. On weekends, she rents 100 chairs each day. So in 4 weeks, she will rent 100 * 8 = 800 chairs. In total, she will rent 1200 + 800 = 2000 chairs. The answer is 2000.\n\nQ:", "answer": "2000", "correct": false}

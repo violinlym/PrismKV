@@ -1,0 +1,1 @@
+{"index": 195, "task": "gsm8k", "doc_id": 165, "text": " The computer costs \u20ac1090. The scanner costs \u20ac157. The CD burner costs \u20ac74. The printer costs \u20ac102. So the total cost is 1090 + 157 + 74 + 102 = 1423. The answer is 1500 - 1423 = 77.\n\nQ:", "answer": "1500", "correct": false}

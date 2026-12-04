@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "v2_75_kv23_near_t995": {
+      "gsm8k": 66.67,
+      "math500": 71.67,
+      "mbpp_plus": 51.67
+    },
+    "v2_75_ha23_hn_t995": {
+      "gsm8k": 65.0,
+      "math500": 68.33,
+      "mbpp_plus": 46.67
+    },
+    "v2_50_R3_near_t99": {
+      "gsm8k": 65.0,
+      "math500": 66.67,
+      "mbpp_plus": 38.33
+    },
+    "v2_50_R3_near_t995": {
+      "gsm8k": 68.33,
+      "math500": 68.33,
+      "mbpp_plus": 46.67
+    }
+  },
+  "lives": {
+    "v2_75_kv23_near_t995": {
+      "gsm8k": 91.4,
+      "math500": 85.8,
+      "mbpp_plus": 86.3
+    },
+    "v2_75_ha23_hn_t995": {
+      "gsm8k": 91.3,
+      "math500": 85.8,
+      "mbpp_plus": 86.6
+    },
+    "v2_50_R3_near_t99": {
+      "gsm8k": 86.5,
+      "math500": 78.3,
+      "mbpp_plus": 79.1
+    },
+    "v2_50_R3_near_t995": {
+      "gsm8k": 91.5,
+      "math500": 85.4,
+      "mbpp_plus": 85.8
+    }
+  }
+}

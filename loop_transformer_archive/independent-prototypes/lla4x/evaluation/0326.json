@@ -1,0 +1,1 @@
+{"index": 326, "task": "gsm8k", "doc_id": 297, "text": " Sam's target is 120 crates. He was closed on Monday and Friday. So he only had 5 days to sell. He sold 20 on the weekend. On Tuesday he sold 15. On Wednesday 12. On Thursday 18. So in total he sold 20 + 15 + 12 + 18 = 65. He was off by 120 - 65 = 55. The answer is 55.\n\nQ:", "answer": "55", "correct": true}

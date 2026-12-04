@@ -1,0 +1,1 @@
+{"index": 848, "task": "gsm8k", "doc_id": 824, "text": " Kimberly bought 8 packages of cat food. Each package contained 11 tins. So she bought 8 * 11 = 88 tins of cat food. She also bought 6 packages of dog food. Each package contained 6 tins. So she bought 6 * 6 = 36 tins of dog food. The difference is 88 - 36 = 52. The answer is 52.\n\nQ:", "answer": "52", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1191, "task": "gsm8k", "doc_id": 1172, "text": " On Monday, Alice counted 3 puffs of clouds. On Tuesday, she counted 3 * 2 = 6. On Wednesday, she counted 6 * 2 = 12. On Thursday, she counted 12 * 2 = 24. On Friday, she counted 24 * 2 = 48. In total, she counted 3 + 6 + 12 + 24 + 48 = 93. The answer is 93.\n\nQ:", "answer": "93", "correct": true}

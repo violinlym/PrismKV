@@ -1,0 +1,1 @@
+{"index": 1303, "task": "gsm8k", "doc_id": 1286, "text": " James has 1 quarter, 2 nickels, and 7 dimes. A quarter is worth 25 cents. A nickel is worth 5 cents. A dime is worth 10 cents. So James has 25 + 2 * 5 + 7 * 10 = 25 + 10 + 70 = 105 cents. The answer is 105.\n\nQ:", "answer": "105", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1260, "task": "gsm8k", "doc_id": 1242, "text": " Skyler has 100 hats. Half of the hats are red. So 100 / 2 = 50. The remaining hats are 100 - 50 = 50. 3/5 of the remaining hats are blue. So 3/5 * 50 = 30. The remaining hats are 50 - 30 = 20. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

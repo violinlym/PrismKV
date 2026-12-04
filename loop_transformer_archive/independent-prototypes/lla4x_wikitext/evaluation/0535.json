@@ -1,0 +1,1 @@
+{"index": 535, "task": "gsm8k", "doc_id": 506, "text": " There are 6 dogs. Each dog has 4 legs. So there are 6 * 4 = 24 legs. Each pair of snowshoes costs $12. So 24 / 2 = 12 pairs of snowshoes. 12 * $12 = $144. The answer is $144.\n\nQ:", "answer": "144", "correct": true}

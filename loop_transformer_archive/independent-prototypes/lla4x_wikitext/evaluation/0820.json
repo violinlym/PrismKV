@@ -1,0 +1,1 @@
+{"index": 820, "task": "gsm8k", "doc_id": 796, "text": " The company hires 20 new employees every month. After 3 months, the company has 200 + 20 * 3 = 260 employees. The total amount of money the company pays to its employees after three months is 260 * 4000 = 1,040,000. The answer is 1,040,000.\n\nQ:", "answer": "1040000", "correct": false}

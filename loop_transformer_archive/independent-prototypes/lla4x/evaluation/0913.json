@@ -1,0 +1,1 @@
+{"index": 913, "task": "gsm8k", "doc_id": 889, "text": " Joelle has 5 orchids and 4 African daisies. The orchids have 5 petals each. The daisies have 10 petals each. So the total number of petals on the orchids is 5 * 5 = 25. The total number of petals on the daisies is 4 * 10 = 40. The difference is 40 - 25 = 15. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

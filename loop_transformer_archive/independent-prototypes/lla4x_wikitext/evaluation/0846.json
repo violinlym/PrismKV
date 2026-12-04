@@ -1,0 +1,1 @@
+{"index": 846, "task": "gsm8k", "doc_id": 822, "text": " John does 30 cycles a day. Each cycle has 5 tasks. So he does 30 * 5 = 150 tasks a day. Each task pays $1.20. So he makes 150 * 1.20 = $180 a day. If he works a full 7 day week, he makes 7 * 180 = $1260. The answer is $1260.\n\nQ:", "answer": "1260", "correct": true}

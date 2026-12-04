@@ -1,0 +1,39 @@
+\paragraph{Mask-derived rightward addressing.}
+For one layer, kind, and token, let $m$ be its four-bit retained-version mask.
+Slots are packed in token order, then increasing loop order. Store a single
+32-bit token base offset $b$, instead of four 32-bit logical-loop addresses.
+For a zero-based requested loop $r$, the nearest retained version at or to its
+right has physical ordinal
+\[
+ j(r)=b+\operatorname{popcount}\bigl(m\mathbin{\&}(2^r-1)\bigr).
+\]
+The root bit $m_3$ supplies liveness. If absent, do not issue a memory read and
+mask the corresponding attention logit; a zero vector is not valid context.
+The formula counts retained predecessors, so it needs neither a pointer chain
+nor an explicit search for the next retained loop. Different K/V masks yield
+independent addresses while logical token tags preserve score--value pairing.
+\paragraph{Budget-neutral richer allocation statistics.}
+Across K and V, replacing eight direct addresses with two base offsets saves
+24 bytes per layer/token. Storing six directed replacement costs rather than
+three root-relative costs per kind adds exactly 24 FP32 bytes. The combined
+representation therefore remains at 66 metadata bytes per layer/token:
+4 peak, 4 attention mass, 48 replacement costs, 2 masks, and 8 base offsets.
+The measured packed payload plus these tensors remains within 25\% of Full KV.
+This equality concerns persistent tensor bytes, not temporary allocation work.
+\paragraph{Route-aware marginal allocation.}
+For group $g=(l,X,i)$ and a surviving set $S$ containing loop 4, define
+$D_g(S)=m_{l,i}\sum_r c_g(r,\pi_S(r))$, with diagonal costs zero.
+An extra version competes using
+$[D_g(S)-D_g(S\cup\{s\})]/b_s$, recomputed after selecting a version of
+that group. The reference implementation uses a heap and discards stale
+same-group entries. It is a greedy surrogate optimizer, not a proof of global
+optimality or end-to-end accuracy. Existing unavailable versions remain
+ineligible; the algorithm cannot reconstruct evicted KV.
+\paragraph{Hardware implication and limits.}
+A mask-and-popcount address unit can resolve the irregular K/V layouts with
+small integer operations. A marginal-update unit can use the six-entry cost
+table and at most three affected loop routes, instead of re-reading full KV
+vectors for every budget decision. Global priority selection and repacking
+remain real costs. Neither these mechanisms nor cache-capacity reduction alone
+establish reduced attention FLOPs, HBM traffic, latency, or GPU failure;
+optimized GPU baselines and measured reuse are required.

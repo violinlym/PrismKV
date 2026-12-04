@@ -1,0 +1,1 @@
+{"index": 1098, "task": "gsm8k", "doc_id": 1078, "text": " Melanie has saved 10 toothpicks each week for 12 weeks. So she has saved 10 * 12 = 120 toothpicks. She needs 200 - 120 = 80 more toothpicks. If she saves 10 toothpicks each week, it will take her 80 / 10 = 8 more weeks. The answer is 8.\n\nQ:", "answer": "8", "correct": true}

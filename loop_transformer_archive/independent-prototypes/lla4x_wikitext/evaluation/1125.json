@@ -1,0 +1,1 @@
+{"index": 1125, "task": "gsm8k", "doc_id": 1106, "text": " Marty has 100 centimeters of ribbon. He must cut it into 4 equal parts. So each part will be 100 / 4 = 25 centimeters. Each of the cut parts must be divided into 5 equal parts. So each final cut will be 25 / 5 = 5 centimeters. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

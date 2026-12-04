@@ -1,0 +1,1 @@
+{"index": 407, "task": "gsm8k", "doc_id": 378, "text": " There are 50 socks that need washing. Lindsay washes 10 pairs of socks. 10 pairs of socks is 10 * 2 = 20. She also washes 15 loose socks. 20 + 15 = 35. 50 - 35 = 15. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

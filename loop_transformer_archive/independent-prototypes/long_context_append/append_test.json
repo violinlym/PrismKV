@@ -1,0 +1,10 @@
+{
+  "decode_logit_max_abs_difference": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "native_cache_bitwise_equal": true,
+  "scope": "Short same-query full-model equivalence; no accuracy or speedup claim"
+}

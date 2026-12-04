@@ -1,0 +1,1 @@
+{"index": 875, "task": "gsm8k", "doc_id": 851, "text": " James buys 2 pairs of shoes a month. So in a year, he buys 2 * 12 = 24 pairs of shoes. He spends $2640 on shoes each year. So he spends $2640 / 24 = $110 on average for each pair of shoes. The answer is $110.\n\nQ:", "answer": "110", "correct": true}

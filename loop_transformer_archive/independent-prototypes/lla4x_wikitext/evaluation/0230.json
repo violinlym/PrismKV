@@ -1,0 +1,1 @@
+{"index": 230, "task": "gsm8k", "doc_id": 200, "text": " Baldur gets 5 pails of water every morning and 6 pails of water every afternoon. So he gets 5 + 6 = 11 pails of water every day. Each pail contains 5 liters of water. So he gets 11 * 5 = 55 liters of water every day. The answer is 55.\n\nQ:", "answer": "55", "correct": true}

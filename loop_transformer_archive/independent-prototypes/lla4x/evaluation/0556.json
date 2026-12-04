@@ -1,0 +1,1 @@
+{"index": 556, "task": "gsm8k", "doc_id": 527, "text": " One person can paint half a house in 5 days. So one person can paint a whole house in 5 * 2 = 10 days. If 5 people are painting, it would take 10 / 5 = 2 days. Since there are 24 hours in a day, it would take 2 * 24 = 48 hours. The answer is 48.\n\nQ:", "answer": "48", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 795, "task": "gsm8k", "doc_id": 771, "text": " Bennet sells 20 eggplants for $3 each. So he makes 20 * 3 = $60. He has 25 ears of corn. He wants to make a total of $135. So he needs to make 135 - 60 = $75 from the corn. To make $75, he should sell each ear of corn for 75 / 25 = $3. The answer is $3.\n\nQ:", "answer": "3", "correct": true}

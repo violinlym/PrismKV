@@ -1,0 +1,18 @@
+{
+  "state": "no_eligible_original_contexts",
+  "dataset_revision": "9a77ef56b717057ade24ceab4d273712a0b4f19e",
+  "n": 100,
+  "eligible": 0,
+  "min_prompt_tokens": 95464,
+  "max_prompt_tokens": 132091,
+  "model_context_limit": 65536,
+  "generation_reserve": 2048,
+  "user_policy": "original complete inputs only; no truncation",
+  "judge": "local independent model can be integrated; not downloaded or executed for empty subset",
+  "artifact_hashes": {
+    "AA-LCR_Dataset.csv": "aea5198982436fa774f616964bbeb34716de9e94368a123275b9355765c9b73b",
+    "AA-LCR_extracted-text.zip": "5e839249826f6b9bd5324f0d139089c9dc481ccb3f212a6dfad00c51045d9d8a",
+    "README.md": "a07bb0e510eebe33be1290770efe29981374544212f897e68b753a62ca6aeb16",
+    "prepare.py": "63da32cc50ce537bdc9c40778bc6206dda3dec7394f2735056d367aaced8cf3a"
+  }
+}

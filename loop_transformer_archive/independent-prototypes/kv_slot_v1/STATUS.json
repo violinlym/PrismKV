@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "counts": {
+    "exact_axis_trained_slots96": 128,
+    "trained_codec128": 128
+  },
+  "expected_per_method": 128,
+  "controls_reused": 256,
+  "started": 1794635760.142771,
+  "updated": 1794637049.100217,
+  "errors": [],
+  "workers": []
+}

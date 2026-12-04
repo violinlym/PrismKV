@@ -1,0 +1,1 @@
+{"index": 64, "task": "gsm8k", "doc_id": 32, "text": " John takes care of 10 dogs. Each dog takes .5 hours a day to walk and take care of their business. So in total, John spends 10 * .5 = 5 hours a day taking care of dogs. In a week, John spends 5 * 7 = 35 hours taking care of dogs. The answer is 35.\n\nQ:", "answer": "35", "correct": true}

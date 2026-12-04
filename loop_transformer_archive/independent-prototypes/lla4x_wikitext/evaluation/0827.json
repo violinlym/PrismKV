@@ -1,0 +1,1 @@
+{"index": 827, "task": "gsm8k", "doc_id": 803, "text": " Kris plays for half an hour every day for 2 weeks. So she plays for 14 * 0.5 = 7 hours. Then she plays for 2 hours every day for a week. So she plays for 7 * 2 = 14 hours. In total she plays for 7 + 14 = 21 hours. She needs to play for 30 - 21 = 9 hours. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 326, "task": "gsm8k", "doc_id": 297, "text": " Sam's target is 120 crates. He was closed on Monday and Friday. So he sold 20 crates over the weekend. On Tuesday he sold 15 crates. On Wednesday he sold 12 crates. On Thursday he sold 18 crates. So in total he sold 20 + 15 + 12 + 18 = 65 crates. 120 - 65 = 55. The answer is 55.\n\nQ:", "answer": "55", "correct": true}

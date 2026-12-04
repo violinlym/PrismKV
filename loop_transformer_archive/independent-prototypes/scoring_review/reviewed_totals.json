@@ -1,0 +1,82 @@
+{
+  "scope": "7 methods, identical 64 cases per dataset; current cohort only",
+  "rows": [
+    {
+      "method": "full",
+      "gsm_strict": 38,
+      "gsm_diagnostic": 51,
+      "math": 45,
+      "mbpp_plus": 31,
+      "humaneval_base": 10,
+      "execution_disputes": 0,
+      "total_strict": 124,
+      "total_diagnostic": 137
+    },
+    {
+      "method": "fts_exact",
+      "gsm_strict": 39,
+      "gsm_diagnostic": 49,
+      "math": 45,
+      "mbpp_plus": 31,
+      "humaneval_base": 12,
+      "execution_disputes": 0,
+      "total_strict": 127,
+      "total_diagnostic": 137
+    },
+    {
+      "method": "attention_global64",
+      "gsm_strict": 38,
+      "gsm_diagnostic": 46,
+      "math": 45,
+      "mbpp_plus": 32,
+      "humaneval_base": 10,
+      "execution_disputes": 0,
+      "total_strict": 125,
+      "total_diagnostic": 133
+    },
+    {
+      "method": "attention_local64",
+      "gsm_strict": 39,
+      "gsm_diagnostic": 49,
+      "math": 41,
+      "mbpp_plus": 31,
+      "humaneval_base": 4,
+      "execution_disputes": 0,
+      "total_strict": 115,
+      "total_diagnostic": 125
+    },
+    {
+      "method": "native_anchor50",
+      "gsm_strict": 36,
+      "gsm_diagnostic": 45,
+      "math": 30,
+      "mbpp_plus": 30,
+      "humaneval_base": 9,
+      "execution_disputes": 0,
+      "total_strict": 105,
+      "total_diagnostic": 114
+    },
+    {
+      "method": "independent_gain50",
+      "gsm_strict": 39,
+      "gsm_diagnostic": 50,
+      "math": 29,
+      "mbpp_plus": 30,
+      "humaneval_base": 15,
+      "execution_disputes": 0,
+      "total_strict": 113,
+      "total_diagnostic": 124
+    },
+    {
+      "method": "marginal_gain50",
+      "gsm_strict": 38,
+      "gsm_diagnostic": 49,
+      "math": 40,
+      "mbpp_plus": 31,
+      "humaneval_base": 14,
+      "execution_disputes": 1,
+      "total_strict": 123,
+      "total_diagnostic": 134
+    }
+  ]
+}

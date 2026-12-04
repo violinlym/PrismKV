@@ -1,0 +1,1 @@
+{"index": 938, "task": "gsm8k", "doc_id": 915, "text": " On Tuesday, Bruce worked for 5 hours. On Wednesday, he worked 2 * 5 = 10 hours. On Thursday, he worked 10 - 2 = 8 hours. In total, he worked 5 + 10 + 8 = 23 hours. The answer is 23.\n\nQ:", "answer": "23", "correct": true}

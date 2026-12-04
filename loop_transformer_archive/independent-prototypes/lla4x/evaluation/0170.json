@@ -1,0 +1,1 @@
+{"index": 170, "task": "gsm8k", "doc_id": 140, "text": " There are 20 cars in total. 12 are automatic, 4 are manual. So the rest are semi-automatic. 20 - 12 - 4 = 4. 4 out of 20 are semi-automatic. 4/20 = 0.2. 0.2 * 100 = 20. The answer is 20%.\n\nQ:", "answer": "20", "correct": true}

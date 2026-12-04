@@ -1,0 +1,1 @@
+{"index": 952, "task": "gsm8k", "doc_id": 929, "text": " The bus travels 60 miles per hour for 5 hours. So the bus travels 60 * 5 = 300 miles. The car travels 30 miles per hour for 8 hours. So the car travels 30 * 8 = 240 miles. The bus travels 300 - 240 = 60 miles farther than the car. The answer is 60.\n\nQ:", "answer": "60", "correct": true}

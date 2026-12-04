@@ -1,0 +1,1 @@
+{"index": 44, "task": "gsm8k", "doc_id": 12, "text": " The tree costs $90 to plant. Each year it grows 7 lemons, which he can sell for $1.5 each. So in a year he makes 7 * $1.5 = $10.5. It costs $3 a year to water and feed the tree. So in a year he makes $10.5 - $3 = $7.5. To make $90, it will take $90 / $7.5 = 12 years. The answer is 12.\n\nQ:", "answer": "12", "correct": false}

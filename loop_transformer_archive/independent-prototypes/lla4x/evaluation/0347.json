@@ -1,0 +1,1 @@
+{"index": 347, "task": "gsm8k", "doc_id": 318, "text": " There are 30 boys. There are 3 times as many girls as boys. So there are 3 * 30 = 90 girls. There are 1/10 as many nongendered children as boys. So there are 30 / 10 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.\n\nQ:", "answer": "123", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 635, "task": "gsm8k", "doc_id": 610, "text": " It costs $194 per meter to repave a street. Monica's street is 150 meters long. So it costs 194 * 150 = $29,100. Lewis' street is 490 meters long. So it costs 194 * 490 = $95,060. The difference is 95,060 - 29,100 = $65,960. The answer is $65,960.\n\nQ:", "answer": "65960", "correct": true}

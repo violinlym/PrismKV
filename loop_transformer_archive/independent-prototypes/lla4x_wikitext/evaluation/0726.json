@@ -1,0 +1,1 @@
+{"index": 726, "task": "gsm8k", "doc_id": 701, "text": " There are 12 + 1 + 7 = 20 people. Each seat has room for one person, two drinks, and three snacks. So there are 20 people, 20 * 2 = 40 drinks, and 20 * 3 = 60 snacks. The total cost is 20 * 2 + 40 * 2 + 60 * 2 = 40 + 80 + 120 = 240. The answer is 240.\n\nQ:", "answer": "240", "correct": false}

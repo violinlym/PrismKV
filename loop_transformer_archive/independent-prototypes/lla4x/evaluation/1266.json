@@ -1,0 +1,1 @@
+{"index": 1266, "task": "gsm8k", "doc_id": 1248, "text": " Jason needs to sell 15 cars. For every 25 calls, he gets 1 person to come into the car dealership. So he needs 15 * 25 = 375 calls. For every 2 customers, one will buy a car. So he needs 15 * 2 = 30 customers. The answer is 375.\n\nQ:", "answer": "375", "correct": false}

@@ -1,0 +1,63 @@
+{
+  "status": "Retained promising development prototype; all 16 cases completed; no demonstrated benefit over latent_fts",
+  "prior_art": "HCache intermediate-activation KV reconstruction, EuroSys 2025, https://arxiv.org/abs/2410.05004",
+  "model": "ByteDance/Ouro-1.4B",
+  "model_revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "baseline": "Compare against latent_fts at 25% storage; original fts_exact is ~50% storage",
+  "source_hashes": {
+    "conservative_latent_cache.py": "44642602c7331c5e21e30fdedbaeccb61c9c480ee44fa9086fb7e3f599761b49",
+    "head_facility_cache.py": "6b9b26e56941d539f81bf6ccbfb51fbace832847ea42ec7fec3faf53d212f540",
+    "latent_versions_cache.py": "e7f59eb11fc8dac2ea81d135cc06417c436111bf8fe56d272c26f1cab44c3e37",
+    "native_version_selector.py": "56a9024ebf7fbc4456404f4f1e7ecd85e2b708e602df5668fa8dee6b1907f31e",
+    "pilot_manifest.json": "62d27eace04c4d6fa4bbe6aefde279c6b2d8c5132015d6d56fcc8cdde50ec0c6",
+    "risk_calibration.json": "b7213dc0c2cfd599ee01bc53dd736e0371da5670e585775f2f250d557bcd3991",
+    "run_conservative_pilot.py": "cd7b040a15f07d0f19caca54fd06c0a4b94ff183fa2ac6c6a0071a438d876de0",
+    "slot_allocator.py": "d65f02192f942db2c93987b513cac1bebb0eb79010ce107bf0bf45b96e5e2caa"
+  },
+  "scores": [
+    {
+      "method": "conservative",
+      "task": "gsm8k",
+      "correct": 4,
+      "scored": 4,
+      "generated": 4,
+      "planned": 4,
+      "max_cache_ratio": 0.24999991154325182
+    },
+    {
+      "method": "conservative",
+      "task": "humaneval",
+      "correct": 1,
+      "scored": 4,
+      "generated": 4,
+      "planned": 4,
+      "max_cache_ratio": 0.24999923559052867
+    },
+    {
+      "method": "conservative",
+      "task": "math500",
+      "correct": 3,
+      "scored": 4,
+      "generated": 4,
+      "planned": 4,
+      "max_cache_ratio": 0.24999973021381794
+    },
+    {
+      "method": "conservative",
+      "task": "mbpp_plus",
+      "correct": 3,
+      "scored": 4,
+      "generated": 4,
+      "planned": 4,
+      "max_cache_ratio": 0.24999579231649258
+    }
+  ],
+  "limitations": [
+    "16 development examples only; risk calibration uses the 4 GSM prompts",
+    "Nonuniform allocation matches but does not beat fixed hidden-state endpoints",
+    "K/V route divergence is very small",
+    "25% is persistent cache, not peak VRAM; no speedup claimed",
+    "Existing exact FTS control uses about 50% storage",
+    "First four results precede addition of the all-tasks CLI flag; recorded original source hashes retained"
+  ]
+}

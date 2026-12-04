@@ -1,0 +1,1 @@
+{"index": 273, "task": "gsm8k", "doc_id": 243, "text": " Jason has 1000 minutes per month. He has a 15-minute call with his boss every day. So in 30 days, he has 15 * 30 = 450 minutes. He has 300 extra minutes of call. So in total, he has 450 + 300 = 750 minutes. He has 1000 - 750 = 250 minutes left. The answer is 250.\n\nQ:", "answer": "250", "correct": true}

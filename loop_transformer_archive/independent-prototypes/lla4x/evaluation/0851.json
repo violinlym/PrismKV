@@ -1,0 +1,1 @@
+{"index": 851, "task": "gsm8k", "doc_id": 827, "text": " The shipping cost is $0.35 * 4 + $0.08 * 20 = $1.40 + $1.60 = $3.00. The refund is $32 * 0.75 = $24. The total loss is $3.00 + $32 - $24 = $13. The answer is $13.\n\nQ:", "answer": "13", "correct": false}

@@ -1,0 +1,1 @@
+{"index": 200, "task": "gsm8k", "doc_id": 170, "text": " The hat costs $25. The jacket costs 3 times as much as the hat, so it costs 3 * $25 = $75. The pants cost the average of the costs of the hat and jacket, so it costs ($25 + $75) / 2 = $50. The total cost of each uniform is $25 + $75 + $50 = $150. The answer is $150.\n\nQ:", "answer": "150", "correct": true}

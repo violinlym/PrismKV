@@ -1,0 +1,1 @@
+{"index": 441, "task": "gsm8k", "doc_id": 412, "text": " Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies. 1 dozen = 12 cookies. So she needs 60 / 12 = 5. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

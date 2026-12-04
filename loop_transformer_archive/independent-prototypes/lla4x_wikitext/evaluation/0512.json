@@ -1,0 +1,1 @@
+{"index": 512, "task": "gsm8k", "doc_id": 483, "text": " Gabriel has 20 songs. Luri has 3 times as many songs. 3 * 20 = 60. So Luri has 60 songs. Gabriel can add 100 - 20 = 80 songs. Luri can add 100 - 60 = 40 songs. 80 - 40 = 40. The answer is 40.\n\nQ:", "answer": "40", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 705, "task": "gsm8k", "doc_id": 680, "text": " The maximum load of the elevator is 700 kg. An adult weighs an average of 80 kg. So 8 adults weigh 8 * 80 = 640 kg. Jack weighs 60 kg. So in total they weigh 640 + 60 = 700 kg. The answer is 0.\n\nQ:", "answer": "0", "correct": false}

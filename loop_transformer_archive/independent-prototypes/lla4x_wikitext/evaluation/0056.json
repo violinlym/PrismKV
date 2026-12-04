@@ -1,0 +1,1 @@
+{"index": 56, "task": "gsm8k", "doc_id": 24, "text": " The original price is 100%. The discount is 25%. So the price is 100% - 25% = 75%. 75% of the original price is $19.50. So 100% of the original price is $19.50 / 75% = $26. The answer is $26.\n\nQ:", "answer": "26", "correct": true}

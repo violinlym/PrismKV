@@ -1,0 +1,11 @@
+{
+  "task": "HumanEval/102",
+  "method": "conservative",
+  "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/results/conservative_pilot/014_conservative.json",
+  "source_sha256": "b7bc65596f12e487203102b9f66f5bf9d9d9cf0e947572cc689c4d0be5ca10e6",
+  "scorer": "evalplus 0.3.1; HumanEval base / MBPP plus",
+  "base": "fail",
+  "plus": "not_requested",
+  "solution": "\ndef choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If \n    there's no such number, then the function should return -1.\n\n    For example:\n    choose_num(12, 15) = 14\n    choose_num(13, 12) = -1\n    \"\"\"\n\n# Test cases\nprint(choose_num(12, 15))  # Expected output: 14\nprint(choose_num(13, 12))  # Expected output: -1\nprint(choose_num(1, 10))   # Expected output: 10\nprint(choose_num(1, 1))    # Expected output: -1\nprint(choose_num(10, 10))  # Expected output: 10\nprint(choose_num(10, 11))  # Expected output: 10\nprint(choose_num(11, 10))  # Expected output: -1",
+  "correct": false
+}

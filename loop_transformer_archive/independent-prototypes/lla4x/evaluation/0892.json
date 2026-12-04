@@ -1,0 +1,1 @@
+{"index": 892, "task": "gsm8k", "doc_id": 868, "text": " Greg wants to make 30 * 4 = 120 jello cups. 1 box of jello makes 10 cups. So he needs 120 / 10 = 12 boxes. 12 boxes cost 12 * $1.25 = $15. The answer is $15.\n\nQ:", "answer": "15", "correct": true}

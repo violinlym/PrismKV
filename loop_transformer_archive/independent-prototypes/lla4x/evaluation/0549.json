@@ -1,0 +1,1 @@
+{"index": 549, "task": "gsm8k", "doc_id": 520, "text": " There are 3 grandchildren. Each of them will get a hat, scarf, sweater, mittens, and socks. So in total, there will be 3 * (1 hat + 1 scarf + 1 sweater + 1 mittens + 1 socks) = 3 * (2 + 4 + 12 + 1 + 2) = 3 * 21 = 63. The answer is 63.\n\nQ:", "answer": "63", "correct": true}

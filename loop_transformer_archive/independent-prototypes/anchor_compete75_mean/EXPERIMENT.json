@@ -1,0 +1,19 @@
+{
+  "purpose": "Single-factor root-selection ablation after frozen Max-root candidates underperformed FTS.",
+  "changed": "Only root ranking changes from historical peak to accumulated attention mass.",
+  "unchanged": [
+    "75% compression including metadata",
+    "75% root retention",
+    "20% recent ROOT protection",
+    "independent K/V residual-weighted extra-version ranking",
+    "same 256-case manifest and scoring"
+  ],
+  "caveat": "Mass can still have age bias; this tests Max versus mass, not a complete proxy solution.",
+  "predecessor_scores": {
+    "FTS_strict": 128,
+    "Max75_strict": 94,
+    "Max90_strict": 82
+  },
+  "state": "running",
+  "scheduling": "One short worker on each of GPUs 0,1,4,5 alongside host-offloaded full/FTS. Prior short max allocated 3.764 GiB. Long candidates remain alone."
+}

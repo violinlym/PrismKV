@@ -1,0 +1,1 @@
+{"index": 124, "task": "gsm8k", "doc_id": 92, "text": " James is 10. James is 1 year younger than Corey. So Corey is 10 + 1 = 11. Amy is 2 years younger than Corey. So Amy is 11 - 2 = 9. Amy is 5 years older than Jackson. So Jackson is 9 - 5 = 4. The answer is 4.\n\nQ:", "answer": "4", "correct": true}

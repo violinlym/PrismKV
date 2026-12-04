@@ -1,0 +1,10 @@
+{
+  "K_only_50% (stride2)": 0.000309,
+  "V_only_50% (stride2)": 0.000275,
+  "K_only_25% (stride4)": 0.00031,
+  "V_only_25% (stride4)": 0.000335,
+  "K_only_25% (avg4)": 0.000292,
+  "V_only_25% (cent4)": 0.000282,
+  "K_only_3%  (r31 all)": 0.000504,
+  "V_only_3%  (r31 all)": 0.000364
+}

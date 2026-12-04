@@ -1,0 +1,1 @@
+{"index": 685, "task": "gsm8k", "doc_id": 660, "text": " Let's assume there are x sheep and y geese. The total number of animal heads is 20, so x + y = 20. The total number of animal legs is 70, so 4x + 2y = 70. We can solve this system of equations to find the number of sheep.\n\nQ:", "answer": "None", "correct": false}

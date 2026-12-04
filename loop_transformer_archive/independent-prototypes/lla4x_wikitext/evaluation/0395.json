@@ -1,0 +1,1 @@
+{"index": 395, "task": "gsm8k", "doc_id": 366, "text": " Jane must score at least 42 points in total. She scored 15 points on the first test and 18 points on the second test. So she must score at least 42 - 15 - 18 = 9 points on the third test. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

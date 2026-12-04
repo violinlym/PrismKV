@@ -1,0 +1,1 @@
+{"index": 325, "task": "gsm8k", "doc_id": 296, "text": " Each person consumes 0.2 kg of rice every meal. So in a day, each person consumes 0.2 * 2 = 0.4 kg of rice. 5 people consume 0.4 * 5 = 2 kg of rice in a day. 42 kg of rice will last 42 / 2 = 21 days. 21 days is 21 / 7 = 3 weeks. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

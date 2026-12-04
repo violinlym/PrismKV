@@ -1,0 +1,1 @@
+{"index": 1000, "task": "gsm8k", "doc_id": 977, "text": " Pamela reapplies an ounce of sunscreen every hour she's outside.  Her sunscreen comes in 8-ounce bottles.  While on vacation, if she will be outside 4 hours a day over 8 days, she will need 4 * 8 = 32 ounces. 32 ounces / 8 ounces per bottle = 4 bottles. The answer is 4.\n\nQ:", "answer": "4", "correct": true}

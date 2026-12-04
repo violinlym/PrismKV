@@ -1,0 +1,11 @@
+{
+  "source_sha256": "ad41a37d3672b6e7b0f9a3679e11ca07bb36e94527b59c2c6793c4f6ad759115",
+  "steps": 128,
+  "samples": 16,
+  "methods": [
+    "fts",
+    "global_bundle",
+    "independent_gain"
+  ],
+  "scope": "same training-only samples; teacher-forced trajectory; not task accuracy or proof of free-generation error compounding"
+}

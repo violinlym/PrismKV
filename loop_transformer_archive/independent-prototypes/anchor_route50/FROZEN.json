@@ -1,0 +1,15 @@
+{
+  "summarize_candidates.py": "3fe00200cb5d02a40ba3d87f6f5a17be90aef3d7f528c3d35fbf51ee0a478820",
+  "finalize_audit.py": "805439ac441299a3359064c9ce2c53318ed1c02918ebe24722b10d620220a143",
+  "score_candidates.py": "dbb559de8a601c372061f5085882794c8c8dd45d9c458edcceffcf5ea62ce68c",
+  "test_sparse.py": "244cc85df4cb141e537dddeeb448b4daec9b297569b11ef89381ed7e339dee2a",
+  "scorer_v2.py": "68b0598e4e65d74427fd3d695dbfbab78f28b4251b429339874e737b29342479",
+  "route_gain.py": "d1916dbe8eea3ec661fbc61d66c2cb8fc01756759db7ffecc7658c232056fbda",
+  "pipeline.py": "7e2598c3ba40e4dadfa3381a7c0cb3c829e00efa91da250cda06a4a2d4d07fe5",
+  "run_sparse.py": "e84744c1724a5163cb24b9f71506eba2ffd68450b5eb2b0bbc353fa3df0c3fe6",
+  "base_cache.py": "cc66fdad42d5494f098338ab05c97209063a0a22717b2a87436997ab670c4f31",
+  "sparse_cache.py": "c70cd8447ac85c28d64ded87c13cdfd9ace3dbe778f846fac6580ebb9d53bd74",
+  "audit_results.py": "063441789e0552eb3395c117324f5e28d2ae05f3d49337d74535e4fa7b308975",
+  "manifest64.json": "f86a62c59efc43de86b00a3b53e56867f5a96c9e62af3beb65a43a3a02002141",
+  "EXPERIMENT.json": "e8738ec17c4b1e9af676ebfa0e95a3ae801e8a7a3e48f959e5d88a00a161d784"
+}

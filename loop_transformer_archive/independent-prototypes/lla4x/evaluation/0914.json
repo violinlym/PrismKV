@@ -1,0 +1,1 @@
+{"index": 914, "task": "gsm8k", "doc_id": 890, "text": " There are 100 plants in total. One-fourth of them are indoor plants. So 100 / 4 = 25. The remaining plants are 100 - 25 = 75. Two-thirds of the remaining are outdoor plants. So 75 * 2 / 3 = 50. The remaining plants are 75 - 50 = 25. The answer is 25.\n\nQ:", "answer": "25", "correct": true}

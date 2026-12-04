@@ -1,0 +1,1 @@
+{"index": 746, "task": "gsm8k", "doc_id": 722, "text": " The cost of fixing the pothole is 3 * $25 = $75. The cost of not fixing the pothole is $450. The cost of fixing the pothole and being fined is $75 + $120 = $195. The difference is $450 - $195 = $255. The answer is $255.\n\nQ:", "answer": "255", "correct": true}

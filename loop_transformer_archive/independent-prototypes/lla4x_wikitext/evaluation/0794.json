@@ -1,0 +1,1 @@
+{"index": 794, "task": "gsm8k", "doc_id": 770, "text": " There are 4 vanilla scents and 8 fruity scents. They sell 5 of each of the vanilla scents and 2 of each of the fruity scents. So they sold 5 * 4 = 20 vanilla scents and 2 * 8 = 16 fruity scents. 20 - 16 = 4. The answer is 4.\n\nQ:", "answer": "4", "correct": true}

@@ -1,0 +1,11 @@
+{
+  "steps": 128,
+  "samples": 16,
+  "files": {
+    "allocator.py": "9907ed425747953727da7b2b3467adf1f2e93eb481faf7c117abebb248a3ff2c",
+    "marginal_cache.py": "434ecd00db28a30acb1067d0904afe02def55c23d429f13369ee120879524103",
+    "profile_marginal.py": "073a11426966a05102d9e2c35caea830889a520196620df0aa100a64105e55ce"
+  },
+  "parent_gain_sha256": "d3abc0830391bec0dad9d7f72c1d1f2da2fe7e8e1907c22bc4b54927af232fe8",
+  "scope": "same training-only samples and teacher trajectories; no benchmark accuracy claim"
+}

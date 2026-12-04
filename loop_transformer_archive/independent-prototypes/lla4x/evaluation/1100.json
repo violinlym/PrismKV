@@ -1,0 +1,1 @@
+{"index": 1100, "task": "gsm8k", "doc_id": 1080, "text": " Every second, a bubbling spring creates a new jellyfish. So in 1 minute, 60 new jellyfish are created. In 1 hour, 60 * 60 = 3600 new jellyfish are created. In 4 hours, 3600 * 4 = 14400 new jellyfish are created. The answer is 14400.\n\nQ:", "answer": "14400", "correct": false}

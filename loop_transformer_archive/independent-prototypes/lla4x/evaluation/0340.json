@@ -1,0 +1,1 @@
+{"index": 340, "task": "gsm8k", "doc_id": 311, "text": " Three people eat 3 eggs each day. So in a day, they eat 3 * 3 = 9 eggs. The rest of the family eats 2 eggs each day. So in a day, they eat 2 * 2 = 4 eggs. In a day, the family eats 9 + 4 = 13 eggs. In a week, they eat 13 * 7 = 91 eggs. The answer is 91.\n\nQ:", "answer": "91", "correct": true}

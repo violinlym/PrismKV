@@ -1,0 +1,55 @@
+{
+  "items": 378,
+  "summary": {
+    "full": {
+      "correct": 207,
+      "accuracy": 0.5476190476190477
+    },
+    "fts_exact": {
+      "correct": 208,
+      "accuracy": 0.5502645502645502
+    },
+    "fixed75": {
+      "correct": 136,
+      "accuracy": 0.35978835978835977
+    },
+    "adaptive95": {
+      "correct": 144,
+      "accuracy": 0.38095238095238093
+    }
+  },
+  "paired_adaptive95_minus": {
+    "full": {
+      "delta_accuracy": -0.16666666666666666,
+      "ci95": [
+        -0.21428571428571427,
+        -0.12169312169312169
+      ],
+      "adaptive95_only_correct": 13,
+      "other_only_correct": 76,
+      "mcnemar_exact_p": 5.446803038068455e-12
+    },
+    "fts_exact": {
+      "delta_accuracy": -0.1693121693121693,
+      "ci95": [
+        -0.21428571428571427,
+        -0.12698412698412698
+      ],
+      "adaptive95_only_correct": 8,
+      "other_only_correct": 72,
+      "mcnemar_exact_p": 5.375095844566712e-14
+    },
+    "fixed75": {
+      "delta_accuracy": 0.021164021164021163,
+      "ci95": [
+        -0.013227513227513227,
+        0.05555555555555555
+      ],
+      "adaptive95_only_correct": 27,
+      "other_only_correct": 19,
+      "mcnemar_exact_p": 0.3019956131896606
+    }
+  },
+  "prompt_manifest_sha256": "6f42a7528874584f2b1f19e387f4b412fb9e7bc375d673dcea6fd767a4f9c1a2",
+  "scorer": "EvalPlus 0.3.1 MBPP+ base and plus tests"
+}

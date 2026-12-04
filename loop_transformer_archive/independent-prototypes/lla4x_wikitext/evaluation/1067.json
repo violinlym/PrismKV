@@ -1,0 +1,1 @@
+{"index": 1067, "task": "gsm8k", "doc_id": 1046, "text": " There are 4 painters. They worked 3/8ths of a day every day for 3 weeks. 3 weeks is 21 days. 3/8ths of a day is 3/8 * 24 = 9 hours. So each painter worked 9 hours per day for 21 days. 9 * 21 = 189 hours. The answer is 189.\n\nQ:", "answer": "189", "correct": true}

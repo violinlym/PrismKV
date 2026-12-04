@@ -1,0 +1,145 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\title{Budgeted Anchors and Asymmetric Cross-Loop Versions: Prototype Specification}
+\maketitle
+\paragraph{Scope and correctness.}
+This is a proposed algorithm and accelerator design, not a measured accelerator result.
+Use $L=24$, $R=4$, $H=16$, $d=128$, native BF16. A physical slot contains
+all heads of one token, layer, kind and loop: $b_s=2Hd=4096$ bytes.
+With $N$ cached tokens, $B_{\rm full}=2LRNb_s$ and $B=0.25B_{\rm full}$.
+A token whose root is deleted has lost context at that layer. A logical address
+space with tombstones is not 100\% context retention. Our GPU implementation
+materializes aliased tensors to validate accuracy; it does not measure accelerator speedup.
+Full-cache prefill and temporary reconstruction buffers are reported separately
+from the persistent compressed-cache budget.
+
+\paragraph{A1: peak-driven root reservation.}
+Let $a_{u,l,r,h,i}$ be attention to token $i$ at observation $u$.
+The historical peak and accumulated mean-access statistic are
+\[
+ p_{l,i}^{(t)}=\max_{u\le t,r,h}a_{u,l,r,h,i},\qquad
+ m_{l,i}^{(t)}=m_{l,i}^{(0)}+\sum_{u=1}^t\frac1{RH}\sum_{r,h}a_{u,l,r,h,i}.
+\]
+Prefill $m^{(0)}$ averages all prompt queries, heads and loops; the peak uses
+all of them. Decode adds the current query. Within one request the omitted
+running-mean denominator is common across candidates and does not affect ranking.
+Reserve paired K/V roots at loop 4 for
+\[
+ A_l=W_l\cup\operatorname{Top}_{\lfloor\rho N\rfloor-|W_l|}
+ \{p_{l,i}: i\in E_l\setminus W_l\},
+ \quad W_l=\text{last }\lceil .2N\rceil\text{ tokens}.
+\]
+$E_l$ is the set with physically available roots; discarded roots cannot be
+resurrected. The two prespecified candidates use $\rho=.75$ and $.90$.
+Window protection reserves roots only, not four versions. Peaks protect rare
+observed accesses, but cannot guarantee future importance or absolute survival
+under a finite budget. A1 uses a per-layer root floor; A2's remaining budget is global.
+
+\paragraph{A2: independent global version competition.}
+For kind $X\in\{K,V\}$ and loop $r<4$, define a relative residual against the root:
+\[
+ e_{lXi r}=\frac{\sum_h\|X_{lhi}^{(r)}-X_{lhi}^{(4)}\|_2^2}
+ {\max(\sum_h\|X_{lhi}^{(r)}\|_2^2,\epsilon_{lX})},
+ \quad g_{lXi r}=m_{l,i}\,e_{lXi r}/b_s.
+\]
+The norm floor is $10^{-6}$ times the mean candidate energy in that layer/kind,
+plus $10^{-12}$. Retain the highest-scoring available versions across all
+layers, kinds, tokens and the first three loops, subject to
+\[
+ 2b_s\sum_l|A_l|+b_s\sum_{l,X,i,r<4}z_{lXi r}+B_{\rm meta}\le B,
+ \quad z_{lXi r}\le \mathbf1[i\in A_l].
+\]
+K and V share access weights but have distinct residuals. Neither larger V budgets
+nor shallow-layer sensitivity is imposed: those are hypotheses to profile.
+This initial equal-byte top-score allocator is a heuristic, not an exact
+solution to end-to-end error minimization. Its scores measure replacement by
+the root, not recomputed marginal gains after every other selection.
+A refinement may use $[D(S)-D(S\cup\{r\})]/b_s$ with a measured/calibrated
+replacement cost $D$; that refinement is not implemented in this first candidate.
+Residuals are calculated while all four versions exist (prefill or new token),
+then stored as FP32 metadata. Online attention changes the access weight;
+evicted full-precision versions are never reconstructed.
+
+\paragraph{A3: same-token rightward aliases.}
+Let $S_{lXi}$ contain the retained loop indices and the root 4. Then
+\[
+ \pi(l,X,i,r)=\min\{s\in S_{lXi}:s\ge r\}.
+\]
+K and V may route to different loops. If the root is absent, the route is a
+tombstone and that token receives logit $-\infty$ before softmax. Zero K/V
+buffers are only tensor placeholders; zero keys are never admitted as valid
+attention entries. Rightward refers to loop order, never future token positions.
+The implementation resolves each alias directly to one packed-slot offset,
+not a multi-hop pointer chain. BF16 slot data stay feature-aligned.
+
+\paragraph{Persistent byte accounting.}
+Per layer and token, metadata are: FP32 peak (4 bytes), FP32 access mass (4),
+six FP32 residuals (24), two uint8 version masks (2), and eight int32 direct
+routes (32). Thus $B_{\rm meta}=66LN$. Masks, scores, residuals and direct
+routes are all charged, including metadata for deleted logical tokens.
+The mask supplies liveness; no uncharged per-token root list is required.
+The number of physical slots is counted from actual packed tensor sizes.
+
+\paragraph{Update pseudocode.}
+\begin{verbatim}
+PREFILL:
+  Collect peak/mean attention and all-loop native KV.
+  Compute separate K/V relative residuals against loop 4.
+  Reserve paired roots with recent-root protection and peak ranking.
+  Subtract root bytes and ALL directory/statistic bytes from budget.
+  Rank eligible extra versions globally; retain fitting slots.
+  Pack K/V separately; build direct rightward routes; release full history.
+DECODE:
+  Gather same-token versions through K/V routes; mask deleted tokens.
+  Compute attention and accumulate peak/mean statistics.
+  At end of four loops, compute residuals for the new token.
+  Available = retained historical versions + new token's four versions.
+  Reselect roots, then extra versions; prohibit unavailable restorations.
+  Repack slots and rebuild routes; assert charged bytes <= 0.25 Full.
+\end{verbatim}
+
+\paragraph{Three proposed accelerator modules.}
+(1) A budget-and-allocation engine reduces peak/mean attention, computes
+residual summaries, and maintains budgeted version candidates. Coarse score
+buckets and a near-threshold exact queue could reduce global sorting traffic;
+their selection recall and area/latency must be measured.
+(2) An alias-aware sparse address engine stores liveness/version masks and
+resolves direct same-token routes, groups requests by physical page, and
+multicasts shared-slot reads across requesting loops when their data lifetime
+allows it. It must preserve token identity and RoPE positions. Compact masks
+and prefix offsets may replace explicit routes only after their actual bytes
+and decode overhead are charged.
+(3) Independently scheduled QK and AV pipelines use separate K/V queues and
+buffers, with token-tagged attention weights connecting them. Score tiles
+cannot be paired with V by physical row order because K/V mappings differ.
+Ready queues and tile scheduling can mitigate uneven layer work; causal
+loop dependencies and softmax normalization still constrain scheduling.
+
+The relevant irregularity is token-to-version indirection, different K/V
+physical footprints and varying work per layer. It does not necessarily destroy
+all GPU coalescing: contiguous head-feature vectors remain coalescible, and
+GPU gather/packing kernels are meaningful baselines. An accelerator advantage
+requires measurements of indirection traffic, reuse, stalls, occupancy,
+throughput and energy against optimized GPU implementations.
+
+\paragraph{Proposed contribution statement.}
+We propose a budgeted cross-loop cache representation that separates token
+survival from representation multiplicity. Peak-driven anchor reservation
+preserves selected contextual support, while independently scored K and V
+versions compete for a shared byte budget. Direct same-token aliases expose
+representation reuse without materializing every loop-wise cache. We further
+propose an allocation engine, alias-aware address engine and independently
+scheduled QK/AV datapaths to exploit the resulting heterogeneous storage and
+access patterns. This design establishes a testable path from nonuniform
+version allocation to reduced memory traffic; accuracy, throughput and energy
+benefits remain evaluation targets rather than established results.
+
+\paragraph{Evaluation gate.}
+Freeze 64 cases per dataset across GSM8K, MATH500, MBPP+ and HumanEval base.
+Use identical prompts, limits and scorer versions. Promote the best candidate
+only if both GSM-strict-based and separately reported GSM-diagnostic-based
+aggregate totals exceed the matched FTS baseline. This is an exploratory gate,
+not statistical significance. All four datasets are then evaluated in full.
+Store failures and capacity audits; do not silently tune against full-test golds.
+\end{document}

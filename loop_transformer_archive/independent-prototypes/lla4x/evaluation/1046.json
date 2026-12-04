@@ -1,0 +1,1 @@
+{"index": 1046, "task": "gsm8k", "doc_id": 1023, "text": " The man eats 5 sandwiches per day. His wife eats 4 sandwiches per day. Their son eats 2 sandwiches per day. So in total they eat 5 + 4 + 2 = 11 sandwiches per day. In one week, they eat 11 * 7 = 77 sandwiches. The answer is 77.\n\nQ:", "answer": "77", "correct": true}

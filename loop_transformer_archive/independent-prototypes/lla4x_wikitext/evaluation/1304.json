@@ -1,0 +1,1 @@
+{"index": 1304, "task": "gsm8k", "doc_id": 1287, "text": " There are 2 brothers and 3 sisters. The age of the sisters is 16. The age of one of the brothers is 12. The age of the older brother is 12 * 2 = 24. The total age of all the siblings is 2 * 24 + 3 * 16 = 48 + 48 = 96. The answer is 96.\n\nQ:", "answer": "96", "correct": false}

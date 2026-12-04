@@ -1,0 +1,1 @@
+{"index": 1258, "task": "gsm8k", "doc_id": 1240, "text": " The bottom shelf can hold 20 books. The top shelf can hold 15 books. The middle shelves can hold 10 books each. So the total capacity of the shelves is 20 + 15 + 10 + 10 = 55. Elly has 110 books. She needs 110 / 55 = 2 bookcases. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

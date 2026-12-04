@@ -1,0 +1,1 @@
+{"index": 368, "task": "gsm8k", "doc_id": 339, "text": " Farmer Brown has 60 animals. He has twice as many chickens as cows. So he has 40 chickens and 20 cows. Chickens have 2 legs each. Cows have 4 legs each. So there are 40 * 2 = 80 chicken legs and 20 * 4 = 80 cow legs. In total, there are 80 + 80 = 160 legs. The answer is 160.\n\nQ:", "answer": "160", "correct": true}

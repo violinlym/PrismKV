@@ -1,0 +1,1 @@
+{"index": 1161, "task": "gsm8k", "doc_id": 1142, "text": " There are 17 green jelly beans. There are twice as many red jelly beans. So there are 17 * 2 = 34 red jelly beans. There are 17 + 34 = 51 jelly beans that are not blue. There are 60 - 51 = 9 blue jelly beans. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1142, "task": "gsm8k", "doc_id": 1123, "text": " Kory\u2019s dog is 60 pounds. Elijah\u2019s dog is 1/4 of Kory\u2019s dog. So Elijah\u2019s dog is 60 * 1/4 = 15. Elijah\u2019s other dog is 1/2 of Kory\u2019s dog. So Elijah\u2019s other dog is 60 * 1/2 = 30. So altogether they weigh 60 + 15 + 30 = 105. The answer is 105.\n\nQ:", "answer": "105", "correct": true}

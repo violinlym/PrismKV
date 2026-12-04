@@ -1,0 +1,1 @@
+{"index": 11, "task": "gsm8k", "doc_id": 1041, "text": " 10 people want the chicken salad. 6 people want the pasta salad. The chicken salad costs $6.50 per person. The pasta salad costs $6 per person. So the total cost is 10 * $6.50 + 6 * $6 = $65 + $36 = $101. The answer is $101.\n\nQ:", "answer": "101", "correct": true}

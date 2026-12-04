@@ -1,0 +1,62 @@
+{
+  "scores": {
+    "v2_75_ha23_hn_t98": {
+      "ruler16k": 49.27,
+      "longbench": 25.87
+    },
+    "v2_75_ha23_hn_t99": {
+      "ruler16k": 49.74,
+      "longbench": 26.81
+    },
+    "v2_75_kv23_near_t98": {
+      "ruler16k": 47.73,
+      "longbench": 24.67
+    },
+    "v2_75_kv23_near_t99": {
+      "ruler16k": 50.51,
+      "longbench": 26.05
+    },
+    "v2_75_kv23_near_t995": {
+      "ruler16k": 44.49,
+      "longbench": 25.11
+    },
+    "v2_50_ha23_hn_t99": {
+      "ruler16k": 48.35,
+      "longbench": 26.03
+    },
+    "v2_50_kv23_near_t99": {
+      "ruler16k": 49.96,
+      "longbench": 25.86
+    }
+  },
+  "lives": {
+    "v2_75_ha23_hn_t98": {
+      "ruler16k": 42.6,
+      "longbench": 38.0
+    },
+    "v2_75_ha23_hn_t99": {
+      "ruler16k": 55.9,
+      "longbench": 51.7
+    },
+    "v2_75_kv23_near_t98": {
+      "ruler16k": 42.6,
+      "longbench": 38.0
+    },
+    "v2_75_kv23_near_t99": {
+      "ruler16k": 55.9,
+      "longbench": 51.7
+    },
+    "v2_75_kv23_near_t995": {
+      "ruler16k": 67.4,
+      "longbench": 64.2
+    },
+    "v2_50_ha23_hn_t99": {
+      "ruler16k": 55.8,
+      "longbench": 51.7
+    },
+    "v2_50_kv23_near_t99": {
+      "ruler16k": 55.8,
+      "longbench": 51.7
+    }
+  }
+}

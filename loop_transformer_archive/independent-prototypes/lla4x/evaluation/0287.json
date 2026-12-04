@@ -1,0 +1,1 @@
+{"index": 287, "task": "gsm8k", "doc_id": 257, "text": " The redwood is 200 feet tall. Each 10-foot section weighs 400 pounds. So there are 200 / 10 = 20 sections. The total weight is 20 * 400 = 8000 pounds. Termites ate 30% of the wood, so the remaining weight is 70% of 8000 = 0.7 * 8000 = 5600 pounds. The answer is 5600 pounds.\n\nQ:", "answer": "5600", "correct": true}

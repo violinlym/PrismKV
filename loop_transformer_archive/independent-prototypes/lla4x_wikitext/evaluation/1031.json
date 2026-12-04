@@ -1,0 +1,1 @@
+{"index": 1031, "task": "gsm8k", "doc_id": 1008, "text": " Matteo traveled at 55 miles per hour for 4 hours. So he traveled 55 * 4 = 220 miles. Shandy traveled at 45 miles per hour for 10 hours. So she traveled 45 * 10 = 450 miles. Shandy traveled 450 - 220 = 230 miles farther than Matteo. The answer is 230.\n\nQ:", "answer": "230", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 128, "task": "gsm8k", "doc_id": 96, "text": " Harry slept 9 hours. James slept 2/3 of 9 hours. 2/3 * 9 = 6. So James slept 6 hours. The difference is 9 - 6 = 3. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

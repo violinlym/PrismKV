@@ -1,0 +1,10 @@
+{
+  "stage": "complete",
+  "target_met": false,
+  "candidate_correct": 56,
+  "fts_correct": 66,
+  "uniform_correct": 31,
+  "full_correct": 68,
+  "samples_per_dataset": 32,
+  "allocation_audit": "results/allocation_audit_exact.json"
+}

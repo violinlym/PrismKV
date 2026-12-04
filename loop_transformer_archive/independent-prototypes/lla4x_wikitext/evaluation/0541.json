@@ -1,0 +1,1 @@
+{"index": 541, "task": "gsm8k", "doc_id": 512, "text": " Hannah needs to drink 60 ml of water for each kilometer she runs. If she runs 8 laps, and each lap is 0.25 km, then she runs 8 * 0.25 = 2 km. So she needs to drink 60 * 2 = 120 ml of water. The answer is 120.\n\nQ:", "answer": "120", "correct": true}

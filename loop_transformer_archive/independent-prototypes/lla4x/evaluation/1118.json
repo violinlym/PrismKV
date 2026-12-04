@@ -1,0 +1,1 @@
+{"index": 1118, "task": "gsm8k", "doc_id": 1099, "text": " The biggest slide is 300 feet long. People slide down at 60 feet/minute. So it takes 300 / 60 = 5 minutes. The second biggest slide is 240 feet long. People slide down at 80 feet/minute. So it takes 240 / 80 = 3 minutes. The difference is 5 - 3 = 2. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

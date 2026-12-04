@@ -1,0 +1,1 @@
+{"index": 917, "task": "gsm8k", "doc_id": 893, "text": " Mark works 8 hours a day for 5 days a week. So he works 8 * 5 = 40 hours a week. He used to make $10 an hour but they raised his pay by $2 per hour. So he now makes $10 + $2 = $12 an hour. He makes $12 * 40 = $480 a week. The answer is $480.\n\nQ:", "answer": "480", "correct": true}

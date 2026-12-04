@@ -1,0 +1,102 @@
+{
+  "scope": "Eight new prompts; first four probe queries predict final four held-out probe queries. Prefill only; one-token one-kind replacement with loop 4; local attention output error, not propagated final-logit error or generation accuracy. Query probes and token probes are deterministic, not selected by correctness.",
+  "analytic_direct_max_error": 5.476176738739014e-06,
+  "summary": [
+    {
+      "kind": "K",
+      "proxy": "proxy",
+      "spearman": 0.499789228814296,
+      "mean_top_quarter_error_capture_vs_oracle": 0.8579178227646345,
+      "per_prompt": [
+        0.9267394483889133,
+        0.9458094070211083,
+        0.5213554583326936,
+        0.7343859346218311,
+        0.9346753266334584,
+        0.9192186229624864,
+        0.9710257879109745,
+        0.91013259624561
+      ]
+    },
+    {
+      "kind": "K",
+      "proxy": "sampled_headaware_proxy",
+      "spearman": 0.2773450148004016,
+      "mean_top_quarter_error_capture_vs_oracle": 0.826840057590447,
+      "per_prompt": [
+        0.9238016170840805,
+        0.9413968940047842,
+        0.5082718805355468,
+        0.7001047689883254,
+        0.9230715123866722,
+        0.9020797657469488,
+        0.9572823416752448,
+        0.7587116803019733
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "proxy",
+      "spearman": 0.4239154508529685,
+      "mean_top_quarter_error_capture_vs_oracle": 0.41046601274528766,
+      "per_prompt": [
+        0.22504295615620878,
+        0.24065641956841027,
+        0.3661966503803994,
+        0.5574200405353168,
+        0.28425101156745175,
+        0.28205643143822146,
+        0.5437251717562527,
+        0.7843794205600403
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "sampled_headaware_proxy",
+      "spearman": 0.223104064367959,
+      "mean_top_quarter_error_capture_vs_oracle": 0.28448885620066905,
+      "per_prompt": [
+        0.1978969511215349,
+        0.21457980939160412,
+        0.3576298352256905,
+        0.5300700664088077,
+        0.23365393820830538,
+        0.19543233175795424,
+        0.4171508837623514,
+        0.12949703372910398
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "sampled_scalar_squared_proxy",
+      "spearman": 0.22160853986548543,
+      "mean_top_quarter_error_capture_vs_oracle": 0.28467520611210473,
+      "per_prompt": [
+        0.19789487092891758,
+        0.21476714737743446,
+        0.3573081657277466,
+        0.530081984545239,
+        0.2335134759527406,
+        0.19638094303363243,
+        0.4179446285858933,
+        0.12951043274523374
+      ]
+    },
+    {
+      "kind": "V",
+      "proxy": "sampled_scalar_linear_proxy",
+      "spearman": 0.17839324887872365,
+      "mean_top_quarter_error_capture_vs_oracle": 0.25158565095125696,
+      "per_prompt": [
+        0.19789237277044883,
+        0.20966570794948655,
+        0.30880994572440973,
+        0.47884285559607603,
+        0.21677502317820416,
+        0.16942538014851682,
+        0.333025451852862,
+        0.09824847039005173
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"index": 182, "task": "gsm8k", "doc_id": 152, "text": " Carl buys 10 packs of cookies. Each pack has 6 cookies. So he bought 10 * 6 = 60 cookies. Each cookie cost $0.10. So the total cost is 60 * 0.10 = $6.00. He paid $10.00. So he received $10.00 - $6.00 = $4.00. The answer is $4.00.\n\nQ:", "answer": "4.00", "correct": true}

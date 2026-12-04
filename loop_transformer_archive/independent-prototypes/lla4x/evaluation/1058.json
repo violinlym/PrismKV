@@ -1,0 +1,1 @@
+{"index": 1058, "task": "gsm8k", "doc_id": 1036, "text": " There are 40 apples in one box. Uncle Franky ordered two boxes. So there are 40 * 2 = 80 apples. He is planning to pack the apples with eight apples in one pack. 80 / 8 = 10. The answer is 10.\n\nQ:", "answer": "10", "correct": true}

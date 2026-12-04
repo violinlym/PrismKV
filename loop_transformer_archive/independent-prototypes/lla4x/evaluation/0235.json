@@ -1,0 +1,1 @@
+{"index": 235, "task": "gsm8k", "doc_id": 205, "text": " Brinley has scores of 89, 71, 92, 100 and 86 on the first five tests. So the total score is 89 + 71 + 92 + 100 + 86 = 438. She needs to get an average of 93. So the total score must be 93 * 6 = 558. The score she needs on the sixth test is 558 - 438 = 120. The answer is 120.\n\nQ:", "answer": "120", "correct": false}

@@ -1,0 +1,1 @@
+{"index": 34, "task": "gsm8k", "doc_id": 2, "text": " Josh bought a house for $80,000. He put in $50,000 in repairs. So the total cost was $80,000 + $50,000 = $130,000. The value of the house increased by 150%. So the new value was $130,000 * 1.5 = $195,000. The profit was $195,000 - $130,000 = $65,000. The answer is $65,000.\n\nQ:", "answer": "65000", "correct": false}

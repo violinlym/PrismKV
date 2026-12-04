@@ -1,0 +1,1 @@
+{"index": 826, "task": "gsm8k", "doc_id": 802, "text": " There are 3 + 5 + 2 + 4 = 14 stuffed animals. Let x be the number of stuffed goats. The total number of stuffed animals will be 14 + x. The percentage of stuffed goats is 30%. So, (x / (14 + x)) * 100 = 30. Solving for x, we get x = 4. The answer is 4.\n\nQ:", "answer": "4", "correct": false}

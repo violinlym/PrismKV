@@ -1,0 +1,1 @@
+{"index": 84, "task": "gsm8k", "doc_id": 52, "text": " Uriah needs to remove 15 pounds. He removes 30 comic books. Each comic book weighs 1/4 pound. So 30 comic books weigh 30 * 1/4 = 7.5 pounds. He needs to remove 15 - 7.5 = 7.5 pounds. Each toy weighs 1/2 pound. So he needs to remove 7.5 / 1/2 = 15 toys. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

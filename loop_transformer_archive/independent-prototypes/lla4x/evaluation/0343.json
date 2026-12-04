@@ -1,0 +1,1 @@
+{"index": 343, "task": "gsm8k", "doc_id": 314, "text": " Let's say there are x players on the defense. Then there are 2x players on the offense. And there are x/2 players on the special teams. So in total, there are x + 2x + x/2 = 105. Combining like terms, we get 3.5x = 105. Dividing both sides by 3.5, we get x = 30. The answer is 30.\n\nQ:", "answer": "30", "correct": true}

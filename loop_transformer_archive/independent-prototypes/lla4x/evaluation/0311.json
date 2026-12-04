@@ -1,0 +1,1 @@
+{"index": 311, "task": "gsm8k", "doc_id": 281, "text": " A cobra has 70 spots. A mamba has 70 / 2 = 35 spots. There are 40 cobras and 60 mambas. So in total, they have 40 * 70 + 60 * 35 = 2800 + 2100 = 4900 spots. Half of 4900 is 4900 / 2 = 2450. The answer is 2450.\n\nQ:", "answer": "2450", "correct": true}

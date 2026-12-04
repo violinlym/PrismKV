@@ -1,0 +1,1 @@
+{"index": 669, "task": "gsm8k", "doc_id": 644, "text": " Steve is 60 years old. His wife is 4 years older than him. So her age is 60 + 4 = 64. Their son is currently half as old as his mom. So his age is 64 / 2 = 32. Their son's wife is 3 years younger than her husband. So her age is 32 - 3 = 29. The answer is 29.\n\nQ:", "answer": "29", "correct": true}

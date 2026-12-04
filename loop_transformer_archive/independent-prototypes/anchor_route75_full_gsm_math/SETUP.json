@@ -1,0 +1,13 @@
+{
+  "method": "anchor75",
+  "tasks": [
+    "gsm8k",
+    "math500"
+  ],
+  "samples": 1819,
+  "reused": 128,
+  "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/anchor_route75",
+  "baseline": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/full_baselines_v2",
+  "budget": "old frozen KV plus metadata <=25% Full",
+  "manifest_sha256": "02fe555ba90a4fe2caeef35848fc063293140400c8735ddd81863e77cb095c40"
+}

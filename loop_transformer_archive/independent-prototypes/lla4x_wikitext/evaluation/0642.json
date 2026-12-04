@@ -1,0 +1,1 @@
+{"index": 642, "task": "gsm8k", "doc_id": 617, "text": " Prince sells 15kg of meat every hour. He works 10 hours a day. So he sells 15 * 10 = 150kg of meat a day. Bill's bull weighs 750kg. So it will take 750 / 150 = 5 days to sell the meat. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

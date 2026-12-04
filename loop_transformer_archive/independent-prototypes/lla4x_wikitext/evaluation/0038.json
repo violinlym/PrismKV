@@ -1,0 +1,1 @@
+{"index": 38, "task": "gsm8k", "doc_id": 6, "text": " Seattle has 20 sheep. Charleston has 4 times as many sheep as Seattle. So Charleston has 4 * 20 = 80 sheep. Toulouse has twice as many sheep as Charleston. So Toulouse has 2 * 80 = 160 sheep. In total, they have 20 + 80 + 160 = 260 sheep. The answer is 260.\n\nQ:", "answer": "260", "correct": true}

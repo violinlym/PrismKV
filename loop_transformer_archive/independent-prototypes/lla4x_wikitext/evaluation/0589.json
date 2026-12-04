@@ -1,0 +1,1 @@
+{"index": 589, "task": "gsm8k", "doc_id": 562, "text": " The sun moves at 5 degrees an hour. So in 10 hours, it will move 5 * 10 = 50 degrees. The pyramid is at 32 degrees. So the sun will be at 32 + 50 = 82 degrees. The answer is 82.\n\nQ:", "answer": "82", "correct": true}

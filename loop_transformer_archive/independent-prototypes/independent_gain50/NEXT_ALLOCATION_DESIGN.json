@@ -1,0 +1,28 @@
+{
+  "status": "design_not_implemented",
+  "parent": "independent_gain50",
+  "reason": "Binary 1/3 bundle excludes FTS-like 2-version option; 128-step training diagnostic did not reproduce math benchmark regression",
+  "sets": [
+    [
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2,
+      4
+    ]
+  ],
+  "unit": "layer, K/V, token; heads tied",
+  "allocation": "Global equal-byte extra slots with prefix dependency: loop2 may be retained only when loop1 is retained. Compare cumulative marginal replacement benefits; honor exact budget including metadata.",
+  "data": "same frozen 64 questions per dataset for eventual formal comparison; training diagnostics first",
+  "cautions": [
+    "single-token response proxy does not capture joint cache substitutions",
+    "teacher forcing is not free generation",
+    "directory overhead prevents full two-version baseline at exactly50% capacity",
+    "no evidence yet for 75% target"
+  ]
+}

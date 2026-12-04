@@ -1,0 +1,1 @@
+{"index": 620, "task": "gsm8k", "doc_id": 595, "text": " Let's say Jerry is x years old now. 5 years ago, he was x - 5. Since he is twice as old as he was 5 years ago, we can write the equation: x = 2(x - 5). Solving for x, we get x = 10. So Jerry is 10 years old now. In 3 years, he will be 10 + 3 = 13. The answer is 13.\n\nQ:", "answer": "13", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 310, "task": "gsm8k", "doc_id": 280, "text": " Peter purchased 20 popsicles at $0.25 each. So he paid 20 * 0.25 = $5. He also purchased 4 ice cream bars at $0.50 each. So he paid 4 * 0.50 = $2. In total, he paid $5 + $2 = $7. The answer is $7.\n\nQ:", "answer": "7", "correct": true}

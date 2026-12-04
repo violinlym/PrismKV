@@ -1,0 +1,1 @@
+{"index": 698, "task": "gsm8k", "doc_id": 673, "text": " Let's say Sally has x books. Then Janey has 2x + 3 books. We know that Janey has 21 books, so 2x + 3 = 21. Solving for x, we get x = 9. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

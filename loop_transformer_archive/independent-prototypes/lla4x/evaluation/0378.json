@@ -1,0 +1,1 @@
+{"index": 378, "task": "gsm8k", "doc_id": 349, "text": " Food costs $25 per week. So in a month, it costs $25 * 4 = $100. Treats cost $20 per month. Medicine costs $100 per month. So in a month, Madeline spends $100 + $20 + $100 = $220. In a year, she spends $220 * 12 = $2640. The answer is $2640.\n\nQ:", "answer": "2640", "correct": true}

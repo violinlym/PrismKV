@@ -1,0 +1,1 @@
+{"index": 922, "task": "gsm8k", "doc_id": 898, "text": " Dijana rowed 50 miles. Anis rowed 1/5 times more miles than Dijana. So Anis rowed 50 + 50 * 1/5 = 50 + 10 = 60 miles. The total distance they rowed is 50 + 60 = 110 miles. The answer is 110.\n\nQ:", "answer": "110", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 547, "task": "gsm8k", "doc_id": 518, "text": " Ali has 4 $10 bills and 6 $20 bills. So he has 4 * 10 + 6 * 20 = 40 + 120 = 160. He gives her sister half of the total money he has. So he has 160 / 2 = 80. He uses 3/5 of the remaining amount of money to buy dinner. So he has 80 - (3/5 * 80) = 80 - 48 = 32. The answer is 32.\n\nQ:", "answer": "32", "correct": true}

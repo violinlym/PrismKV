@@ -1,0 +1,17 @@
+{
+  "source": "/home/manager/A_liyanmin/Project/Loop transformer/paper/hardware/V-Rex.pdf",
+  "sha256": "f8d45311342cdbc449fa653100e231c5ee6ddf28239ea3180782e4be1ffcceff",
+  "verified_source_mechanism": "Section IV: random-hyperplane sign signatures approximate key similarity; XOR and differing-bit count support clustering; WiCSum thresholding and hardware retrieval pipeline hide transfer latency. Full KV is backed in CPU/storage.",
+  "our_mechanism": "Version mask prefix-popcount computes an exact ordinal in token-major packed loop versions. It approximates neither cosine similarity nor attention. Compact directory bytes fund richer version-replacement statistics.",
+  "transferable_design_pattern": "Choose a representation and decision primitive whose cost is concrete enough for a specialized datapath, then verify algorithm fidelity and end-to-end benefit separately.",
+  "nontransferable_claims": [
+    "V-Rex accuracy/speed numbers do not establish Loop Transformer gains.",
+    "CPU-backed retrieval context availability does not justify claiming our deleted roots remain accessible.",
+    "Using popcount alone is not a novelty or hardware-speedup claim."
+  ],
+  "required_validation": [
+    "Already-tested exact logical-to-physical routing and measured resident bytes",
+    "Pending generation accuracy for route-aware allocation",
+    "Future lookup/packing traffic and optimized-GPU comparison; not implemented accelerator results"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "files": {
+    "marginal_cache.py": "434ecd00db28a30acb1067d0904afe02def55c23d429f13369ee120879524103",
+    "allocator.py": "9907ed425747953727da7b2b3467adf1f2e93eb481faf7c117abebb248a3ff2c",
+    "run_marginal.py": "8afbe5b63244d164fad33619e135460a1b55c85ed4665497367a0f5e1dc9f93a",
+    "manifest64.json": "f86a62c59efc43de86b00a3b53e56867f5a96c9e62af3beb65a43a3a02002141",
+    "../independent_gain50/gain_cache.py": "d3abc0830391bec0dad9d7f72c1d1f2da2fe7e8e1907c22bc4b54927af232fe8",
+    "calibration/propagation_0.pt": "231b86eae9ddcdd949e000824ce839d2de44a10de891a5d2352ad8badd553875",
+    "calibration/propagation_1.pt": "69fa08b878571b83d1e668e321a3ca967c153c4d070396cc85cdd06f41e959c8",
+    "calibration/propagation_2.pt": "4a9d7f69a2ae423eb26c8dd71f3a5ed6e4863ff4ff68c2d6bf3ef51bcdb5cb4e",
+    "calibration/propagation_3.pt": "4ee4af981b00b0a3750688420d3fd31ed6510e09219ff6ea05efd33212ca2a79",
+    "calibration/propagation_4.pt": "c7b491d1073ba1fafbb0d7fa4e013cbcf0b48792af33d2bb5cf3c5e3066c642e",
+    "calibration/propagation_5.pt": "10c7e2c8ad9c0b46f8e0aea71417b907a11b08f06240eebb58da5185c4e02678",
+    "calibration/propagation_6.pt": "15997d7dc699dd180698c6c91c6051f89bf102b3b7b05845acb223f8bd373af7",
+    "calibration/propagation_7.pt": "f2e2fa15db7049ca012674a1a8659beb66467ad404762b557b087dc422b00fd9"
+  },
+  "method": "marginal_gain50",
+  "samples_per_dataset": 64,
+  "budget": "<=50% Full incl native payload, uint8 count, two float32 cumulative gains per K/V/layer/token and propagation weights",
+  "sets": [
+    [
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2,
+      4
+    ]
+  ],
+  "diagnostic": "16 training samples, 128 teacher-forced steps, all lower KL than FTS; no task accuracy guarantee"
+}

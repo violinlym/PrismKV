@@ -1,0 +1,1 @@
+{"index": 532, "task": "gsm8k", "doc_id": 503, "text": " The chair is 3 feet wide. The rug is 5 feet wider than the chair. So the rug is 3 + 5 = 8 feet wide. The couch is 2 feet longer than twice the width of the rug. So the couch is 2 * 8 + 2 = 18 feet long. The answer is 18.\n\nQ:", "answer": "18", "correct": true}

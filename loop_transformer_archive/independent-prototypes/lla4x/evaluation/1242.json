@@ -1,0 +1,1 @@
+{"index": 1242, "task": "gsm8k", "doc_id": 1224, "text": " It rained 2 inches on Monday. It is expected to rain 1 more inch than twice of Monday\u2019s total on Tuesday. So it is expected to rain 2 * 2 + 1 = 5 inches on Tuesday. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

@@ -1,0 +1,8 @@
+
+================ GSM8K (n=100) ================
+  REF: full=0.00 | v3_50=80.00 | v3_75=78.00
+  [Physics Check N=364] median(s_K_phys*normK2)=1.542 | Softmax-Centered dK/raw_dK: L0=0.399, median=0.949
+  [gsm8k] 10/100 (215.8s)
+  [gsm8k] 20/100 (393.4s)
+  [gsm8k] 30/100 (619.1s)
+  [gsm8k] 40/100 (1088.7s)

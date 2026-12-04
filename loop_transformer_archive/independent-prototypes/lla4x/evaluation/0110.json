@@ -1,0 +1,1 @@
+{"index": 110, "task": "gsm8k", "doc_id": 78, "text": " Vincent can buy 18 flowers in 6 packages of 3. So he will pay 6 * $2.50 = $15. Alternatively, he can buy 18 flowers in 9 packages of 2. So he will pay 9 * $1 = $9. The difference is $15 - $9 = $6. The answer is $6.\n\nQ:", "answer": "6", "correct": true}

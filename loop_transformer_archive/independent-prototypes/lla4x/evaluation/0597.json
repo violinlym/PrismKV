@@ -1,0 +1,1 @@
+{"index": 597, "task": "gsm8k", "doc_id": 570, "text": " Peter has $70. He spends $5 each day for 4 days. So he spent 4 * $5 = $20. He has $70 - $20 = $50 left. He will spend $2 each day for 3 days. So he will spend 3 * $2 = $6. He will have $50 - $6 = $44 left. He will have 4 + 3 = 7 action figures. The answer is 7.\n\nQ:", "answer": "7", "correct": false}

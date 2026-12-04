@@ -1,0 +1,1 @@
+{"index": 623, "task": "gsm8k", "doc_id": 598, "text": " Colby has 8 quarters, 6 dimes, 14 nickels, and 15 pennies. 8 quarters = 8 * 25 = 200 cents. 6 dimes = 6 * 10 = 60 cents. 14 nickels = 14 * 5 = 70 cents. 15 pennies = 15 cents. Total = 200 + 60 + 70 + 15 = 345 cents. 345 cents / 5 cents per gumball = 69 gumballs. The answer is 69.\n\nQ:", "answer": "69", "correct": true}

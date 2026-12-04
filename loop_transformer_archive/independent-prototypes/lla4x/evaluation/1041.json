@@ -1,0 +1,1 @@
+{"index": 1041, "task": "gsm8k", "doc_id": 1018, "text": " James reads 3 pages in 10 minutes. So he reads 1 page in 10 / 3 = 3.33 minutes. He reads 18 pages. So he spends 18 * 3.33 = 60 minutes reading. The answer is 60.\n\nQ:", "answer": "60", "correct": true}

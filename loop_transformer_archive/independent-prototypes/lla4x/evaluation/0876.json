@@ -1,0 +1,1 @@
+{"index": 876, "task": "gsm8k", "doc_id": 852, "text": " The cost of 3 baskets of green food is 3 * $25 = $75. The cost of 3 baskets of red food is 3 * $18 = $54. Since you get $2 off for each basket of red food, the total discount is 3 * $2 = $6. The total cost is $75 + $54 - $6 = $123. The answer is $123.\n\nQ:", "answer": "123", "correct": true}

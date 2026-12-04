@@ -1,0 +1,22 @@
+{
+  "status": "Promising representation baseline, not claimed novel algorithm",
+  "model": "ByteDance/Ouro-1.4B",
+  "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "precision": "BF16",
+  "retention": 0.25,
+  "coverage": 1.0,
+  "gsm_pilot": "4/4 numeric accuracy on four development questions; no generalization claim",
+  "prefill_reconstruction": "K/V exactly equal native tensors at loops 0 and 3, all 24 layers, first smoke prompt",
+  "prior_art": "https://arxiv.org/abs/2410.05004",
+  "routing": "FTS endpoint variant; original odd-length special case excluded",
+  "next": "Nonuniform latent versions with K/V-specific routing and charged metadata; independent confirmation if successful",
+  "sha256": {
+    "latent_cache.py": "9e2373ca7df562c1512c53b1cd2625d23af0cc1b55b87e458660acd6ce31180c",
+    "run_latent_pilot.py": "2125956b2ed2b66f17ed2cae7fa8a39cb9925a6c0bb3171b30a40f40c6190cc0",
+    "pilot_manifest.json": "62d27eace04c4d6fa4bbe6aefde279c6b2d8c5132015d6d56fcc8cdde50ec0c6",
+    "results/latent_pilot/000_latent_fts.json": "d6854a15365f398ccc5ad2ef9cc852a536f08a786e49ffb1d0c43995030c4191",
+    "results/latent_pilot/001_latent_fts.json": "0cb20a5a920b600ed3e74091d9d5d7da989863103f109e7889dbca37448186cc",
+    "results/latent_pilot/002_latent_fts.json": "17dbb2b6e8739ae4c697de0ba39df87d20d7c85a52e694de6b9d25d18942b634",
+    "results/latent_pilot/003_latent_fts.json": "055edc6959975dc758bcaed7d0ba28ca813350e3b0d5107ae91b55fa36c908d0"
+  }
+}

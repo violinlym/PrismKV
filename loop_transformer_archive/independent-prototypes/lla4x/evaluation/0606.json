@@ -1,0 +1,1 @@
+{"index": 606, "task": "gsm8k", "doc_id": 580, "text": " The oven is malfunctioning. When she sets it to 450, the actual temperature is 468. So the oven is off by 468 - 450 = 18. The percentage is 18 / 450 = 0.04. So the oven is off by 4%. If the recipe calls for 520 degrees, she should set it at 520 / (1 + 0.04) = 500. The answer is 500.\n\nQ:", "answer": "500", "correct": true}

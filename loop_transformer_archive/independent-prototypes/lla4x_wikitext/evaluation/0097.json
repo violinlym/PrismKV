@@ -1,0 +1,1 @@
+{"index": 97, "task": "gsm8k", "doc_id": 65, "text": " Jim spends 2 hours watching TV. He reads for half as long, so he reads for 2 / 2 = 1 hour. He does this 3 times a week, so he spends 2 + 1 = 3 hours per week. In 4 weeks, he spends 3 * 4 = 12 hours. The answer is 12.\n\nQ:", "answer": "12", "correct": false}

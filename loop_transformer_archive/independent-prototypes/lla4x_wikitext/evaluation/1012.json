@@ -1,0 +1,1 @@
+{"index": 1012, "task": "gsm8k", "doc_id": 989, "text": " Emily can peel 6 shrimp a minute. So to peel 90 shrimp, it will take 90 / 6 = 15 minutes. She can saute 30 shrimp in 10 minutes. So to saute 90 shrimp, it will take 90 / 30 = 3 * 10 = 30 minutes. The total time is 15 + 30 = 45 minutes. The answer is 45 minutes.\n\nQ:", "answer": "45", "correct": true}

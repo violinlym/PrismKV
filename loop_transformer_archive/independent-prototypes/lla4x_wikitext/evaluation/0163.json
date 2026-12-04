@@ -1,0 +1,1 @@
+{"index": 163, "task": "gsm8k", "doc_id": 133, "text": " On Monday, Walt walked 4 miles. On Tuesday, he walked 6 times as many miles as he walked on Monday. So he walked 6 * 4 = 24 miles. His total mileage Monday through Wednesday was 41 miles. So he walked 41 - 4 - 24 = 13 miles on Wednesday. The answer is 13.\n\nQ:", "answer": "13", "correct": true}

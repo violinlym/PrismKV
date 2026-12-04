@@ -1,0 +1,44 @@
+[
+  {
+    "method": "attention_global64",
+    "old_math": 39,
+    "new_math": 45,
+    "old_total": 127,
+    "new_total": 133
+  },
+  {
+    "method": "attention_local64",
+    "old_math": 35,
+    "new_math": 41,
+    "old_total": 119,
+    "new_total": 125
+  },
+  {
+    "method": "fts_exact",
+    "old_math": 40,
+    "new_math": 45,
+    "old_total": 132,
+    "new_total": 137
+  },
+  {
+    "method": "full",
+    "old_math": 40,
+    "new_math": 45,
+    "old_total": 132,
+    "new_total": 137
+  },
+  {
+    "method": "independent_gain50",
+    "old_math": 26,
+    "new_math": 29,
+    "old_total": 121,
+    "new_total": 124
+  },
+  {
+    "method": "native_anchor50",
+    "old_math": 27,
+    "new_math": 30,
+    "old_total": 111,
+    "new_total": 114
+  }
+]

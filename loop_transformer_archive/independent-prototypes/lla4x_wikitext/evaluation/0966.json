@@ -1,0 +1,1 @@
+{"index": 966, "task": "gsm8k", "doc_id": 943, "text": " James gets 10 new CDs. Each CD cost $15. So the total cost is 10 * 15 = 150. He gets them for 40% off. So the cost is 150 * 0.6 = 90. He decides he doesn't like 5 of them and sells them for 40. So the total cost is 90 - 40 = 50. The answer is 50.\n\nQ:", "answer": "50", "correct": true}

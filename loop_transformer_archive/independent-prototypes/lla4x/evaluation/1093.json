@@ -1,0 +1,1 @@
+{"index": 1093, "task": "gsm8k", "doc_id": 1073, "text": " The first monkey eats 10 bananas each day. The second monkey eats 4 more bananas than the first monkey. So the second monkey eats 10 + 4 = 14. The third monkey eats the rest of the bananas for the day. So the third monkey eats 315 - 10 - 14 = 291. The answer is 291.\n\nQ:", "answer": "291", "correct": false}

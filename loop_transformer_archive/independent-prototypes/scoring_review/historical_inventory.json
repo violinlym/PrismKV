@@ -1,0 +1,114 @@
+[
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/evaluation100/results/comparison.json",
+    "rows": 1600,
+    "methods": [
+      "conservative",
+      "fts_exact",
+      "full",
+      "latent_fts"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v3/results/comparison.json",
+    "rows": 640,
+    "methods": [
+      "exact_axis_trained_slots96",
+      "fts_exact",
+      "full",
+      "trained_codec128",
+      "window4_axis_trained_slots96"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor50/results/comparison.json",
+    "rows": 512,
+    "methods": [
+      "fts_exact",
+      "full",
+      "native_anchor50",
+      "native_set50"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v1/results/comparison.json",
+    "rows": 538,
+    "methods": [
+      "axis_trained_slots64",
+      "axis_trained_slots96",
+      "codec128",
+      "exact_axis_trained_slots96",
+      "fts_exact",
+      "full",
+      "slots96",
+      "trained_codec128",
+      "trained_slots96"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/independent_gain50/results/comparison.json",
+    "rows": 768,
+    "methods": [
+      "fts_exact",
+      "full",
+      "independent_gain50"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_slots50/results/comparison.json",
+    "rows": 384,
+    "methods": [
+      "fts_exact",
+      "full",
+      "native_set50"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/marginal_gain50/results/comparison.json",
+    "rows": 768,
+    "methods": [
+      "fts_exact",
+      "full",
+      "marginal_gain50"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/native_anchor64/results/comparison.json",
+    "rows": 768,
+    "methods": [
+      "fts_exact",
+      "full",
+      "native_anchor50"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/evaluation64/results/comparison.json",
+    "rows": 256,
+    "methods": [
+      "conservative",
+      "fts_exact",
+      "full",
+      "latent_fts"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/kv_slot_v2/results/comparison.json",
+    "rows": 512,
+    "methods": [
+      "exact_axis_trained_slots96",
+      "fts_exact",
+      "full",
+      "trained_codec128"
+    ]
+  },
+  {
+    "report": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/attention_bundles/results/comparison.json",
+    "rows": 1024,
+    "methods": [
+      "attention_global64",
+      "attention_local64",
+      "fts_exact",
+      "full"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "task": "Mbpp/271",
+  "method": "conservative",
+  "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/results/conservative_pilot/008_conservative.json",
+  "source_sha256": "662104ded4351ac4b00dcc9f71c6368ca4bf4fc89695ec0466b4b13790360a14",
+  "scorer": "evalplus 0.3.1; HumanEval base / MBPP plus",
+  "base": "pass",
+  "plus": "pass",
+  "solution": "def even_Power_Sum(n):\n    \"\"\"\n    This function takes in an integer n and finds the sum of the first n even natural numbers that are raised to the fifth power.\n    \"\"\"\n    # Initialize the sum to 0\n    sum = 0\n\n    # Loop through the first n even natural numbers\n    for i in range(2, 2*n+1, 2):\n        # Add the fifth power of the current even natural number to the sum\n        sum += i**5\n\n    # Return the sum\n    return sum",
+  "correct": true
+}

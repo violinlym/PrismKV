@@ -1,0 +1,1 @@
+{"index": 65, "task": "gsm8k", "doc_id": 33, "text": " There are 110 coins in total. There are 30 more gold coins than silver coins. So there are 110 - 30 = 80 silver coins. There are 80 + 30 = 110 gold coins. The answer is 110.\n\nQ:", "answer": "110", "correct": false}

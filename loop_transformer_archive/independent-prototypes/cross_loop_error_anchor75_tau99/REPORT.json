@@ -1,0 +1,56 @@
+{
+  "gsm8k": {
+    "independent": {
+      "prompts": 96,
+      "positions": 3072,
+      "mean_kl": {
+        "quest_eviction": 0.014083661649853599,
+        "fts": 0.004324213508226686,
+        "adaptive99_75": 0.5682871271961857
+      },
+      "mean_payload_fraction": 0.25,
+      "max_payload_fraction": 0.25,
+      "mean_root_coverage": 0.9478386889496809,
+      "anchor_over_quest_eviction": {
+        "ratio": 40.35080800184468,
+        "ci95": [
+          35.092834603066635,
+          46.27659176718372
+        ]
+      },
+      "anchor_over_fts": {
+        "ratio": 131.4197659562916,
+        "ci95": [
+          99.55518825960874,
+          174.2858619129113
+        ]
+      }
+    },
+    "continuous": {
+      "prompts": 96,
+      "positions": 3072,
+      "mean_kl": {
+        "quest_eviction": 0.028745027289425715,
+        "fts": 0.009143614716509837,
+        "adaptive99_75": 0.5654478630592751
+      },
+      "mean_payload_fraction": 0.25,
+      "max_payload_fraction": 0.25,
+      "mean_root_coverage": 0.9470100348201752,
+      "anchor_over_quest_eviction": {
+        "ratio": 19.671154157062965,
+        "ci95": [
+          17.052619032501372,
+          22.768388338446886
+        ]
+      },
+      "anchor_over_fts": {
+        "ratio": 61.840735922336556,
+        "ci95": [
+          45.92616133963303,
+          85.27970997602019
+        ]
+      }
+    }
+  }
+}

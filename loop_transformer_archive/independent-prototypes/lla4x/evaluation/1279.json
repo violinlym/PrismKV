@@ -1,0 +1,1 @@
+{"index": 1279, "task": "gsm8k", "doc_id": 1261, "text": " Alicia's weekly drop-off includes 5 blouses, 2 pants and 1 skirt. So in total she has 5 + 2 + 1 = 8 items. They charge her $5.00 per blouse, $6.00 per skirt and $8.00 per pair of pants. So in total she spends 5 * 5 + 2 * 8 + 1 * 6 = 25 + 16 + 6 = 47. The answer is 47.\n\nQ:", "answer": "47", "correct": false}

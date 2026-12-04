@@ -1,0 +1,1 @@
+{"index": 501, "task": "gsm8k", "doc_id": 472, "text": " Matt wants to eat 5 cookies. He can have half as many cookies as the number of carrot sticks he eats, plus two extra for cleaning his room. Let's say he eats x carrot sticks. Then he can have (x/2) + 2 cookies. So (x/2) + 2 = 5. Solving for x, we get x = 6. The answer is 6.\n\nQ:", "answer": "6", "correct": true}

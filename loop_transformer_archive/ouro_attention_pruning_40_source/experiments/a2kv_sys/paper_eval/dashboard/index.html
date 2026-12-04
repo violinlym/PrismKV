@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PrismKV · Efficient Looped Transformers with K–V Decoupled Compression</title>
+<style>
+  :root {
+    --bg: #070b14;
+    --bg2: #0d1424;
+    --card: rgba(15, 23, 42, 0.78);
+    --card-hi: rgba(22, 33, 62, 0.92);
+    --border: rgba(148, 163, 184, 0.14);
+    --border-hi: rgba(56, 189, 248, 0.42);
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --dim: #64748b;
+    --cyan: #38bdf8;
+    --indigo: #818cf8;
+    --violet: #a78bfa;
+    --emerald: #34d399;
+    --amber: #fbbf24;
+    --rose: #fb7185;
+    --ours-bg: rgba(56, 189, 248, 0.08);
+    --ours-bd: rgba(56, 189, 248, 0.35);
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background:
+      radial-gradient(ellipse 80% 50% at 15% -10%, rgba(56, 189, 248, 0.13), transparent 60%),
+      radial-gradient(ellipse 65% 45% at 88% 0%, rgba(129, 140, 248, 0.13), transparent 55%),
+      var(--bg);
+    color: var(--text);
+    font-family: var(--font-sans);
+    min-height: 100vh;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1620px; margin: 0 auto; padding: 22px 24px 56px; }
+
+  /* Header */
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 16px; margin-bottom: 20px; padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: linear-gradient(135deg, #0ea5e9, #6366f1 55%, #10b981);
+    display: grid; place-items: center; font-weight: 800; font-size: 16px; color: #fff;
+    box-shadow: 0 0 24px rgba(56, 189, 248, 0.35);
+  }
+  .brand h1 { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
+  .brand .sub { font-size: 12.5px; color: var(--muted); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pulse {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--emerald);
+    box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
+    animation: pulse 2s infinite; display: inline-block;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
+    70% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+  }
+  .actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pill {
+    background: var(--card); border: 1px solid var(--border); border-radius: 999px;
+    padding: 6px 13px; font-size: 12px; color: var(--muted); font-family: var(--font-mono);
+    backdrop-filter: blur(10px);
+  }
+  .pill strong { color: var(--cyan); }
+  .btn {
+    background: linear-gradient(135deg, rgba(14,165,233,0.22), rgba(99,102,241,0.22));
+    border: 1px solid var(--border-hi); color: #f8fafc;
+    padding: 7px 14px; border-radius: 10px; font-size: 12.5px; font-weight: 600;
+    cursor: pointer; transition: all .18s ease; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(56, 189, 248, 0.25); }
+  .btn.ghost { background: var(--card); border-color: var(--border); color: var(--muted); }
+  .btn.ghost:hover { color: #fff; border-color: rgba(148,163,184,0.4); }
+  .btn:disabled { opacity: 0.55; cursor: wait; }
+
+  /* KPI Grid */
+  .kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+  @media (max-width: 1180px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+  .kpi {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 15px 17px; backdrop-filter: blur(12px); position: relative; overflow: hidden;
+  }
+  .kpi::after {
+    content: ''; position: absolute; inset: 0 0 auto 0; height: 2px;
+    background: linear-gradient(90deg, var(--accent, var(--cyan)), transparent);
+  }
+  .kpi .k-lbl { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .kpi .k-val { font-size: 26px; font-weight: 800; font-family: var(--font-mono); margin: 4px 0 3px; letter-spacing: -0.02em; }
+  .kpi .k-sub { font-size: 12px; color: var(--dim); }
+
+  /* GPU Cluster Strip */
+  .section-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 16px 18px; margin-bottom: 18px; backdrop-filter: blur(12px);
+  }
+  .sec-head {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+    gap: 10px; margin-bottom: 12px;
+  }
+  .sec-title { font-size: 14.5px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+  .badge {
+    font-size: 11px; font-family: var(--font-mono); padding: 2px 8px; border-radius: 999px;
+    background: rgba(56,189,248,0.14); color: var(--cyan); border: 1px solid rgba(56,189,248,0.28);
+  }
+  .badge.green { background: rgba(52,211,153,0.14); color: var(--emerald); border-color: rgba(52,211,153,0.3); }
+  .badge.amber { background: rgba(251,191,36,0.14); color: var(--amber); border-color: rgba(251,191,36,0.3); }
+  .badge.violet { background: rgba(167,139,250,0.14); color: var(--violet); border-color: rgba(167,139,250,0.3); }
+  .badge.slate { background: rgba(148,163,184,0.12); color: var(--muted); border-color: rgba(148,163,184,0.22); }
+
+  .gpu-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 1280px) { .gpu-grid { grid-template-columns: repeat(4, 1fr); } }
+  @media (max-width: 680px) { .gpu-grid { grid-template-columns: repeat(2, 1fr); } }
+  .gpu-card {
+    background: rgba(8, 13, 25, 0.72); border: 1px solid var(--border); border-radius: 11px;
+    padding: 10px 11px; font-family: var(--font-mono); font-size: 11.5px;
+  }
+  .gpu-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .gpu-id { font-weight: 700; color: #f8fafc; }
+  .gpu-temp { color: var(--dim); font-size: 10.5px; }
+  .bar-track { height: 6px; border-radius: 999px; background: rgba(148,163,184,0.14); overflow: hidden; margin: 4px 0 6px; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width .4s ease; }
+  .gpu-meta { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--muted); }
+  .jobs-strip {
+    margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border);
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 11.5px; color: var(--muted);
+  }
+  .job-chip {
+    background: rgba(52, 211, 153, 0.1); border: 1px solid rgba(52, 211, 153, 0.28);
+    color: #a7f3d0; padding: 3px 10px; border-radius: 8px; font-family: var(--font-mono); font-size: 11px;
+  }
+
+  /* 5-Model Tabs */
+  .model-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+  @media (max-width: 1120px) { .model-tabs { grid-template-columns: repeat(2, 1fr); } }
+  .mtab {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 13px 15px; cursor: pointer; transition: all .18s ease; text-align: left;
+  }
+  .mtab:hover { border-color: rgba(148,163,184,0.38); transform: translateY(-1px); }
+  .mtab.active {
+    background: linear-gradient(135deg, rgba(14,165,233,0.16), rgba(99,102,241,0.14));
+    border-color: var(--cyan); box-shadow: 0 0 22px rgba(56,189,248,0.16);
+  }
+  .mtab-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 4px; }
+  .mtab-name { font-size: 14px; font-weight: 700; color: #f8fafc; }
+  .mtab-arch { font-size: 11px; color: var(--muted); margin-bottom: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mtab-foot { display: flex; justify-content: space-between; font-size: 11px; font-family: var(--font-mono); color: var(--muted); }
+
+  /* View Navigation & Filter Chips */
+  .controls {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 14px;
+  }
+  .nav-pills, .filter-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+  .nav-pill, .chip {
+    padding: 7px 14px; border-radius: 10px; border: 1px solid var(--border);
+    background: rgba(15,23,42,0.7); color: var(--muted); font-size: 12.5px; font-weight: 600;
+    cursor: pointer; transition: all .15s ease;
+  }
+  .nav-pill.active { background: var(--cyan); color: #06101f; border-color: var(--cyan); }
+  .chip { padding: 5px 11px; font-size: 11.5px; border-radius: 999px; }
+  .chip.active { background: rgba(129,140,248,0.22); color: #e0e7ff; border-color: var(--indigo); }
+
+  /* Matrix Table */
+  .table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--border); }
+  table.matrix { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 12px; }
+  table.matrix th, table.matrix td {
+    padding: 8px 10px; border-bottom: 1px solid rgba(148,163,184,0.09);
+    border-right: 1px solid rgba(148,163,184,0.07); vertical-align: middle;
+  }
+  table.matrix thead th {
+    background: rgba(10, 16, 30, 0.95); color: #cbd5e1; font-weight: 700;
+    position: sticky; top: 0; z-index: 3; text-align: center; white-space: nowrap;
+  }
+  table.matrix th.sticky-col, table.matrix td.sticky-col {
+    position: sticky; left: 0; z-index: 2; background: #0b1222; text-align: left; min-width: 220px;
+  }
+  table.matrix thead th.sticky-col { z-index: 4; background: #0a101e; }
+  table.matrix tr.tier-sep td {
+    background: rgba(56, 189, 248, 0.07); color: var(--cyan); font-weight: 700;
+    font-size: 11.5px; letter-spacing: 0.05em; text-transform: uppercase; padding: 6px 12px;
+  }
+  table.matrix tr.ours-row td { background: var(--ours-bg); }
+  table.matrix tr.ours-row td.sticky-col { background: #0d1d34; border-left: 3px solid var(--cyan); }
+
+  .cell-box { min-width: 96px; text-align: center; font-family: var(--font-mono); }
+  .cell-score { font-size: 13.5px; font-weight: 800; color: #f8fafc; display: flex; justify-content: center; align-items: baseline; gap: 4px; }
+  .cell-delta { font-size: 10px; font-weight: 700; padding: 1px 4px; border-radius: 4px; }
+  .cell-delta.pos { background: rgba(52,211,153,0.18); color: #6ee7b7; }
+  .cell-delta.neu { background: rgba(56,189,248,0.15); color: #7dd3fc; }
+  .cell-delta.neg { background: rgba(251,113,133,0.18); color: #fda4af; }
+  .cell-prog { height: 4px; border-radius: 99px; background: rgba(148,163,184,0.14); margin: 4px 0 3px; overflow: hidden; }
+  .cell-prog > div { height: 100%; border-radius: 99px; }
+  .cell-sub { font-size: 10px; color: var(--dim); white-space: nowrap; }
+  .cell-queued { color: #334155; font-size: 11px; }
+
+  /* Charts & Cards Grid */
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 1020px) { .grid-2 { grid-template-columns: 1fr; } }
+  .chart-box {
+    background: rgba(8, 13, 25, 0.72); border: 1px solid var(--border); border-radius: 14px;
+    padding: 15px 16px;
+  }
+  .chart-title { font-size: 13.5px; font-weight: 700; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .chart-sub { font-size: 11.5px; color: var(--muted); font-weight: 400; }
+
+  .h2h-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 12px; }
+  .h2h-card {
+    background: rgba(10, 17, 32, 0.84); border: 1px solid var(--border); border-radius: 12px;
+    padding: 12px 14px; font-family: var(--font-mono);
+  }
+  .h2h-ds { font-size: 12.5px; font-weight: 700; font-family: var(--font-sans); margin-bottom: 8px; display: flex; justify-content: space-between; }
+  .h2h-row { display: flex; justify-content: space-between; align-items: center; font-size: 12px; padding: 3px 0; }
+  .h2h-ours { color: var(--cyan); font-weight: 700; }
+  .h2h-pld { font-size: 10.5px; color: var(--dim); margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--border); display: flex; justify-content: space-between; }
+
+  .hidden { display: none !important; }
+  select.ds-select {
+    background: #0b1324; color: #e2e8f0; border: 1px solid var(--border-hi);
+    border-radius: 8px; padding: 5px 10px; font-size: 12px; font-family: var(--font-sans);
+  }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 11.5px; color: var(--muted); margin-top: 8px; }
+  .leg-item { display: inline-flex; align-items: center; gap: 5px; }
+  .leg-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- TOP HEADER -->
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo">PKV</div>
+      <div>
+        <h1>PrismKV: Efficient Looped Transformers with K–V Decoupled Compression</h1>
+        <div class="sub">
+          <span class="pulse"></span>
+          <span>On-Manifold K Sharing + Voronoi Centroid V Merging &rArr; <strong style="color:#34d399">B_K &gt; B_V</strong> · 零分支第一性原理统一框架 · 纯 BF16 零量化零训练</span>
+        </div>
+      </div>
+    </div>
+    <div class="actions">
+      <div class="pill">上次同步: <strong id="lastSyncTs">--</strong></div>
+      <div class="pill">下次自动更新: <strong id="countdown">10:00</strong></div>
+      <button class="btn" id="refreshBtn" onclick="triggerRefresh()">↻ 立即同步 DB</button>
+      <a class="btn ghost" href="/api/export/csv">↓ CSV</a>
+      <a class="btn ghost" href="/api/export/json">↓ JSON</a>
+    </div>
+  </div>
+
+  <!-- KPI ROW -->
+  <div class="kpis" id="kpiRow"></div>
+
+  <!-- LIVE 8xA100 GPU CLUSTER -->
+  <div class="section-card">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span>8× NVIDIA A100-SXM4-40GB 实时算力监控</span>
+        <span class="badge green" id="gpuAvgBadge">Avg Util: --%</span>
+        <span class="badge" id="gpuMemBadge">VRAM: -- / 320 GiB</span>
+      </div>
+      <span style="font-size:11.5px;color:var(--dim)">每 10 秒实时刷新 nvidia-smi</span>
+    </div>
+    <div class="gpu-grid" id="gpuGrid"></div>
+    <div class="jobs-strip" id="jobsStrip"><span>正在运行的后台任务：检测中...</span></div>
+  </div>
+
+  <!-- 5-MODEL TABS -->
+  <div class="model-tabs" id="modelTabs"></div>
+
+  <!-- VIEW TABS + COMPRESSION TIER FILTERS -->
+  <div class="controls">
+    <div class="nav-pills">
+      <button class="nav-pill active" data-view="novelty" onclick="switchView('novelty')">💡 核心框架 &amp; Motivation</button>
+      <button class="nav-pill" data-view="matrix" onclick="switchView('matrix')">📊 5 模型全量进度矩阵</button>
+      <button class="nav-pill" data-view="compression" onclick="switchView('compression')">🎯 压缩率曲线 &amp; 公平对齐</button>
+      <button class="nav-pill" data-view="serving" onclick="switchView('serving')">⚡ 加速比 / 吞吐量 / 并发度</button>
+      <button class="nav-pill" data-view="history" onclick="switchView('history')">📈 10 分钟进度日志</button>
+    </div>
+    <div class="filter-chips hidden" id="tierFilters">
+      <button class="chip active" data-tier="all" onclick="setTier('all')">全部档位</button>
+      <button class="chip" data-tier="50%" onclick="setTier('50%')">50% (2×)</button>
+      <button class="chip" data-tier="75%" onclick="setTier('75%')">75% (4×)</button>
+      <button class="chip" data-tier="flashloop" onclick="setTier('flashloop')">FlashLoop 对齐</button>
+      <button class="chip" data-tier="loopkv" onclick="setTier('loopkv')">LoopKV 对齐</button>
+      <button class="chip" data-tier="extreme" onclick="setTier('extreme')">长文本无损扫描 (80%–90%)</button>
+    </div>
+  </div>
+
+  <!-- VIEW 0: CORE NOVELTY FRAMEWORK & MOTIVATION EXPERIMENTS -->
+  <div id="view-novelty">
+    <div class="section-card">
+      <div class="sec-head">
+        <div class="sec-title">
+          <span>核心论文叙事框架：Geometric Compressibility Reversal（几何可压缩性反转 &rArr; B_K &gt; B_V）</span>
+          <span class="badge green">Zero-Branch Unified v4</span>
+          <span class="badge violet">跨 Loop 独有维度（正交于 WeightedKV / ECM 跨词 1:1 融合）</span>
+        </div>
+      </div>
+      <div id="pillarGrid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px"></div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:18px">
+      <div class="section-card" style="margin-bottom:0">
+        <div class="chart-title">
+          <span>动机实验 1B：逐层几何可压缩性反转（Ouro-1.4B 全 24 层实测）</span>
+          <span class="badge green">EXACT_K / Centroid_V = 3.42×</span>
+        </div>
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px">
+          未用质心前 <code>On-Manifold V (0.80) &gt; Key (0.68)</code>；启用 <strong>Voronoi Centroid V</strong> 后 V 误差骤降 4× 至 <code>0.20</code>，去平移 + Query 投影后的 Key 残余误差反超 V 达 <strong>3.42×</strong>（L06–L12 达 4.25×–5.58×）！
+        </div>
+        <div id="reversalSvg"></div>
+      </div>
+
+      <div class="section-card" style="margin-bottom:0">
+        <div class="chart-title">
+          <span>动机实验 2：严格等显存 K:V 预算切分曲线（Probe M2 · 8×A100 实测）</span>
+          <select class="ds-select" id="m2DsSelect" onchange="renderM2Chart()">
+            <option value="gsm8k">GSM8K (n=128)</option>
+            <option value="math500">MATH-500 (n=80)</option>
+            <option value="longbench">LongBench (n=64)</option>
+            <option value="ruler16k">RULER-16K (n=65)</option>
+          </select>
+        </div>
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px">
+          固定总 KV 向量字节严格相等，扫描 <code>K70:V30 &rarr; K30:V70</code>：顺应表象直觉给 V 更多显存（<code>K30:V70</code>）在 75% 压缩下全面崩盘；反常识给 K 更多显存（<code>K60:V40 / K70:V30</code>）显著胜出！
+        </div>
+        <div id="m2SplitSvg"></div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <div class="sec-head">
+        <div class="sec-title">
+          <span>动机实验 1A：三模型跨架构单边扰动 KL 诊断（Ouro-1.4B · Ouro-2.6B · Huginn-3.5B）</span>
+          <span class="badge">K-Only vs V-Only vs Centroid-V</span>
+        </div>
+      </div>
+      <div class="table-wrap" id="m1TableWrap"></div>
+    </div>
+
+    <div class="section-card">
+      <div class="sec-head">
+        <div class="sec-title">
+          <span>最新冻结原型全量填充进度（5 模型 × 4 档 · 仅展示最新统一零分支原型）</span>
+          <span class="badge green" id="v4LiveBadge">等待填充</span>
+        </div>
+        <span style="font-size:11.5px;color:var(--muted)">已彻底清空所有历史旧原型（v1/v2/v3 及旧版扫参），仅实时汇聚最新统一原型（On-Manifold K Sharing + Cross-Loop Voronoi Merge V + Harmonic Soft-Min + Head-Support Peak）</span>
+      </div>
+      <div class="table-wrap" id="v4SweepTableWrap"></div>
+    </div>
+  </div>
+
+  <!-- VIEW 1: MATRIX -->
+  <div class="section-card hidden" id="view-matrix">
+    <div class="sec-head">
+      <div class="sec-title">
+        <span id="matrixTitle">Ouro-1.4B · Benchmark × Method 实时进度与得分</span>
+        <span class="badge" id="matrixStats">--</span>
+      </div>
+      <div style="font-size:11.5px;color:var(--muted)">
+        每格显示：<strong>得分</strong> <span class="cell-delta pos">Δ vs Full</span> · 进度条 · <code>done/total</code> · 实际压缩率 &amp; Live%
+      </div>
+    </div>
+    <div class="table-wrap" id="matrixWrap"></div>
+  </div>
+
+  <!-- VIEW 2: COMPRESSION RATIO & FAIR ALIGNMENT -->
+  <div id="view-compression" class="hidden">
+    <div class="grid-2" style="margin-bottom:16px">
+      <div class="section-card" style="margin-bottom:0">
+        <div class="sec-head">
+          <div class="sec-title"><span>逐样本等字节对齐：FlashLoop (4-bit) vs Ours</span><span class="badge green" id="flAvgBadge">--</span></div>
+        </div>
+        <div class="h2h-grid" id="flCards"></div>
+      </div>
+      <div class="section-card" style="margin-bottom:0">
+        <div class="sec-head">
+          <div class="sec-title"><span>逐样本等字节对齐：LoopKV-M (arXiv:2611.04137) vs Ours</span><span class="badge violet" id="lkvAvgBadge">--</span></div>
+        </div>
+        <div class="h2h-grid" id="lkvCards"></div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="section-card" style="margin-bottom:0">
+        <div class="chart-title">
+          <span>长上下文无损压缩率–精度曲线（Full KV → PrismKV 50% → 90%）</span>
+          <span class="chart-sub">实测标定最大无损压缩率</span>
+        </div>
+        <div id="frontierSvg"></div>
+        <div id="frontierTableWrap" style="margin-top:12px;overflow-x:auto"></div>
+      </div>
+      <div class="section-card" style="margin-bottom:0">
+        <div class="chart-title">
+          <span>单 Benchmark 全基线 vs Ours 精度横评</span>
+          <select class="ds-select" id="barDsSelect" onchange="renderBarChart()"></select>
+        </div>
+        <div id="barChartSvg"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 3: SERVING SYSTEMS -->
+  <div id="view-serving" class="hidden">
+    <div class="section-card">
+      <div class="sec-head">
+        <div class="sec-title">
+          <span>单卡 A100-40GB 系统加速比 · 峰值吞吐量 (tok/s) · 最大并发度 (B_max)</span>
+          <span class="badge" id="servingSrcBadge">--</span>
+        </div>
+        <span style="font-size:11.5px;color:var(--muted)">仅展示最新冻结原型 <code>bench_v4_serving.py</code> 实测数据（已清除全部历史旧版 Serving 记录）</span>
+      </div>
+      <div class="grid-2" style="margin-bottom:16px">
+        <div class="chart-box">
+          <div class="chart-title"><span>最大并发度 B_max（单卡 A100-40GB）</span><span class="chart-sub">4K → 64K</span></div>
+          <div id="concSvg"></div>
+        </div>
+        <div class="chart-box">
+          <div class="chart-title"><span>峰值解码吞吐量 (tok/s) & 加速比</span><span class="chart-sub">4K → 64K</span></div>
+          <div id="tputSvg"></div>
+        </div>
+      </div>
+      <div class="table-wrap" id="servingTableWrap"></div>
+    </div>
+  </div>
+
+  <!-- VIEW 4: HISTORY -->
+  <div id="view-history" class="hidden">
+    <div class="section-card">
+      <div class="sec-head">
+        <div class="sec-title"><span>10 分钟 SQLite 自动同步快照与推进速度</span><span class="badge" id="histCountBadge">--</span></div>
+      </div>
+      <div class="chart-box" style="margin-bottom:14px">
+        <div class="chart-title"><span>累计验证样本数推进趋势</span><span class="chart-sub">每 10 分钟记录一条 SQLite <code>sync_log</code></span></div>
+        <div id="historySvg"></div>
+      </div>
+      <div class="table-wrap" id="historyTableWrap"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+let SELECTED_MODEL = 'Ouro-1.4B';
+let SELECTED_VIEW = 'novelty';
+let SELECTED_TIER = 'all';
+let NEXT_SYNC_SEC = 600;
+
+const TIER_LABELS = {
+  '0%': '0% 压缩 · Full KV 基线',
+  '50%': '50% 压缩 (2×) · 外部基线 vs PrismKV',
+  '75%': '75% 压缩 (4×) · 外部基线 vs PrismKV',
+  'flashloop': '逐样本等字节对齐 · vs FlashLoop (4-bit)',
+  'loopkv': '逐样本等字节对齐 · vs LoopKV-M (arXiv:2611.04137)',
+  'extreme': '长上下文无损压缩前沿扫描 · PrismKV 80% (5×) → 90% (10×)',
+};
+
+function fmtNum(n) { return (n === null || n === undefined) ? '—' : Number(n).toLocaleString(); }
+function fmtPct(p) { return (p === null || p === undefined) ? '—' : `${Number(p).toFixed(1)}%`; }
+
+async function fetchOverview() {
+  const r = await fetch('/api/overview');
+  DATA = await r.json();
+  NEXT_SYNC_SEC = DATA.next_sync_in_sec ?? 600;
+  document.getElementById('lastSyncTs').textContent = (DATA.last_sync && DATA.last_sync.ts) || '--';
+  renderAll();
+}
+
+async function fetchGpus() {
+  try {
+    const r = await fetch('/api/gpus');
+    const g = await r.json();
+    renderGpus(g);
+  } catch (e) {}
+}
+
+async function triggerRefresh() {
+  const btn = document.getElementById('refreshBtn');
+  btn.disabled = true; btn.textContent = '⏳ 同步中...';
+  try {
+    await fetch('/api/refresh', { method: 'POST' });
+    await fetchOverview();
+    await fetchGpus();
+  } finally {
+    btn.disabled = false; btn.textContent = '↻ 立即同步 DB';
+  }
+}
+
+function renderGpus(g) {
+  const gpus = g.gpus || [];
+  const avgUtil = gpus.length ? (gpus.reduce((a, x) => a + x.util, 0) / gpus.length).toFixed(0) : '--';
+  const memUsed = gpus.reduce((a, x) => a + x.mem_used, 0);
+  const memTot = gpus.reduce((a, x) => a + x.mem_total, 0);
+  document.getElementById('gpuAvgBadge').textContent = `Avg Util: ${avgUtil}%`;
+  document.getElementById('gpuMemBadge').textContent = `VRAM: ${(memUsed/1024).toFixed(1)} / ${(memTot/1024).toFixed(0)} GiB`;
+
+  const grid = document.getElementById('gpuGrid');
+  grid.innerHTML = gpus.map(x => {
+    const uCol = x.util >= 80 ? '#34d399' : (x.util >= 25 ? '#38bdf8' : '#64748b');
+    const mPct = Math.min(100, (100 * x.mem_used / Math.max(1, x.mem_total))).toFixed(0);
+    return `<div class="gpu-card">
+      <div class="gpu-top">
+        <span class="gpu-id">GPU ${x.index}</span>
+        <span class="gpu-temp">${x.temp}°C · ${x.power}W</span>
+      </div>
+      <div class="gpu-meta"><span>Compute</span><span style="color:${uCol};font-weight:700">${x.util}%</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${x.util}%;background:${uCol}"></div></div>
+      <div class="gpu-meta"><span>VRAM</span><span>${(x.mem_used/1024).toFixed(1)}G</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${mPct}%;background:linear-gradient(90deg,#6366f1,#38bdf8)"></div></div>
+    </div>`;
+  }).join('');
+
+  const jobs = g.active_jobs || [];
+  const strip = document.getElementById('jobsStrip');
+  if (jobs.length) {
+    strip.innerHTML = `<span>活跃 GPU 任务 (${jobs.length})：</span>` + jobs.map(j => `<span class="job-chip">${j}</span>`).join('');
+  } else {
+    strip.innerHTML = `<span>活跃 GPU 任务：当前无运行中评测进程</span>`;
+  }
+}
+
+function renderKPIs() {
+  const models = DATA.models || [];
+  const totDone = models.reduce((a, m) => a + m.done_items, 0);
+  const totAll = models.reduce((a, m) => a + m.total_items, 0);
+  const doneCells = models.reduce((a, m) => a + m.done_cells, 0);
+  const totCells = models.reduce((a, m) => a + m.total_cells, 0);
+  const m1 = models.find(m => m.model_id === 'Ouro-1.4B') || { done_items: 0, total_items: 1, done_cells: 0, total_cells: 1 };
+
+  // Compute Ouro-1.4B Orig-6 headline avg ONLY for Full KV & latest unified prototype
+  const orig6 = ['gsm8k', 'math500', 'mbpp_plus', 'ruler16k', 'ruler32k', 'longbench'];
+  const getAvg = (meth) => {
+    const rs = DATA.eval_runs.filter(r => r.model_id === 'Ouro-1.4B' && r.method === meth && orig6.includes(r.dataset) && r.score !== null && r.done >= r.total);
+    return rs.length === 6 ? (rs.reduce((a, x) => a + x.score, 0) / 6).toFixed(2) : null;
+  };
+  const avgFull = getAvg('full') || '--';
+  const avg50 = getAvg('head_a2kv_v4_50');
+  const avg75 = getAvg('head_a2kv_v4_75');
+  const oursDoneCells = DATA.eval_runs.filter(r => r.is_ours && r.done >= r.total).length;
+  const oursTotCells = DATA.eval_runs.filter(r => r.is_ours).length;
+
+  document.getElementById('kpiRow').innerHTML = `
+    <div class="kpi" style="--accent:#34d399">
+      <div class="k-lbl">核心反转 (Geometric Reversal)</div>
+      <div class="k-val" style="color:#34d399">3.42× <span style="font-size:13px;color:#38bdf8">B_K &gt; B_V</span></div>
+      <div class="k-sub">Centroid V 降误差 4.0× · On-Manifold K 反成瓶颈</div>
+    </div>
+    <div class="kpi" style="--accent:#fb7185">
+      <div class="k-lbl">等显存反常识验证 (M2 75%)</div>
+      <div class="k-val" style="color:#38bdf8">76.6 <span style="font-size:13px;color:#fb7185">vs 9.4</span></div>
+      <div class="k-sub">GSM8K K70:V30 (76.56%) vs K30:V70 崩盘 (9.38%)</div>
+    </div>
+    <div class="kpi" style="--accent:#818cf8">
+      <div class="k-lbl">Ouro-1.4B Orig-6 (最新原型)</div>
+      <div class="k-val" style="color:#38bdf8">${avg50 ? `${avg50} / ${avg75 || '--'}` : '待填充'}</div>
+      <div class="k-sub">Full KV: ${avgFull} · 50% / 75% 实时自动回填</div>
+    </div>
+    <div class="kpi" style="--accent:#a78bfa">
+      <div class="k-lbl">外部基线资产 (5 模型)</div>
+      <div class="k-val">${fmtNum(totDone)}</div>
+      <div class="k-sub">Full KV + 外部基线已就绪 (${doneCells}/${totCells} 单元已完)</div>
+    </div>
+    <div class="kpi" style="--accent:#fbbf24">
+      <div class="k-lbl">最新原型填充进度</div>
+      <div class="k-val" style="color:#34d399">${oursDoneCells}/${oursTotCells}</div>
+      <div class="k-sub">已清空全部旧版记录 · 等待最新统一原型回填</div>
+    </div>
+  `;
+}
+
+function renderModelTabs() {
+  const el = document.getElementById('modelTabs');
+  el.innerHTML = DATA.models.map(m => {
+    const pct = (100 * m.done_items / Math.max(1, m.total_items)).toFixed(1);
+    const stBadge = m.status === 'done' ? '<span class="badge green">DONE</span>'
+      : (m.status === 'running' ? '<span class="badge amber">RUNNING</span>' : '<span class="badge slate">QUEUED</span>');
+    return `<div class="mtab ${m.model_id === SELECTED_MODEL ? 'active' : ''}" onclick="selectModel('${m.model_id}')">
+      <div class="mtab-head"><span class="mtab-name">${m.model_id}</span>${stBadge}</div>
+      <div class="mtab-arch" title="${m.arch}">${m.role} · ${m.arch}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:linear-gradient(90deg,#38bdf8,#34d399)"></div></div>
+      <div class="mtab-foot"><span>${m.done_cells}/${m.total_cells} 组</span><span>${pct}%</span></div>
+    </div>`;
+  }).join('');
+}
+
+function selectModel(mid) {
+  SELECTED_MODEL = mid;
+  renderAll();
+}
+
+function switchView(v) {
+  SELECTED_VIEW = v;
+  document.querySelectorAll('.nav-pill').forEach(b => b.classList.toggle('active', b.dataset.view === v));
+  ['novelty', 'matrix', 'compression', 'serving', 'history'].forEach(id => {
+    document.getElementById('view-' + id).classList.toggle('hidden', id !== v);
+  });
+  document.getElementById('tierFilters').classList.toggle('hidden', v !== 'matrix');
+  renderActiveView();
+}
+
+function renderNovelty() {
+  const nov = (DATA && DATA.novelty) || {};
+  const fw = nov.framework || {};
+  const pillars = fw.pillars || [];
+  const pCols = ['#64748b', '#fbbf24', '#34d399', '#38bdf8'];
+  document.getElementById('pillarGrid').innerHTML = pillars.map((p, i) => `
+    <div style="background:rgba(8,13,25,0.82);border:1px solid ${i===2?'rgba(52,211,153,0.45)':'var(--border)'};border-top:3px solid ${pCols[i]};border-radius:12px;padding:13px 14px">
+      <div style="font-size:11px;font-family:var(--font-mono);color:${pCols[i]};font-weight:700;margin-bottom:4px">${p.step}</div>
+      <div style="font-size:13.5px;font-weight:700;color:#f8fafc;margin-bottom:6px">${p.title}</div>
+      <div style="font-size:12px;color:var(--muted);line-height:1.55">${p.detail}</div>
+    </div>
+  `).join('');
+
+  // Chart 1: Layer-by-Layer Geometric Compressibility Reversal
+  const lr = nov.layer_reversal_ouro14b;
+  if (lr) {
+    const W = 660, H = 245, padL = 44, padR = 16, padT = 18, padB = 34;
+    const n = lr.layers.length;
+    const maxV = 2.65;
+    const grpW = (W - padL - padR) / n;
+    const barW = Math.min(16, (grpW - 10) / 3);
+    const sy = v => H - padB - (Math.min(v, maxV) / maxV) * (H - padT - padB);
+    let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
+    [0, 0.5, 1.0, 1.5, 2.0, 2.5].forEach(gv => {
+      const y = sy(gv);
+      svg += `<line x1="${padL}" y1="${y}" x2="${W-padR}" y2="${y}" stroke="rgba(148,163,184,0.1)"/>`;
+      svg += `<text x="${padL-6}" y="${y+3}" fill="#94a3b8" font-size="10" text-anchor="end" font-family="monospace">${gv.toFixed(1)}</text>`;
+    });
+    lr.layers.forEach((lbl, i) => {
+      const gx = padL + i * grpW + grpW / 2;
+      svg += `<text x="${gx}" y="${H-10}" fill="${i===n-1?'#38bdf8':'#cbd5e1'}" font-size="10.5" font-weight="${i===n-1?700:400}" text-anchor="middle" font-family="monospace">${lbl}</text>`;
+      const vals = [
+        { v: lr.v_medoid[i], col: '#fbbf24', nm: 'On-Manifold V (无质心)' },
+        { v: lr.k_shift_inv[i], col: '#38bdf8', nm: 'Exact Shift-Inv Q-Proj K' },
+        { v: lr.v_centroid[i], col: '#34d399', nm: 'Voronoi Centroid V' },
+      ];
+      const sx0 = gx - (3 * barW) / 2;
+      vals.forEach((b, bi) => {
+        const y = sy(b.v), bh = (H - padB) - y;
+        svg += `<rect x="${(sx0 + bi*barW + 1).toFixed(1)}" y="${y.toFixed(1)}" width="${(barW-2).toFixed(1)}" height="${bh.toFixed(1)}" rx="2.5" fill="${b.col}"><title>${lbl} ${b.nm}: ${b.v.toFixed(4)}</title></rect>`;
+      });
+      svg += `<text x="${gx}" y="${(sy(Math.max(lr.k_shift_inv[i], lr.v_medoid[i])) - 4).toFixed(1)}" fill="#a7f3d0" font-size="9.5" font-weight="700" text-anchor="middle" font-family="monospace">${lr.k_over_vcent[i]}×</text>`;
+    });
+    svg += `</svg><div class="legend">
+      <span class="leg-item"><span class="leg-dot" style="background:#fbbf24"></span>On-Manifold V (无质心: 均值 0.80)</span>
+      <span class="leg-item"><span class="leg-dot" style="background:#38bdf8"></span>Exact Q-Proj Shift-Inv Key (均值 0.68)</span>
+      <span class="leg-item"><span class="leg-dot" style="background:#34d399"></span>Voronoi Centroid V (均值 0.20, 降 4×!)</span>
+    </div>`;
+    document.getElementById('reversalSvg').innerHTML = svg;
+  }
+
+  renderM2Chart();
+
+  // Table M1
+  const m1 = nov.probe_m1_models || [];
+  let m1h = `<table class="matrix"><thead><tr><th style="text-align:left">循环架构模型</th><th>只压 K (KL)</th><th>只压 V 无质心 (KL)</th><th>表象 V/K 倍数</th><th>只压 V 用质心 (Centroid V KL)</th><th>质心降损幅度</th><th>层间关键现象</th></tr></thead><tbody>`;
+  m1.forEach(r => {
+    m1h += `<tr style="font-family:var(--font-mono);text-align:center">
+      <td style="text-align:left;font-weight:700;color:#f8fafc;font-family:var(--font-sans)">${r.model}</td>
+      <td style="color:#38bdf8">${r.k_only_kl}</td>
+      <td style="color:#fb7185;font-weight:700">${r.v_only_kl}</td>
+      <td><span class="badge amber">${r.v_over_k}</span></td>
+      <td style="color:#34d399;font-weight:700">${r.v_centroid_kl}</td>
+      <td style="color:#a7f3d0;font-family:var(--font-sans)">${r.cent_gain}</td>
+      <td style="color:var(--muted);font-family:var(--font-sans);text-align:left">${r.l0_ratio}</td>
+    </tr>`;
+  });
+  m1h += `</tbody></table>`;
+  document.getElementById('m1TableWrap').innerHTML = m1h;
+
+  // Live Latest Prototype Progress Summary across 5 Models (purely from live eval_runs — ZERO old sweeps!)
+  const oursMethods = ['head_a2kv_v4_50', 'head_a2kv_v4_75', 'fl_v4_champ', 'loopkv_v4_champ'];
+  const oursLabels = { head_a2kv_v4_50: 'Ours (50%)', head_a2kv_v4_75: 'Ours (75%)', fl_v4_champ: 'Ours [FlashLoop-match]', loopkv_v4_champ: 'Ours [LoopKV-match]' };
+  const activeOurs = (DATA.eval_runs || []).filter(r => oursMethods.includes(r.method) && r.done > 0);
+  const doneOurs = activeOurs.filter(r => r.done >= r.total).length;
+  document.getElementById('v4LiveBadge').textContent = activeOurs.length
+    ? `最新原型已入库: ${doneOurs} 项完结 / ${activeOurs.length} 项进行中`
+    : '已清空旧数据 · 等待最新原型入库';
+
+  let v4h = `<table class="matrix"><thead><tr><th class="sticky-col">模型</th><th>Ours (50%) 均分 / 进度</th><th>Ours (75%) 均分 / 进度</th><th>Ours [FlashLoop-match]</th><th>Ours [LoopKV-match]</th></tr></thead><tbody>`;
+  (DATA.models || []).forEach(m => {
+    v4h += `<tr class="ours-row" style="font-family:var(--font-mono);text-align:center"><td class="sticky-col" style="font-weight:700;color:#f8fafc;font-family:var(--font-sans)">${m.model_id}</td>`;
+    oursMethods.forEach(om => {
+      const rs = (DATA.eval_runs || []).filter(r => r.model_id === m.model_id && r.method === om);
+      const doneRs = rs.filter(r => r.done >= r.total && r.score !== null);
+      const runRs = rs.filter(r => r.done > 0 && r.done < r.total);
+      if (doneRs.length > 0) {
+        const avg = (doneRs.reduce((a, x) => a + x.score, 0) / doneRs.length).toFixed(2);
+        v4h += `<td><strong style="color:#34d399">${avg}</strong> <span style="font-size:10.5px;color:var(--muted)">(${doneRs.length}集完${runRs.length ? ' · ' + runRs.length + '跑中' : ''})</span></td>`;
+      } else if (runRs.length > 0) {
+        const totD = runRs.reduce((a, x) => a + x.done, 0);
+        v4h += `<td><span class="badge amber">运行中 (${totD} 题)</span></td>`;
+      } else {
+        v4h += `<td style="color:var(--dim)">待填充</td>`;
+      }
+    });
+    v4h += `</tr>`;
+  });
+  v4h += `</tbody></table>`;
+  document.getElementById('v4SweepTableWrap').innerHTML = v4h;
+}
+
+function renderM2Chart() {
+  const nov = (DATA && DATA.novelty) || {};
+  const m2 = nov.probe_m2_iso_memory || {};
+  const ds = (document.getElementById('m2DsSelect') || {}).value || 'gsm8k';
+  const d = m2[ds];
+  const el = document.getElementById('m2SplitSvg');
+  if (!d || !el) return;
+  const splits = ['K70:V30', 'K60:V40', 'K50:V50_SYM', 'K40:V60', 'K30:V70'];
+  const W = 660, H = 245, padL = 44, padR = 20, padT = 20, padB = 36;
+  const maxY = Math.max(40, ...splits.flatMap(s => d[s] ? [d[s].s50, d[s].s75] : [0])) * 1.12;
+  const sx = i => padL + (i / (splits.length - 1)) * (W - padL - padR);
+  const sy = y => H - padB - (y / maxY) * (H - padT - padB);
+
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
+  for (let i = 0; i <= 4; i++) {
+    const gv = (maxY * i / 4);
+    const y = sy(gv);
+    svg += `<line x1="${padL}" y1="${y}" x2="${W-padR}" y2="${y}" stroke="rgba(148,163,184,0.1)"/>`;
+    svg += `<text x="${padL-6}" y="${y+3}" fill="#94a3b8" font-size="10" text-anchor="end" font-family="monospace">${gv.toFixed(0)}</text>`;
+  }
+  const p50 = splits.map((s, i) => `${i===0?'M':'L'}${sx(i).toFixed(1)},${sy(d[s].s50).toFixed(1)}`).join(' ');
+  const p75 = splits.map((s, i) => `${i===0?'M':'L'}${sx(i).toFixed(1)},${sy(d[s].s75).toFixed(1)}`).join(' ');
+  svg += `<path d="${p50}" fill="none" stroke="#38bdf8" stroke-width="2.5"/>`;
+  svg += `<path d="${p75}" fill="none" stroke="#34d399" stroke-width="2.8"/>`;
+  splits.forEach((s, i) => {
+    const x = sx(i);
+    const lbl = s === 'K50:V50_SYM' ? 'K50:V50 (对称)' : (i < 2 ? `${s} (K>V)` : `${s} (V>K)`);
+    svg += `<text x="${x}" y="${H-11}" fill="${i<2?'#34d399':(i===2?'#cbd5e1':'#fda4af')}" font-size="10.5" font-weight="${i<2?700:400}" text-anchor="middle" font-family="monospace">${lbl}</text>`;
+    svg += `<circle cx="${x}" cy="${sy(d[s].s50)}" r="4.5" fill="#38bdf8" stroke="#070b14" stroke-width="1.5"><title>${s} @ 50%: ${d[s].s50}</title></circle>`;
+    svg += `<circle cx="${x}" cy="${sy(d[s].s75)}" r="5" fill="${i>=3?'#fb7185':'#34d399'}" stroke="#070b14" stroke-width="1.5"><title>${s} @ 75%: ${d[s].s75}</title></circle>`;
+    svg += `<text x="${x}" y="${(sy(d[s].s75) - 8).toFixed(1)}" fill="${i>=3?'#fda4af':'#a7f3d0'}" font-size="10.5" font-weight="700" text-anchor="middle" font-family="monospace">${d[s].s75}</text>`;
+  });
+  svg += `</svg><div class="legend">
+    <span class="leg-item"><span class="leg-dot" style="background:#38bdf8"></span>50% (2×) 等显存精度</span>
+    <span class="leg-item"><span class="leg-dot" style="background:#34d399"></span>75% (4×) 等显存精度（左端 B_K &gt; B_V 胜出，右端 B_V &gt; B_K 崩盘！）</span>
+  </div>`;
+  el.innerHTML = svg;
+}
+
+function setTier(t) {
+  SELECTED_TIER = t;
+  document.querySelectorAll('#tierFilters .chip').forEach(c => c.classList.toggle('active', c.dataset.tier === t));
+  renderMatrix();
+}
+
+function renderMatrix() {
+  const mObj = DATA.models.find(m => m.model_id === SELECTED_MODEL);
+  if (!mObj) return;
+  const dsList = mObj.datasets;
+  const runs = DATA.eval_runs.filter(r => r.model_id === SELECTED_MODEL);
+  const byKey = {};
+  runs.forEach(r => { byKey[`${r.dataset}|${r.method}`] = r; });
+
+  const methods = DATA.methods_meta.filter(mm => {
+    if (SELECTED_TIER !== 'all' && mm.tier !== SELECTED_TIER && mm.method !== 'full') return false;
+    return dsList.some(ds => byKey[`${ds}|${mm.method}`]);
+  });
+
+  document.getElementById('matrixTitle').textContent = `${SELECTED_MODEL} · ${dsList.length} Benchmarks × ${methods.length} 方法`;
+  document.getElementById('matrixStats').textContent = `已完成 ${mObj.done_cells}/${mObj.total_cells} 组合 · ${fmtNum(mObj.done_items)}/${fmtNum(mObj.total_items)} 题`;
+
+  let html = `<table class="matrix"><thead><tr><th class="sticky-col">方法 / 压缩档位</th>`;
+  dsList.forEach(ds => {
+    const dm = DATA.dataset_meta[ds];
+    html += `<th><div>${dm.label}</div><div style="font-size:10px;color:#64748b;font-weight:500">${dm.group} · N=${fmtNum(dm.total)}</div></th>`;
+  });
+  html += `<th>均分 (已完)</th></tr></thead><tbody>`;
+
+  let lastTier = null;
+  methods.forEach(mm => {
+    if (mm.tier !== lastTier) {
+      lastTier = mm.tier;
+      html += `<tr class="tier-sep"><td colspan="${dsList.length + 2}">${TIER_LABELS[mm.tier] || mm.tier}</td></tr>`;
+    }
+    html += `<tr class="${mm.is_ours ? 'ours-row' : ''}">`;
+    html += `<td class="sticky-col">
+      <div style="font-weight:${mm.is_ours ? 700 : 500};color:${mm.is_ours ? '#7dd3fc' : '#e2e8f0'}">${mm.label}</div>
+    </td>`;
+
+    let scSum = 0, scCnt = 0;
+    dsList.forEach(ds => {
+      const r = byKey[`${ds}|${mm.method}`];
+      if (!r) { html += `<td class="cell-box cell-queued">—</td>`; return; }
+      if (r.done === 0) {
+        html += `<td class="cell-box cell-queued"><div>0/${r.total}</div><div style="font-size:9.5px">queued</div></td>`;
+        return;
+      }
+      if (r.done >= r.total && r.score !== null) { scSum += r.score; scCnt += 1; }
+      const pCol = r.status === 'done' ? '#34d399' : '#fbbf24';
+      let dHtml = '';
+      if (r.delta_vs_full !== null && r.method !== 'full') {
+        const cls = r.delta_vs_full >= 0 ? 'pos' : (r.delta_vs_full >= -1.5 ? 'neu' : 'neg');
+        const sign = r.delta_vs_full >= 0 ? '+' : '';
+        dHtml = `<span class="cell-delta ${cls}">${sign}${r.delta_vs_full.toFixed(2)}</span>`;
+      }
+      const pldTxt = r.comp_pct !== null ? `${r.comp_pct.toFixed(0)}%压` : '';
+      const lvTxt = r.avg_live_pct !== null ? ` · L${r.avg_live_pct.toFixed(0)}%` : '';
+      html += `<td class="cell-box">
+        <div class="cell-score">${r.score !== null ? r.score.toFixed(2) : '...'} ${dHtml}</div>
+        <div class="cell-prog"><div style="width:${r.pct}%;background:${pCol}"></div></div>
+        <div class="cell-sub">${r.done}/${r.total}${pldTxt ? ' · ' + pldTxt : ''}${lvTxt}</div>
+      </td>`;
+    });
+
+    const avgStr = scCnt > 0 ? `${(scSum / scCnt).toFixed(2)} <span style="font-size:10px;color:#64748b">(${scCnt})</span>` : '—';
+    html += `<td class="cell-box" style="font-weight:700;color:${mm.is_ours ? '#38bdf8' : '#cbd5e1'}">${avgStr}</td></tr>`;
+  });
+  html += `</tbody></table>`;
+  document.getElementById('matrixWrap').innerHTML = html;
+}
+
+function renderH2H(containerId, badgeId, baseMethod, oursV4Method, baseLabel) {
+  const mObj = DATA.models.find(m => m.model_id === SELECTED_MODEL);
+  if (!mObj) return;
+  const runs = DATA.eval_runs.filter(r => r.model_id === SELECTED_MODEL);
+  const byKey = {};
+  runs.forEach(r => { byKey[`${r.dataset}|${r.method}`] = r; });
+
+  let deltas = [];
+  let cards = [];
+  mObj.datasets.forEach(ds => {
+    const b = byKey[`${ds}|${baseMethod}`];
+    const o = byKey[`${ds}|${oursV4Method}`];
+    if (!b || !o || (b.done === 0 && o.done === 0)) return;
+    const dm = DATA.dataset_meta[ds];
+    const complete = (b.done >= b.total && o.done >= o.total && b.score !== null && o.score !== null);
+    const d = (b.score !== null && o.score !== null) ? (o.score - b.score) : null;
+    if (complete && d !== null) deltas.push(d);
+    const dCls = d === null ? 'neu' : (d >= 0 ? 'pos' : 'neg');
+    const dStr = d === null ? '...' : `${d >= 0 ? '+' : ''}${d.toFixed(2)}`;
+    cards.push(`<div class="h2h-card">
+      <div class="h2h-ds">
+        <span>${dm.label} <span style="font-size:10.5px;color:#64748b">${o.done}/${o.total}</span></span>
+        <span class="cell-delta ${dCls}">${dStr}</span>
+      </div>
+      <div class="h2h-row"><span style="color:#94a3b8">${baseLabel}</span><span>${b.score !== null ? b.score.toFixed(2) : '...'}</span></div>
+      <div class="h2h-row h2h-ours"><span>Ours (最新原型)</span><span>${o.score !== null ? o.score.toFixed(2) : '待填充'}</span></div>
+      <div class="h2h-pld">
+        <span>Pld: ${b.avg_end_pld ?? '--'} vs ${o.avg_end_pld ?? '--'}</span>
+        <span>Live: ${o.avg_live_pct !== null ? o.avg_live_pct + '%' : '--'}</span>
+      </div>
+    </div>`);
+  });
+
+  document.getElementById(containerId).innerHTML = cards.length ? cards.join('') : `<div style="color:var(--dim);font-size:12.5px">等待最新原型对决数据回填...</div>`;
+  const bEl = document.getElementById(badgeId);
+  if (deltas.length) {
+    const avgD = deltas.reduce((a, x) => a + x, 0) / deltas.length;
+    bEl.textContent = `已完成 ${deltas.length} 集 · 平均 Δ ${avgD >= 0 ? '+' : ''}${avgD.toFixed(2)}`;
+  } else {
+    bEl.textContent = '等待最新原型回填';
+  }
+}
+
+function renderFrontierChart() {
+  const el = document.getElementById('frontierSvg');
+  const runs = DATA.eval_runs.filter(r => r.model_id === SELECTED_MODEL);
+  const longDs = ['ruler16k', 'ruler32k', 'longbench', 'longbench_v2'];
+  const colors = { ruler16k: '#38bdf8', ruler32k: '#34d399', longbench: '#a78bfa', longbench_v2: '#fbbf24' };
+  const chain = ['full', 'head_a2kv_v4_50', 'head_a2kv_v4_75', 'head_a2kv_v4_80', 'head_a2kv_v4_825', 'head_a2kv_v4_85', 'head_a2kv_v4_875', 'head_a2kv_v4_90'];
+
+  const series = [];
+  longDs.forEach(ds => {
+    const pts = [];
+    chain.forEach(m => {
+      const r = runs.find(x => x.dataset === ds && x.method === m && x.done > 0 && x.score !== null);
+      if (r && r.comp_pct !== null) pts.push({ x: r.comp_pct, y: r.score, label: m, done: r.done >= r.total });
+    });
+    if (pts.length) series.push({ ds, name: DATA.dataset_meta[ds].label, color: colors[ds], pts });
+  });
+
+  if (!series.length) { el.innerHTML = '<div style="color:var(--dim);padding:20px">暂无长程压缩前沿数据</div>'; return; }
+
+  const W = 680, H = 290, padL = 46, padR = 20, padT = 18, padB = 34;
+  const maxY = Math.max(60, ...series.flatMap(s => s.pts.map(p => p.y))) + 4;
+  const sx = x => padL + (x / 100) * (W - padL - padR);
+  const sy = y => H - padB - (y / maxY) * (H - padT - padB);
+
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
+  [0, 25, 50, 75, 85, 90, 95, 100].forEach(gx => {
+    const x = sx(gx);
+    svg += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H-padB}" stroke="rgba(148,163,184,0.12)" stroke-dasharray="3,3"/>`;
+    svg += `<text x="${x}" y="${H-12}" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="monospace">${gx}%</text>`;
+  });
+  for (let gy = 0; gy <= maxY; gy += 15) {
+    const y = sy(gy);
+    svg += `<line x1="${padL}" y1="${y}" x2="${W-padR}" y2="${y}" stroke="rgba(148,163,184,0.1)"/>`;
+    svg += `<text x="${padL-8}" y="${y+3}" fill="#94a3b8" font-size="10.5" text-anchor="end" font-family="monospace">${gy}</text>`;
+  }
+  series.forEach(s => {
+    const sorted = [...s.pts].sort((a, b) => a.x - b.x);
+    const d = sorted.map((p, i) => `${i===0?'M':'L'}${sx(p.x).toFixed(1)},${sy(p.y).toFixed(1)}`).join(' ');
+    svg += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.5" stroke-linejoin="round"/>`;
+    sorted.forEach(p => {
+      svg += `<circle cx="${sx(p.x).toFixed(1)}" cy="${sy(p.y).toFixed(1)}" r="4.2" fill="${s.color}" stroke="#070b14" stroke-width="1.5"><title>${s.name} @ ${p.x}% comp: ${p.y}</title></circle>`;
+    });
+  });
+  svg += `</svg><div class="legend">` + series.map(s => `<span class="leg-item"><span class="leg-dot" style="background:${s.color}"></span>${s.name}</span>`).join('') + `</div>`;
+  el.innerHTML = svg;
+
+  const tWrap = document.getElementById('frontierTableWrap');
+  if (tWrap) {
+    const activeLong = ['longbench', 'ruler16k', 'ruler32k'].filter(ds => runs.some(x => x.dataset === ds && x.done > 0));
+    let tbl = `<table class="matrix" style="font-size:11.5px"><thead><tr><th>档位</th>` + activeLong.map(ds => `<th>${DATA.dataset_meta[ds].label}</th>`).join('') + `</tr></thead><tbody>`;
+    chain.forEach(m => {
+      const anyRow = runs.find(x => x.method === m && activeLong.includes(x.dataset) && x.done > 0);
+      if (!anyRow) return;
+      tbl += `<tr class="${m !== 'full' ? 'ours-row' : ''}"><td style="font-weight:600;white-space:nowrap">${anyRow.label}</td>`;
+      activeLong.forEach(ds => {
+        const r = runs.find(x => x.dataset === ds && x.method === m);
+        if (!r || r.done === 0 || r.score === null) { tbl += `<td style="color:var(--dim)">—</td>`; return; }
+        const dStr = (m !== 'full' && r.delta_vs_full !== null) ? ` <span class="cell-delta ${r.delta_vs_full >= 0 ? 'pos' : (r.delta_vs_full >= -1.5 ? 'neu' : 'neg')}">${r.delta_vs_full >= 0 ? '+' : ''}${r.delta_vs_full.toFixed(2)}</span>` : '';
+        const lvStr = (m !== 'full' && r.avg_live_pct !== null) ? `<div style="font-size:10px;color:var(--dim)">${r.done}/${r.total} · Live ${r.avg_live_pct.toFixed(1)}%</div>` : `<div style="font-size:10px;color:var(--dim)">${r.done}/${r.total}</div>`;
+        tbl += `<td><strong>${r.score.toFixed(2)}</strong>${dStr}${lvStr}</td>`;
+      });
+      tbl += `</tr>`;
+    });
+    tbl += `</tbody></table>`;
+    tWrap.innerHTML = tbl;
+  }
+}
+
+function renderBarChart() {
+  const sel = document.getElementById('barDsSelect');
+  const mObj = DATA.models.find(m => m.model_id === SELECTED_MODEL);
+  if (!mObj) return;
+  if (sel.dataset.model !== SELECTED_MODEL) {
+    sel.dataset.model = SELECTED_MODEL;
+    sel.innerHTML = mObj.datasets.map(ds => `<option value="${ds}">${DATA.dataset_meta[ds].label}</option>`).join('');
+  }
+  const ds = sel.value || mObj.datasets[0];
+  const rows = DATA.eval_runs.filter(r => r.model_id === SELECTED_MODEL && r.dataset === ds && r.done > 0 && r.score !== null && r.tier !== 'extreme');
+  const el = document.getElementById('barChartSvg');
+  if (!rows.length) { el.innerHTML = '<div style="color:var(--dim);padding:20px">该数据集暂无已完成结果</div>'; return; }
+
+  const maxV = Math.max(10, ...rows.map(r => r.score)) * 1.08;
+  const rowH = 22, W = 680, H = rows.length * rowH + 16, padL = 195, padR = 54;
+  let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
+  rows.forEach((r, i) => {
+    const y = i * rowH + 8;
+    const bw = Math.max(2, (r.score / maxV) * (W - padL - padR));
+    const col = r.method === 'full' ? '#94a3b8' : (r.is_ours ? '#38bdf8' : (r.tier === 'loopkv' ? '#a78bfa' : (r.tier === 'flashloop' ? '#fbbf24' : '#475569')));
+    svg += `<text x="${padL-8}" y="${y+13}" fill="${r.is_ours ? '#7dd3fc' : '#cbd5e1'}" font-size="11" font-weight="${r.is_ours?700:400}" text-anchor="end">${r.label}</text>`;
+    svg += `<rect x="${padL}" y="${y+3}" width="${bw.toFixed(1)}" height="13" rx="4" fill="${col}" opacity="${r.done >= r.total ? 0.95 : 0.45}"/>`;
+    svg += `<text x="${(padL+bw+6).toFixed(1)}" y="${y+13}" fill="#f8fafc" font-size="11" font-family="monospace" font-weight="700">${r.score.toFixed(2)}${r.done < r.total ? '*' : ''}</text>`;
+  });
+  svg += `</svg>`;
+  el.innerHTML = svg;
+}
+
+function renderServing() {
+  const all = DATA.serving_metrics || [];
+  const rows = all.filter(r => r.source === 'v4_serving');
+  document.getElementById('servingSrcBadge').textContent = rows.length
+    ? 'Ours Unified Pure-BF16 [K>V CentV] (Live)'
+    : '已清空旧版记录 · 等待最新原型 Serving 压测填充';
+  if (!rows.length) {
+    document.getElementById('concSvg').innerHTML = '<div style="padding:18px;color:var(--dim)">等待最新原型 Serving 压测数据...</div>';
+    document.getElementById('tputSvg').innerHTML = '<div style="padding:18px;color:var(--dim)">等待最新原型 Serving 压测数据...</div>';
+    document.getElementById('servingTableWrap').innerHTML = '<div style="padding:18px;color:var(--dim)">已清空 Serving 吞吐数据；待 RULER-16K / RULER-32K / LongBench 精度实验确定「最大无损压缩率」后，再在该无损压缩率下实测吞吐量与并发度。</div>';
+    return;
+  }
+  const ctxs = [...new Set(rows.map(r => r.context_len))].sort((a,b) => a - b);
+  const methods = [...new Set(rows.map(r => r.method))];
+  const palette = ['#64748b', '#38bdf8', '#34d399', '#a78bfa', '#fbbf24', '#fb7185', '#22d3ee', '#818cf8'];
+
+  const drawGrouped = (targetId, field, unit) => {
+    const W = 640, H = 250, padL = 48, padR = 16, padT = 18, padB = 34;
+    const maxV = Math.max(1, ...rows.map(r => Number(r[field] || 0))) * 1.15;
+    const grpW = (W - padL - padR) / ctxs.length;
+    const barW = Math.min(24, (grpW - 16) / Math.max(1, methods.length));
+    let svg = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">`;
+    for (let i = 0; i <= 4; i++) {
+      const v = (maxV * i / 4);
+      const y = H - padB - (v / maxV) * (H - padT - padB);
+      svg += `<line x1="${padL}" y1="${y}" x2="${W-padR}" y2="${y}" stroke="rgba(148,163,184,0.1)"/>`;
+      svg += `<text x="${padL-6}" y="${y+3}" fill="#94a3b8" font-size="10" text-anchor="end" font-family="monospace">${v.toFixed(0)}</text>`;
+    }
+    ctxs.forEach((c, ci) => {
+      const gx = padL + ci * grpW + grpW / 2;
+      svg += `<text x="${gx}" y="${H-10}" fill="#cbd5e1" font-size="11" text-anchor="middle" font-family="monospace">${c >= 1024 ? (c/1024).toFixed(0)+'K' : c}</text>`;
+      const startX = gx - (methods.length * barW) / 2;
+      methods.forEach((m, mi) => {
+        const rec = rows.find(r => r.context_len === c && r.method === m);
+        const val = rec ? Number(rec[field] || 0) : 0;
+        const bh = (val / maxV) * (H - padT - padB);
+        const x = startX + mi * barW + 1;
+        const y = H - padB - bh;
+        svg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${Math.max(4, barW-2).toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${palette[mi % palette.length]}"><title>${m} @ ${c}: ${val}${unit}</title></rect>`;
+      });
+    });
+    svg += `</svg><div class="legend">` + methods.map((m, mi) => `<span class="leg-item"><span class="leg-dot" style="background:${palette[mi % palette.length]}"></span>${m}</span>`).join('') + `</div>`;
+    document.getElementById(targetId).innerHTML = svg;
+  };
+  drawGrouped('concSvg', 'b_max', ' reqs');
+  drawGrouped('tputSvg', 'peak_tok_s', ' tok/s');
+
+  let t = `<table class="matrix"><thead><tr><th>上下文</th><th>方法</th><th>压缩档位</th><th>最大并发 B_max</th><th>并发倍数</th><th>峰值吞吐 (tok/s)</th><th>吞吐加速比</th><th>B=1 TPOT</th><th>Live%</th><th>Peak VRAM</th></tr></thead><tbody>`;
+  rows.forEach(r => {
+    const isOurs = !r.method.toLowerCase().includes('full');
+    t += `<tr class="${isOurs ? 'ours-row' : ''}" style="font-family:var(--font-mono);text-align:center">
+      <td>${(r.context_len/1024).toFixed(0)}K</td>
+      <td style="text-align:left;font-weight:${isOurs?700:400};color:${isOurs?'#7dd3fc':'#e2e8f0'}">${r.method}</td>
+      <td>${r.comp_label}</td>
+      <td><strong>${r.b_max}</strong></td>
+      <td style="color:#34d399">${r.conc_mult ? r.conc_mult + '×' : (r.b_max > 0 ? '∞ (Full OOM)' : 'OOM')}</td>
+      <td><strong>${r.peak_tok_s ?? 'OOM'}</strong></td>
+      <td style="color:#38bdf8">${r.tput_speedup ? r.tput_speedup + '×' : '—'}</td>
+      <td>${r.b1_tpot_ms ? r.b1_tpot_ms + ' ms' : '—'}</td>
+      <td>${r.avg_live_pct ? r.avg_live_pct + '%' : '—'}</td>
+      <td>${r.peak_mb ? (r.peak_mb/1024).toFixed(1) + ' GiB' : '—'}</td>
+    </tr>`;
+  });
+  t += `</tbody></table>`;
+  document.getElementById('servingTableWrap').innerHTML = t;
+}
+
+function renderHistory() {
+  const hist = DATA.history || [];
+  document.getElementById('histCountBadge').textContent = `${hist.length} 条记录`;
+  const svgEl = document.getElementById('historySvg');
+  if (hist.length >= 2) {
+    const W = 900, H = 170, padL = 56, padR = 20, padT = 16, padB = 26;
+    const minY = Math.min(...hist.map(h => h.total_done_items)) * 0.98;
+    const maxY = Math.max(...hist.map(h => h.total_done_items)) * 1.01 + 1;
+    const sx = i => padL + (i / Math.max(1, hist.length - 1)) * (W - padL - padR);
+    const sy = v => H - padB - ((v - minY) / Math.max(1, maxY - minY)) * (H - padT - padB);
+    const d = hist.map((h, i) => `${i===0?'M':'L'}${sx(i).toFixed(1)},${sy(h.total_done_items).toFixed(1)}`).join(' ');
+    svgEl.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">
+      <path d="${d}" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+      ${hist.map((h, i) => `<circle cx="${sx(i).toFixed(1)}" cy="${sy(h.total_done_items).toFixed(1)}" r="3.5" fill="#34d399"><title>${h.ts}: ${h.total_done_items} items</title></circle>`).join('')}
+    </svg>`;
+  } else {
+    svgEl.innerHTML = `<div style="color:var(--dim);font-size:12px;padding:12px">已采集首条快照，每 10 分钟自动追加形成进度曲线。</div>`;
+  }
+  const rows = [...hist].reverse().slice(0, 30);
+  let t = `<table class="matrix"><thead><tr><th>同步时间</th><th>已完成题次</th><th>已完成组合</th><th>8卡均值 GPU Util</th><th>活跃后台任务</th></tr></thead><tbody>`;
+  rows.forEach(h => {
+    t += `<tr style="font-family:var(--font-mono);font-size:11.5px">
+      <td>${h.ts}</td>
+      <td>${fmtNum(h.total_done_items)} / ${fmtNum(h.total_planned_items)}</td>
+      <td>${h.done_cells} / ${h.total_cells}</td>
+      <td style="color:#34d399">${h.gpu_util_avg}%</td>
+      <td style="color:#94a3b8;font-size:11px">${h.active_summary || '—'}</td>
+    </tr>`;
+  });
+  t += `</tbody></table>`;
+  document.getElementById('historyTableWrap').innerHTML = t;
+}
+
+function renderActiveView() {
+  if (!DATA) return;
+  if (SELECTED_VIEW === 'novelty') renderNovelty();
+  else if (SELECTED_VIEW === 'matrix') renderMatrix();
+  else if (SELECTED_VIEW === 'compression') {
+    renderH2H('flCards', 'flAvgBadge', 'flashloop', 'fl_v4_champ', 'FlashLoop 4-bit');
+    renderH2H('lkvCards', 'lkvAvgBadge', 'loopkv_m', 'loopkv_v4_champ', 'LoopKV-M');
+    renderFrontierChart();
+    renderBarChart();
+  } else if (SELECTED_VIEW === 'serving') renderServing();
+  else if (SELECTED_VIEW === 'history') renderHistory();
+}
+
+function renderAll() {
+  if (!DATA) return;
+  renderKPIs();
+  renderModelTabs();
+  renderActiveView();
+}
+
+setInterval(() => {
+  if (NEXT_SYNC_SEC > 0) NEXT_SYNC_SEC -= 1;
+  else { fetchOverview(); NEXT_SYNC_SEC = 600; }
+  const m = String(Math.floor(NEXT_SYNC_SEC / 60)).padStart(2, '0');
+  const s = String(NEXT_SYNC_SEC % 60).padStart(2, '0');
+  document.getElementById('countdown').textContent = `${m}:${s}`;
+}, 1000);
+setInterval(fetchGpus, 10000);
+
+fetchOverview();
+fetchGpus();
+</script>
+</body>
+</html>

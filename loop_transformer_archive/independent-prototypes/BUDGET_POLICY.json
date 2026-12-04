@@ -1,0 +1,24 @@
+{
+  "authority": "Latest explicit user instruction: KV≤Full KV 的25%就行，然后元数据不用管",
+  "scope": "Prospective MICRO experiments; supersedes previous KV-plus-metadata cap",
+  "kv_payload_max_full_fraction": 0.25,
+  "metadata_counts_toward_cap": false,
+  "report_separately": [
+    "resident_kv_bytes",
+    "metadata_bytes",
+    "resident_total_bytes",
+    "full_kv_bytes",
+    "kv_payload_ratio",
+    "resident_total_ratio"
+  ],
+  "metadata_definition": "Only routing indices, masks, allocation statistics and control information; stored K/V representations or reconstructive backing remain payload regardless of label.",
+  "existing_runs": "Do not change frozen or active experiment code, budgets, manifests or result provenance. Label old runs as KV-plus-metadata constrained.",
+  "evaluation": "Four short benchmarks x64; compare to Full KV and nominal 50% FTS. Promote promising candidates only. Existing 50% ablation remains frozen.",
+  "goal_objective_override": "Replace only the old resident KV plus directory <=25% condition with resident KV payload <=25%, metadata separately reported; all other goal requirements retained.",
+  "kv_payload_targets_full_fraction": [
+    0.5,
+    0.25
+  ],
+  "allocation_rule": "For future versions allocate native K/V slots up to the exact payload target; metadata is separately accounted and does not reduce the slot budget.",
+  "paper_reporting": "Report the measured metadata bytes and percentage explicitly; describe the overhead as approximately 0.201% of Full KV for the current compact directory, rather than omitting it."
+}

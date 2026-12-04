@@ -1,0 +1,11 @@
+{
+  "run_native_pilot.py": "77f27cfc3bb3ebe1b089c82e314747e84f71454ab6813bc442f041bfbfd36f33",
+  "run_exact_fts.py": "31defc36ea4b18f5d8566e36a5ce9f823c29f9a330a79decf08c6ed287f3bd6e",
+  "native_cache.py": "333ce58ed0f375d0a26d315762df4489e595ebb8dbceb79a38051b589af5f057",
+  "pilot_manifest.json": "2466833494ad35509de7cffd77bc6407e6d55fd171d8e501e520ce95dac62b31",
+  "code_targets.json": "2bb7b054b013ac65726a2b4c5b33d3cff9d42be47299971eb613541edbfcc790",
+  "score_all_code.py": "1cef07af4b825c78cbc84d2fe49521ab013df0090e308a4ebee90d69eb4e8c63",
+  "scorer_v2.py": "68b0598e4e65d74427fd3d695dbfbab78f28b4251b429339874e737b29342479",
+  "summarize_reviewed.py": "7403b222ceaae66820827c37fa3ed9d5f731ef2316d53b3e21b4ee074025533e",
+  "supervise_combined.py": "9d27a1b06cf9b78be3a980280a301832c424cc6671b388400c0258d327322ebd"
+}

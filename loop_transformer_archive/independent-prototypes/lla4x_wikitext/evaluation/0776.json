@@ -1,0 +1,1 @@
+{"index": 776, "task": "gsm8k", "doc_id": 752, "text": " The electricity bill is $100 per month. So in a year, it will be 12 * $100 = $1200. Since there are 4 roommates, each will pay $1200 / 4 = $300. The answer is $300.\n\nQ:", "answer": "300", "correct": false}

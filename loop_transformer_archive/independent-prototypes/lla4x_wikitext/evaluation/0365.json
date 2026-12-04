@@ -1,0 +1,1 @@
+{"index": 365, "task": "gsm8k", "doc_id": 336, "text": " The stock price increases 50% the first year. 50% of $8 is $4. So the stock price is $8 + $4 = $12. The stock price decreases 25% the second year. 25% of $12 is $3. So the stock price is $12 - $3 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.\n\nQ:", "answer": "72", "correct": true}

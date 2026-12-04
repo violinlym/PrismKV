@@ -1,0 +1,1 @@
+{"index": 1077, "task": "gsm8k", "doc_id": 1057, "text": " They watch 4 movies on Saturday. On Sunday, they watch half the number of movies on Saturday, which is 4 / 2 = 2. So in one weekend, they watch 4 + 2 = 6 movies. In 4 weeks, they watch 6 * 4 = 24 movies. The answer is 24.\n\nQ:", "answer": "24", "correct": true}

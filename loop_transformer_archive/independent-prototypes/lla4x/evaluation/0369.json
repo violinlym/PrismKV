@@ -1,0 +1,1 @@
+{"index": 369, "task": "gsm8k", "doc_id": 340, "text": " Josh started with 3 balls. He added 1 ball each week. After 4 weeks, he had 3 + 4 = 7 balls. He dropped 3 balls, so he had 7 - 3 = 4 balls. 2 of them were caught, so he had 4 - 2 = 2 balls. One was lost, so he had 2 - 1 = 1 ball. The answer is 1.\n\nQ:", "answer": "1", "correct": false}

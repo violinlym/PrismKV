@@ -1,0 +1,1 @@
+{"index": 515, "task": "gsm8k", "doc_id": 486, "text": " James runs 12 miles a day. He runs 5 days a week. So he runs 12 * 5 = 60 miles a week. He runs 10 miles an hour. So he runs 60 / 10 = 6 hours a week. The answer is 6.\n\nQ:", "answer": "6", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 874, "task": "gsm8k", "doc_id": 850, "text": " Originally, Mr. Smith had 55 goats in Farm X and 45 goats in Farm Y. So in total he had 55 + 45 = 100 goats. He sold 10 goats from Farm X and twice as many goats from Farm Y. So he sold 10 + 2 * 10 = 30 goats. After selling, he had 100 - 30 = 70 goats. The answer is 70.\n\nQ:", "answer": "70", "correct": true}

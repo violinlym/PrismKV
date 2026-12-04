@@ -1,0 +1,1 @@
+{"index": 1025, "task": "gsm8k", "doc_id": 1002, "text": " Lisa sold 3.5 boxes. Peter sold 4.5 boxes. Together they sold 3.5 + 4.5 = 8 boxes. They sold 64 chocolate bars. So each box has 64 / 8 = 8 chocolate bars. The answer is 8.\n\nQ:", "answer": "8", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 772, "task": "gsm8k", "doc_id": 748, "text": " Sean has 56 marbles. Carl has 4 times as many marbles as Sean. So Carl has 4 * 56 = 224 marbles. Cal has half as many marbles as Carl. So Cal has 224 / 2 = 112 marbles. Carl and Cal have 224 + 112 = 336 marbles combined. The answer is 336.\n\nQ:", "answer": "336", "correct": true}

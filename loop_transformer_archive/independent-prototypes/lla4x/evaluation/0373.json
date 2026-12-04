@@ -1,0 +1,1 @@
+{"index": 373, "task": "gsm8k", "doc_id": 344, "text": " Juice Box A is 4 dollars. Juice Box B is 5 dollars more than Juice Box A. So Juice Box B is 4 + 5 = 9 dollars. Juice Box C is 7 dollars more than Juice Box A. So Juice Box C is 4 + 7 = 11 dollars. Juice Box C is 11 - 9 = 2 dollars more than Juice Box B. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 255, "task": "gsm8k", "doc_id": 225, "text": " It takes 6 days to travel by bus. It takes half as many days to travel by car. So it takes 6 / 2 = 3 days to travel by car. If Andrew plans to go to Rochester by bus and return from Rochester by car, he will travel 6 + 3 = 9 days. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

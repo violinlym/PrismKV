@@ -1,0 +1,1 @@
+{"index": 553, "task": "gsm8k", "doc_id": 524, "text": " Jackson can fit 6 red tulips in a row. He has 36 red tulips. So he can plant 36 / 6 = 6 rows of red tulips. He can fit 8 blue tulips in a row. He has 24 blue tulips. So he can plant 24 / 8 = 3 rows of blue tulips. In total, he can plant 6 + 3 = 9 rows of flowers. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

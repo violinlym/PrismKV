@@ -1,0 +1,9 @@
+{
+  "purpose": "Required same-budget 50% nonuniform-versus-FTS diagnostic",
+  "method": "anchor50",
+  "budget": "Persistent native BF16 KV plus all directory/statistic tensors <=50% Full KV",
+  "roots": "Every token retained in every layer for both K and V",
+  "versions": "Same accumulated attention x relative residual global separate K/V ranking as failed 75% prototype",
+  "scope": "64 per benchmark, 256 total; no automatic full promotion",
+  "main_goal_unchanged": "75% compression framework exceeds FTS at50%"
+}

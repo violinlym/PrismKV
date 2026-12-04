@@ -1,0 +1,1 @@
+{"index": 385, "task": "gsm8k", "doc_id": 356, "text": " Dean had $28. He bought 6 toy cars and 5 teddy bears. Each toy car cost $2 and each teddy bear cost $1. So he spent 6 * $2 + 5 * $1 = $12 + $5 = $17. After buying the toys, he had $28 - $17 = $11. His mother gave him an extra $10. So he had $11 + $10 = $21. The answer is $21.\n\nQ:", "answer": "21", "correct": true}

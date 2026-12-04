@@ -1,0 +1,1 @@
+{"index": 374, "task": "gsm8k", "doc_id": 345, "text": " There are 40 tables with 4 legs. So there are 40 * 4 = 160 legs. There are 50 tables with 3 legs. So there are 50 * 3 = 150 legs. So in total there are 160 + 150 = 310 legs. The answer is 310.\n\nQ:", "answer": "310", "correct": true}

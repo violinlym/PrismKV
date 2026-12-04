@@ -1,0 +1,178 @@
+{
+  "state": "stopped_by_user_scope_change",
+  "started": 1794626570.0892532,
+  "updated": 1794629853.6569405,
+  "total_per_method": 2361,
+  "completed": {
+    "full": 724,
+    "fts_exact": 323,
+    "latent_fts": 550,
+    "conservative": 198
+  },
+  "total_completed": 1795,
+  "total_expected": 9444,
+  "workers": [
+    {
+      "slot": 0,
+      "pid": 834760,
+      "method": "full"
+    },
+    {
+      "slot": 1,
+      "pid": 834761,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 2,
+      "pid": 834762,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 3,
+      "pid": 834763,
+      "method": "conservative"
+    },
+    {
+      "slot": 4,
+      "pid": 834764,
+      "method": "full"
+    },
+    {
+      "slot": 5,
+      "pid": 834765,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 6,
+      "pid": 834766,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 7,
+      "pid": 834767,
+      "method": "conservative"
+    },
+    {
+      "slot": 8,
+      "pid": 834768,
+      "method": "full"
+    },
+    {
+      "slot": 9,
+      "pid": 834769,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 10,
+      "pid": 834770,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 11,
+      "pid": 834771,
+      "method": "conservative"
+    },
+    {
+      "slot": 12,
+      "pid": 834772,
+      "method": "full"
+    },
+    {
+      "slot": 13,
+      "pid": 834773,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 14,
+      "pid": 834774,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 15,
+      "pid": 834775,
+      "method": "conservative"
+    },
+    {
+      "slot": 16,
+      "pid": 834776,
+      "method": "full"
+    },
+    {
+      "slot": 17,
+      "pid": 834777,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 18,
+      "pid": 834778,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 19,
+      "pid": 834779,
+      "method": "conservative"
+    },
+    {
+      "slot": 20,
+      "pid": 834780,
+      "method": "full"
+    },
+    {
+      "slot": 21,
+      "pid": 834781,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 22,
+      "pid": 834782,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 23,
+      "pid": 834783,
+      "method": "conservative"
+    },
+    {
+      "slot": 24,
+      "pid": 834784,
+      "method": "full"
+    },
+    {
+      "slot": 25,
+      "pid": 834785,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 26,
+      "pid": 834786,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 27,
+      "pid": 834787,
+      "method": "conservative"
+    },
+    {
+      "slot": 28,
+      "pid": 834788,
+      "method": "full"
+    },
+    {
+      "slot": 29,
+      "pid": 834789,
+      "method": "fts_exact"
+    },
+    {
+      "slot": 30,
+      "pid": 834790,
+      "method": "latent_fts"
+    },
+    {
+      "slot": 31,
+      "pid": 834791,
+      "method": "conservative"
+    }
+  ],
+  "errors": [],
+  "note": "User requested 100 per dataset; completed outputs preserved; continuing in evaluation100"
+}

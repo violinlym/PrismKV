@@ -1,0 +1,1 @@
+{"index": 963, "task": "gsm8k", "doc_id": 940, "text": " There are 8 children in a row. There are 7 rows. So there are 8 * 7 = 56 children in a row. There are 5 different schools. So there are 56 * 5 = 280 children in total. The answer is 280.\n\nQ:", "answer": "280", "correct": true}

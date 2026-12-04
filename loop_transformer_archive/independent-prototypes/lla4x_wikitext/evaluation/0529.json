@@ -1,0 +1,1 @@
+{"index": 529, "task": "gsm8k", "doc_id": 500, "text": " Let's say Bodhi found x insects. Then David found x/2. Lily found x/2 + 7. So x + x/2 + x/2 + 7 = 43. 2x + 7 = 43. 2x = 36. x = 18. So Bodhi found 18 insects. David found 9. Lily found 16. The answer is 16.\n\nQ:", "answer": "16", "correct": true}

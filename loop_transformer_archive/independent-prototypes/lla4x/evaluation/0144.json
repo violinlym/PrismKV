@@ -1,0 +1,1 @@
+{"index": 144, "task": "gsm8k", "doc_id": 113, "text": " Ryan plants 2 flowers a day. After 15 days, he has planted 2 * 15 = 30 flowers. 5 did not grow. 30 - 5 = 25. The answer is 25.\n\nQ:", "answer": "25", "correct": true}

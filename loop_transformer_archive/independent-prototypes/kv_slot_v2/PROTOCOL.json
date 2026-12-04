@@ -1,0 +1,14 @@
+{
+  "stage": "Foundation coverage diagnostic only; no new benchmark generation authorized by this script",
+  "fit_sequences": 128,
+  "heldout_training_sequences": 16,
+  "domains": [
+    "gsm8k_train",
+    "code_feedback_train",
+    "wizard_math_train",
+    "wizard_general_train"
+  ],
+  "tokens_cap": 384,
+  "exclusion": "Exact normalized evaluation prompt substrings; code-feedback evaluation function identifiers. Not a complete decontamination guarantee.",
+  "decision_gate": "Compare heldout teacher-logit KL and K/V reconstruction against v1 before deciding further experiments"
+}

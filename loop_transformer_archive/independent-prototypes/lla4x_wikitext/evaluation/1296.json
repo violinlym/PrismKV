@@ -1,0 +1,1 @@
+{"index": 1296, "task": "gsm8k", "doc_id": 1278, "text": " Originally, Tom found 214 seashells. Nancy found 432 seashells. Benny found 86 seashells. So in total they found 214 + 432 + 86 = 732. After cleaning, they found 67 were cracked. So they had 732 - 67 = 665. The answer is 665.\n\nQ:", "answer": "665", "correct": true}

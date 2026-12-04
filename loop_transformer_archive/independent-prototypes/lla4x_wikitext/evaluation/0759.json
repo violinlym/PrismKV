@@ -1,0 +1,1 @@
+{"index": 759, "task": "gsm8k", "doc_id": 735, "text": " Candidate A got 20% of the votes. Candidate B got 50% more than candidate A's votes. So candidate B got 20% + 50% of 20% = 20% + 10% = 30%. The rest of the votes was given to candidate C. So candidate C got 100% - 20% - 30% = 50%. The answer is 50.\n\nQ:", "answer": "50", "correct": true}

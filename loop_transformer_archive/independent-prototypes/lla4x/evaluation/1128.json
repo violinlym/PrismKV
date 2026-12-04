@@ -1,0 +1,1 @@
+{"index": 1128, "task": "gsm8k", "doc_id": 1109, "text": " There are 3 women wearing 4 inch heels. There are 3 women wearing 2 inch heels. So the total number of heels is 3 + 3 = 6. The total height of heels is 3 * 4 + 3 * 2 = 12 + 6 = 18. The average height of heels is 18 / 6 = 3. The answer is 3.\n\nQ:", "answer": "3", "correct": true}

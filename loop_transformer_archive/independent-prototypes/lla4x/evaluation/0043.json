@@ -1,0 +1,1 @@
+{"index": 43, "task": "gsm8k", "doc_id": 11, "text": " 3 dozen donuts cost $68 per dozen. So 3 * $68 = $204. 2 dozen mini cupcakes cost $80 per dozen. So 2 * $80 = $160. 6 dozen mini cheesecakes cost $55 per dozen. So 6 * $55 = $330. The total cost is $204 + $160 + $330 = $694. The answer is $694.\n\nQ:", "answer": "694", "correct": true}

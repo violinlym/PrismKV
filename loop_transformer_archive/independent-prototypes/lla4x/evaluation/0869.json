@@ -1,0 +1,1 @@
+{"index": 869, "task": "gsm8k", "doc_id": 845, "text": " There are 20 students in total. 5 are good at math only. 8 are good at English only. So the number of students who are good at both math and English is 20 - 5 - 8 = 7. The number of students who are good at math is 5 + 7 = 12. The answer is 12.\n\nQ:", "answer": "12", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 496, "task": "gsm8k", "doc_id": 467, "text": " Each room has 2 sheets, 1 comforter, 4 pillow cases, and 8 towels. So in total, each room has 2 + 1 + 4 + 8 = 15. In 80 rooms, there are 15 * 80 = 1200. The answer is 1200.\n\nQ:", "answer": "1200", "correct": true}

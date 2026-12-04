@@ -1,0 +1,25 @@
+{
+  "methods": [
+    "anchor50"
+  ],
+  "tasks": [
+    "gsm8k",
+    "math500"
+  ],
+  "samples": 1819,
+  "reused_dev64_records": 128,
+  "source": "Project/Loop transformer/independent-prototypes/anchor_route50",
+  "comparison": "existing full_baselines_v2 Full KV and FTS exact same manifest items",
+  "manifest_sha256": "02fe555ba90a4fe2caeef35848fc063293140400c8735ddd81863e77cb095c40",
+  "budget": "frozen route50 KV plus metadata <=50% Full",
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}

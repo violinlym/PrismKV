@@ -1,0 +1,11 @@
+{
+  "task": "HumanEval/97",
+  "method": "conservative",
+  "source": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/results/conservative_pilot/012_conservative.json",
+  "source_sha256": "d0340a74b35196d9dfe49443b85163018c66e7b25f20587e586f9edabb67e8e6",
+  "scorer": "evalplus 0.3.1; HumanEval base / MBPP plus",
+  "base": "pass",
+  "plus": "not_requested",
+  "solution": "def multiply(a, b):\n\t\"\"\"Complete the function that takes two integers and returns \n\tthe product of their unit digits.\n\tAssume the input is always valid.\n\tExamples:\n\tmultiply(148, 412) should return 16.\n\tmultiply(19, 28) should return 72.\n\tmultiply(2020, 1851) should return 0.\n\tmultiply(14,-15) should return 20.\n\t\"\"\"\n\ta_unit = abs(a) % 10\n\tb_unit = abs(b) % 10\n\treturn a_unit * b_unit",
+  "correct": true
+}

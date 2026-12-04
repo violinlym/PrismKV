@@ -1,0 +1,1 @@
+{"index": 771, "task": "gsm8k", "doc_id": 747, "text": " The vendor sells 500 tomatoes a day. So in a week, he sells 500 * 7 = 3500. Originally, he bought them for $.5 each. So he spent 3500 * .5 = $1750. Now he buys them for $.4 each. So he spends 3500 * .4 = $1400. So he saves 1750 - 1400 = $350. The answer is $350.\n\nQ:", "answer": "350", "correct": true}

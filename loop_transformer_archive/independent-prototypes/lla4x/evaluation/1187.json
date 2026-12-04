@@ -1,0 +1,1 @@
+{"index": 1187, "task": "gsm8k", "doc_id": 1168, "text": " Let the length of the blue rope be x. The red rope is 4x. The yellow rope is x + 7. The total length is x + 4x + x + 7 = 37. So 6x + 7 = 37. 6x = 30. x = 5. The length of the blue rope is 5. The length of the red rope is 4 * 5 = 20. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

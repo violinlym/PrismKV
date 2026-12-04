@@ -1,0 +1,1 @@
+{"index": 116, "task": "gsm8k", "doc_id": 84, "text": " Let x be the number of games they lost. Then they won x + 8. The total number of games is 22. So x + (x + 8) = 22. 2x + 8 = 22. 2x = 14. x = 7. The team won 7 + 8 = 15 games. The answer is 15.\n\nQ:", "answer": "15", "correct": true}

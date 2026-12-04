@@ -1,0 +1,1 @@
+{"index": 148, "task": "gsm8k", "doc_id": 117, "text": " John buys 2 pairs of shoes for each of his 3 children. So he buys 2 * 3 = 6 pairs of shoes. Each pair costs $60. So he pays 6 * 60 = $360. The answer is $360.\n\nQ:", "answer": "360", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 1085, "task": "gsm8k", "doc_id": 1065, "text": " John scored 100 on his first 3 tests. So his total score for the first 3 tests was 100 * 3 = 300. He scored 80 on his 4th test. So his total score for the 4 tests was 300 + 80 = 380. His average score across the 4 tests was 380 / 4 = 95. The answer is 95.\n\nQ:", "answer": "95", "correct": true}

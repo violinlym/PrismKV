@@ -1,0 +1,1 @@
+{"index": 204, "task": "gsm8k", "doc_id": 174, "text": " It takes Billy 1.5 minutes to peel a potato. It takes him 5 seconds to cut it up. So it takes him 1.5 + 0.083 = 1.583 minutes to prep a potato. It takes him 1.583 * 60 = 95.98 minutes to prep all the potatoes. The answer is 95.98 minutes.\n\nQ:", "answer": "95.98", "correct": false}

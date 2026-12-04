@@ -1,0 +1,10 @@
+{
+  "method": "snapkv_d",
+  "compression": [
+    40,
+    50
+  ],
+  "status": "invalid_setup_user_reported",
+  "action": "stopped all original workers; archived partial SnapKV-D result directories; excluded SnapKV-D from restart",
+  "timestamp": 1794755610.515187
+}

@@ -1,0 +1,10 @@
+{
+  "state": "complete",
+  "counts": {
+    "marginal_gain50": 256
+  },
+  "expected_per_method": 256,
+  "errors": [],
+  "updated": 1794656983.1459954,
+  "workers": []
+}

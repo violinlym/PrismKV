@@ -1,0 +1,1 @@
+{"index": 987, "task": "gsm8k", "doc_id": 964, "text": " There are 20 minutes per episode. There are half as many episodes in total as there are minutes per episode. So there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.\n\nQ:", "answer": "200", "correct": true}

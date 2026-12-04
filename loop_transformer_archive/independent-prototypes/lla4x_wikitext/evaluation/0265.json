@@ -1,0 +1,1 @@
+{"index": 265, "task": "gsm8k", "doc_id": 235, "text": " There are 20 friends. Each friend wants 4 slices. So in total, they want 20 * 4 = 80 slices. Pizzas are sold in 8 slices. So John needs 80 / 8 = 10 pizzas. The answer is 10.\n\nQ:", "answer": "10", "correct": true}

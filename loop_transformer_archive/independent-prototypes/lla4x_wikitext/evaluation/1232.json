@@ -1,0 +1,1 @@
+{"index": 1232, "task": "gsm8k", "doc_id": 1214, "text": " There are 2 children. Each child requires 5 diaper changes per day. So in total, they require 2 * 5 = 10. Jordan's wife changes half of the diapers. So she changes 10 / 2 = 5. Jordan changes 10 - 5 = 5. The answer is 5.\n\nQ:", "answer": "5", "correct": true}

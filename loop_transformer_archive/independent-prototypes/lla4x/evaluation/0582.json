@@ -1,0 +1,1 @@
+{"index": 582, "task": "gsm8k", "doc_id": 555, "text": " John gets paid $2 per hour. He works 5 hours a day. So he gets paid 2 * 5 = 10 per day. He works 4 days a week. So he gets paid 10 * 4 = 40 per week. He wants to save $80. So it will take him 80 / 40 = 2 weeks. The answer is 2.\n\nQ:", "answer": "2", "correct": true}

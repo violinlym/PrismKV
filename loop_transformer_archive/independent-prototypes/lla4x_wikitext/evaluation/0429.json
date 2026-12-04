@@ -1,0 +1,1 @@
+{"index": 429, "task": "gsm8k", "doc_id": 400, "text": " A glass of milk is 8 ounces of milk. John drinks 2 glasses of milk. So he drinks 2 * 8 = 16 ounces of milk. Milk has 3 calories per ounce. So 16 * 3 = 48. The answer is 48.\n\nQ:", "answer": "48", "correct": true}

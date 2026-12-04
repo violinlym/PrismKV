@@ -1,0 +1,1 @@
+{"index": 76, "task": "gsm8k", "doc_id": 44, "text": " Charlie can make 10 candles from 1 pound of beeswax. So to make 20 candles, he needs 2 pounds of beeswax. The cost of 2 pounds of beeswax and wicks is 2 * $10 = $20. He sells 20 candles at $2 each, so he makes 20 * $2 = $40. His net profit is $40 - $20 = $20.\n\nQ:", "answer": "None", "correct": false}

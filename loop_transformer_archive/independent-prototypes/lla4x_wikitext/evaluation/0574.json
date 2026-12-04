@@ -1,0 +1,1 @@
+{"index": 574, "task": "gsm8k", "doc_id": 547, "text": " In the first round, 3 families are called. In the second round, 3 * 3 = 9 families are called. In the third round, 9 * 3 = 27 families are called. In the fourth round, 27 * 3 = 81 families are called. The answer is 81.\n\nQ:", "answer": "81", "correct": true}

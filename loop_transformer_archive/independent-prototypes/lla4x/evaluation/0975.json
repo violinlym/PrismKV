@@ -1,0 +1,1 @@
+{"index": 975, "task": "gsm8k", "doc_id": 952, "text": " Vince can staple 30 reports every 15 minutes. From 8:00 AM until 11:00 PM is 15 hours. 15 hours is 15 * 60 = 900 minutes. 900 / 15 = 60. So he can staple 60 * 30 = 1800 reports. The answer is 1800.\n\nQ:", "answer": "1800", "correct": false}

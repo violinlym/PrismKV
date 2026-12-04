@@ -1,0 +1,1 @@
+{"index": 1192, "task": "gsm8k", "doc_id": 1173, "text": " The regular box has 100 pods. The special box has 20% more pods. 20% of 100 is 20. So the special box has 100 + 20 = 120 pods. If you use 1 pod per cycle, you can run 120 cycles for $1. The answer is 120.\n\nQ:", "answer": "120", "correct": false}

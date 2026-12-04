@@ -1,0 +1,1 @@
+{"index": 112, "task": "gsm8k", "doc_id": 80, "text": " There are 24 liters of water. Two girls each got 1/6 of the water. So they got 24 * 1/6 = 4 liters each. So they got 4 + 4 = 8 liters. Then a boy got 6 liters. So in total they got 8 + 6 = 14 liters. So there are 24 - 14 = 10 liters left. The answer is 10.\n\nQ:", "answer": "10", "correct": true}

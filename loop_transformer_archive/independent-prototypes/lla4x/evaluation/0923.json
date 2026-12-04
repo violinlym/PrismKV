@@ -1,0 +1,1 @@
+{"index": 923, "task": "gsm8k", "doc_id": 899, "text": " Susan made 100 cookies. She was going to divide them equally between her 6 nephews. So each nephew would get 100 / 6 = 16.67. But her husband took 4 cookies. So there are 100 - 4 = 96 cookies left. Each nephew will get 96 / 6 = 16. The answer is 16.\n\nQ:", "answer": "16", "correct": true}

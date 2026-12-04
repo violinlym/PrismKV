@@ -1,0 +1,1 @@
+{"index": 1333, "task": "gsm8k", "doc_id": 1317, "text": " Let's say there are x chickens and (20 - x) cows. The total number of legs is 2x + 4(20 - x) = 70. Solving for x, we get x = 10. The answer is 10.\n\nQ:", "answer": "10", "correct": false}

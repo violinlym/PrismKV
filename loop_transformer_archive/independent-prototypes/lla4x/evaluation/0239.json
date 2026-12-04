@@ -1,0 +1,1 @@
+{"index": 239, "task": "gsm8k", "doc_id": 209, "text": " There are 20 dozen cups. So there are 20 * 12 = 240 cups. Half a dozen plates is 6. So the total cost of buying 6 plates is 6 * $6000 = $36000. The total cost of buying 240 cups is $36000 - $1200 = $34800. The cost of buying each cup is $34800 / 240 = $145. The answer is $145.\n\nQ:", "answer": "145", "correct": true}

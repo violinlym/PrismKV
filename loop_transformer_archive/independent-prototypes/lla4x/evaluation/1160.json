@@ -1,0 +1,1 @@
+{"index": 1160, "task": "gsm8k", "doc_id": 1141, "text": " Chester eats 3 eggs a day for 30 days. So he eats 3 * 30 = 90 eggs. Then he increases it to 5 eggs a day for 30 days. So he eats 5 * 30 = 150 eggs. In total, he eats 90 + 150 = 240 eggs. 240 eggs is 240 / 12 = 20 dozen. The answer is 20.\n\nQ:", "answer": "20", "correct": true}

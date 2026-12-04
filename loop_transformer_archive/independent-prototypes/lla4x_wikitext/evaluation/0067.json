@@ -1,0 +1,1 @@
+{"index": 67, "task": "gsm8k", "doc_id": 35, "text": " In the first 20 minutes, he scored 4 points. In the second 20 minutes, he scored 25% more points. 25% of 4 is 1. So he scored 4 + 1 = 5 points in the second 20 minutes. In total, he scored 4 + 5 = 9 points. The answer is 9.\n\nQ:", "answer": "9", "correct": true}

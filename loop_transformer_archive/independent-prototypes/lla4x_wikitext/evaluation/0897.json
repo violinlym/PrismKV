@@ -1,0 +1,1 @@
+{"index": 897, "task": "gsm8k", "doc_id": 873, "text": " David has $12.48. Each bolt costs $0.03. 16 bolts cost 16 * $0.03 = $0.48. $12.48 - $0.48 = $12. The answer is $12.\n\nQ:", "answer": "12", "correct": true}

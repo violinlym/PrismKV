@@ -1,0 +1,1 @@
+{"index": 81, "task": "gsm8k", "doc_id": 49, "text": " There are 15 floors. Each floor has 8 units. So there are 15 * 8 = 120 units. 3/4 of the building is occupied. So 1/4 of the building is unoccupied. 1/4 of 120 is 120 / 4 = 30. The answer is 30.\n\nQ:", "answer": "30", "correct": true}

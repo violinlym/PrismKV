@@ -1,0 +1,1 @@
+{"index": 1271, "task": "gsm8k", "doc_id": 1253, "text": " Tim works 6 hours each day. 1 hour = 60 minutes. So 6 hours = 6 * 60 = 360 minutes. 15 minutes = 1/24 of an hour. So 360 minutes = 360 / 15 = 24. Tim deals with 24 calls each day. In 5 days, he deals with 24 * 5 = 120 calls. The answer is 120.\n\nQ:", "answer": "120", "correct": true}

@@ -1,0 +1,69 @@
+{
+  "_id": "64c523313f3387bcfa19d940",
+  "id": "zai-org/LongBench",
+  "author": "zai-org",
+  "sha": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672",
+  "lastModified": "2024-12-18T08:44:33.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:question-answering",
+    "task_categories:text-generation",
+    "task_categories:summarization",
+    "task_categories:text-classification",
+    "language:en",
+    "language:zh",
+    "size_categories:1K<n<10K",
+    "arxiv:2308.14508",
+    "arxiv:2108.00573",
+    "arxiv:1712.07040",
+    "arxiv:2105.03011",
+    "arxiv:2104.02112",
+    "arxiv:2104.05938",
+    "arxiv:2305.05280",
+    "arxiv:2303.09752",
+    "arxiv:1910.10683",
+    "arxiv:2306.14893",
+    "arxiv:2306.03091",
+    "region:us",
+    "Long Context"
+  ],
+  "description": "LongBench is a comprehensive benchmark for multilingual and multi-task purposes, with the goal to fully measure and evaluate the ability of pre-trained language models to understand long text. This dataset consists of twenty different tasks, covering key long-text application scenarios such as multi-document QA, single-document QA, summarization, few-shot learning, synthetic tasks, and code completion.",
+  "downloads": 46671,
+  "likes": 204,
+  "cardData": {
+    "task_categories": [
+      "question-answering",
+      "text-generation",
+      "summarization",
+      "text-classification"
+    ],
+    "language": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "Long Context"
+    ],
+    "size_categories": [
+      "1K<n<10K"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "LongBench.py"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "data.zip"
+    }
+  ],
+  "createdAt": "2023-07-29T14:33:21.000Z",
+  "usedStorage": 618492890
+}

@@ -1,0 +1,1 @@
+{"index": 1316, "task": "gsm8k", "doc_id": 1300, "text": " Josh services 3 cars a day. He is open 5 days a week. So in one week he services 3 * 5 = 15 cars. In 2 weeks he services 15 * 2 = 30 cars. He gets paid $4 per car. So in 2 weeks he makes 30 * 4 = $120. The answer is $120.\n\nQ:", "answer": "120", "correct": true}

@@ -1,0 +1,8 @@
+{
+  "dataset_revision": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672",
+  "code_revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+  "manifest_sha256": "78043e9cc6461d61edd8899a350080c3e1780244549650172a071d12c95bd8ec",
+  "data_sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64",
+  "sampling": "64 total pilot cases stratified over all 21 v1 tasks; full prompt plus official generation reserve <=32768; no truncation",
+  "scoring": "official task metrics, report task-wise and macro average; small per-task sample is exploratory"
+}

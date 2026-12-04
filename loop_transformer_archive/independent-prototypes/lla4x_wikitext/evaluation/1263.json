@@ -1,0 +1,1 @@
+{"index": 1263, "task": "gsm8k", "doc_id": 1245, "text": " Let x be the number of strawberry cubes. Then the number of blueberry cubes is 5x - 4. The total number of ice cubes is x + (5x - 4) = 116. So 6x - 4 = 116. 6x = 120. x = 20. The number of blueberry cubes is 5 * 20 - 4 = 96. The answer is 96.\n\nQ:", "answer": "96", "correct": true}

@@ -1,0 +1,1 @@
+{"index": 3, "task": "gsm8k", "doc_id": 125, "text": " Julia bought a package of spoons. Her husband bought a package of 5 new spoons. So in total, she had 5 + x. She used 3 spoons to sample her stew. So she had 5 + x - 3. She had 12 spoons when she set the table. So 5 + x - 3 = 12. 5 + x = 15. x = 10. The answer is 10.\n\nQ:", "answer": "10", "correct": true}

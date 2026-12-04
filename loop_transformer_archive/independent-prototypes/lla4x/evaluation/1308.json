@@ -1,0 +1,1 @@
+{"index": 1308, "task": "gsm8k", "doc_id": 1291, "text": " George has 18 pens. Timothy has 3 times the number of pens that George owns. So Timothy has 3 * 18 = 54 pens. Sarah has half as many pens as Timothy. So Sarah has 54 / 2 = 27 pens. The answer is 27.\n\nQ:", "answer": "27", "correct": true}

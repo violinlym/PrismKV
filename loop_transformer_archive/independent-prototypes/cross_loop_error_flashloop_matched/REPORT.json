@@ -1,0 +1,70 @@
+{
+  "gsm8k": {
+    "independent": {
+      "prompts": 96,
+      "positions": 3072,
+      "anchor_mean_kl": 0.0015113024525821213,
+      "flashloop_mean_kl": 0.008878924994529913,
+      "paired_anchor_minus_flashloop_ci95": [
+        -0.008289839664654693,
+        -0.00655285070463687
+      ],
+      "anchor_mean_payload": 0.38562954085095874,
+      "flashloop_mean_payload": 0.38562954085095874,
+      "anchor_mean_root_coverage": 1.0,
+      "exact_match": 3072,
+      "within_one_slot": 3072,
+      "max_underfill_fraction": 0.0
+    },
+    "continuous": {
+      "prompts": 96,
+      "positions": 3072,
+      "anchor_mean_kl": 0.01067395043543575,
+      "flashloop_mean_kl": 0.01663598539328104,
+      "paired_anchor_minus_flashloop_ci95": [
+        -0.00790990205835017,
+        -0.0038183106354656516
+      ],
+      "anchor_mean_payload": 0.386806047332608,
+      "flashloop_mean_payload": 0.386806047332608,
+      "anchor_mean_root_coverage": 1.0,
+      "exact_match": 3072,
+      "within_one_slot": 3072,
+      "max_underfill_fraction": 0.0
+    }
+  },
+  "math500": {
+    "independent": {
+      "prompts": 96,
+      "positions": 3072,
+      "anchor_mean_kl": 0.011481155613783878,
+      "flashloop_mean_kl": 0.010101217286136542,
+      "paired_anchor_minus_flashloop_ci95": [
+        -0.009521015095558118,
+        0.018548367517732655
+      ],
+      "anchor_mean_payload": 0.8694556099777152,
+      "flashloop_mean_payload": 0.8694556099777152,
+      "anchor_mean_root_coverage": 0.9992950136802605,
+      "exact_match": 3072,
+      "within_one_slot": 3072,
+      "max_underfill_fraction": 0.0
+    },
+    "continuous": {
+      "prompts": 96,
+      "positions": 3072,
+      "anchor_mean_kl": 0.025262116407251862,
+      "flashloop_mean_kl": 0.02135489726876837,
+      "paired_anchor_minus_flashloop_ci95": [
+        -0.021332038315797913,
+        0.05122503452235513
+      ],
+      "anchor_mean_payload": 0.870034463436689,
+      "flashloop_mean_payload": 0.870034463436689,
+      "anchor_mean_root_coverage": 0.9991413024974415,
+      "exact_match": 3072,
+      "within_one_slot": 3072,
+      "max_underfill_fraction": 0.0
+    }
+  }
+}

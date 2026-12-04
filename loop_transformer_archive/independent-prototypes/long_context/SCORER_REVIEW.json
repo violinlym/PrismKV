@@ -1,0 +1,6 @@
+{
+  "time": 1794674335.5988424,
+  "reason": "Pre-evaluation review: use official RULER control-character postprocessing and aggregate rounding; detect duplicate results; validate initial budget too. Generation unchanged.",
+  "old_sha256": "bbf1b301dce8b408b209192f0eea6064730201c2ac0cc6c4ea00997889f8d485",
+  "new_sha256": "a00ccf7fa319b841537e0d9ca6078b4863c4bc8369e912e1b18b9a3bf8424e04"
+}

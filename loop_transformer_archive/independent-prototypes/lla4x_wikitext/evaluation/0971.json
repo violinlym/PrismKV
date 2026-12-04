@@ -1,0 +1,1 @@
+{"index": 971, "task": "gsm8k", "doc_id": 948, "text": " The New York Times costs $5. So 6 copies cost 6 * $5 = $30. The Wall Street Journal costs $15. So 10 copies cost 10 * $15 = $150. The total cost is $30 + $150 = $180. The commission is 10% of $30 + 8% of $150 = $3 + $12 = $15. The answer is $15.\n\nQ:", "answer": "15", "correct": true}

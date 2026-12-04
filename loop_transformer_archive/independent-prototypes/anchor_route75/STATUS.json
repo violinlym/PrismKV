@@ -1,0 +1,10 @@
+{
+  "state": "pilot_complete_no_promotion",
+  "stage": "pilot",
+  "updated": 1794701791.0015826,
+  "root": "/home/manager/A_liyanmin/Project/Loop transformer/independent-prototypes/anchor_route75",
+  "counts": {
+    "anchor75": 256
+  },
+  "workers": []
+}
