@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "model": "ouro_2.6b",
+    "num_layers": 48,
+    "num_loops": 4,
+    "dataset": "ruler",
+    "tiers": [
+      "prismkv_85"
+    ],
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "decode_steps": 64,
+    "contexts": [
+      4096,
+      8192,
+      16384,
+      32768,
+      65000
+    ]
+  },
+  "results": {
+    "4096": {
+      "N": 4096,
+      "prismkv_85": {
+        "status": "OK",
+        "b_max": 30,
+        "best_b": 30,
+        "peak_tok_s": 514.67,
+        "peak_tpot_ms": 58.289,
+        "b1_tpot_ms": 25.83,
+        "b1_tok_s": 38.71,
+        "kv_mb_b1": 966.4,
+        "meta_mb_b1": 159.8,
+        "total_kv_mb_b1": 1126.2,
+        "peak_vram_mb": 41052.8,
+        "avg_live_pct": 22.3,
+        "k_pct": 51.4,
+        "batch_curve": {
+          "1": {
+            "tok_s": 38.71,
+            "tpot_ms": 25.83,
+            "peak_mb": 6681.5
+          },
+          "2": {
+            "tok_s": 76.69,
+            "tpot_ms": 26.078,
+            "peak_mb": 7886.7
+          },
+          "4": {
+            "tok_s": 140.55,
+            "tpot_ms": 28.46,
+            "peak_mb": 10263.0
+          },
+          "6": {
+            "tok_s": 192.58,
+            "tpot_ms": 31.156,
+            "peak_mb": 12639.3
+          },
+          "8": {
+            "tok_s": 239.14,
+            "tpot_ms": 33.454,
+            "peak_mb": 15015.6
+          },
+          "12": {
+            "tok_s": 312.46,
+            "tpot_ms": 38.405,
+            "peak_mb": 19751.2
+          },
+          "16": {
+            "tok_s": 373.22,
+            "tpot_ms": 42.87,
+            "peak_mb": 24486.8
+          },
+          "24": {
+            "tok_s": 465.08,
+            "tpot_ms": 51.604,
+            "peak_mb": 33940.9
+          },
+          "28": {
+            "tok_s": 499.44,
+            "tpot_ms": 56.062,
+            "peak_mb": 38676.5
+          },
+          "30": {
+            "tok_s": 514.67,
+            "tpot_ms": 58.289,
+            "peak_mb": 41052.8
+          }
+        }
+      }
+    },
+    "8192": {
+      "N": 8192,
+      "prismkv_85": {
+        "status": "OK",
+        "b_max": 15,
+        "best_b": 15,
+        "peak_tok_s": 263.74,
+        "peak_tpot_ms": 56.874,
+        "b1_tpot_ms": 26.427,
+        "b1_tok_s": 37.84,
+        "kv_mb_b1": 1932.7,
+        "meta_mb_b1": 310.9,
+        "total_kv_mb_b1": 2243.6,
+        "peak_vram_mb": 40373.9,
+        "avg_live_pct": 21.47,
+        "k_pct": 51.5,
+        "batch_curve": {
+          "1": {
+            "tok_s": 37.84,
+            "tpot_ms": 26.427,
+            "peak_mb": 8129.0
+          },
+          "2": {
+            "tok_s": 71.92,
+            "tpot_ms": 27.807,
+            "peak_mb": 10443.2
+          },
+          "4": {
+            "tok_s": 121.98,
+            "tpot_ms": 32.792,
+            "peak_mb": 15054.5
+          },
+          "6": {
+            "tok_s": 161.33,
+            "tpot_ms": 37.19,
+            "peak_mb": 19665.7
+          },
+          "8": {
+            "tok_s": 189.91,
+            "tpot_ms": 42.126,
+            "peak_mb": 24277.0
+          },
+          "12": {
+            "tok_s": 237.99,
+            "tpot_ms": 50.423,
+            "peak_mb": 33482.5
+          },
+          "14": {
+            "tok_s": 253.25,
+            "tpot_ms": 55.281,
+            "peak_mb": 38076.8
+          },
+          "15": {
+            "tok_s": 263.74,
+            "tpot_ms": 56.874,
+            "peak_mb": 40373.9
+          }
+        }
+      }
+    },
+    "16384": {
+      "N": 16384,
+      "prismkv_85": {
+        "status": "OK",
+        "b_max": 7,
+        "best_b": 7,
+        "peak_tok_s": 133.65,
+        "peak_tpot_ms": 52.374,
+        "b1_tpot_ms": 27.934,
+        "b1_tok_s": 35.8,
+        "kv_mb_b1": 3865.5,
+        "meta_mb_b1": 633.7,
+        "total_kv_mb_b1": 4499.1,
+        "peak_vram_mb": 38108.3,
+        "avg_live_pct": 19.59,
+        "k_pct": 51.2,
+        "batch_curve": {
+          "1": {
+            "tok_s": 35.8,
+            "tpot_ms": 27.934,
+            "peak_mb": 10792.5
+          },
+          "2": {
+            "tok_s": 62.81,
+            "tpot_ms": 31.84,
+            "peak_mb": 15345.2
+          },
+          "4": {
+            "tok_s": 99.7,
+            "tpot_ms": 40.12,
+            "peak_mb": 24450.4
+          },
+          "6": {
+            "tok_s": 124.31,
+            "tpot_ms": 48.267,
+            "peak_mb": 33555.6
+          },
+          "7": {
+            "tok_s": 133.65,
+            "tpot_ms": 52.374,
+            "peak_mb": 38108.3
+          }
+        }
+      }
+    },
+    "32768": {
+      "N": 32768,
+      "prismkv_85": {
+        "status": "OK",
+        "b_max": 3,
+        "best_b": 3,
+        "peak_tok_s": 66.59,
+        "peak_tpot_ms": 45.049,
+        "b1_tpot_ms": 31.031,
+        "b1_tok_s": 32.23,
+        "kv_mb_b1": 7730.9,
+        "meta_mb_b1": 1202.3,
+        "total_kv_mb_b1": 8933.3,
+        "peak_vram_mb": 33777.3,
+        "avg_live_pct": 17.33,
+        "k_pct": 50.6,
+        "batch_curve": {
+          "1": {
+            "tok_s": 32.23,
+            "tpot_ms": 31.031,
+            "peak_mb": 15795.3
+          },
+          "2": {
+            "tok_s": 52.72,
+            "tpot_ms": 37.938,
+            "peak_mb": 24782.1
+          },
+          "3": {
+            "tok_s": 66.59,
+            "tpot_ms": 45.049,
+            "peak_mb": 33777.3
+          }
+        }
+      }
+    },
+    "65536": {
+      "N": 64707,
+      "prismkv_85": {
+        "status": "OK",
+        "b_max": 1,
+        "best_b": 1,
+        "peak_tok_s": 25.77,
+        "peak_tpot_ms": 38.8,
+        "b1_tpot_ms": 38.8,
+        "b1_tok_s": 25.77,
+        "kv_mb_b1": 15266.3,
+        "meta_mb_b1": 1729.6,
+        "total_kv_mb_b1": 16995.9,
+        "peak_vram_mb": 24393.7,
+        "avg_live_pct": 17.99,
+        "k_pct": 50.5,
+        "batch_curve": {
+          "1": {
+            "tok_s": 25.77,
+            "tpot_ms": 38.8,
+            "peak_mb": 24393.7
+          }
+        }
+      }
+    }
+  }
+}
